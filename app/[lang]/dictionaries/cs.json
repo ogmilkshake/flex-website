@@ -1,0 +1,418 @@
+{
+  "common": {
+    "downloadCta": "Stáhnout aplikaci",
+    "learnMore": "Zjistit více",
+    "appStoreLabel": "Stáhnout v",
+    "appStoreName": "App Store",
+    "appStoreAria": "Stáhnout v App Store",
+    "googlePlayName": "Google Play",
+    "googlePlayAria": "Získejte na Google Play",
+    "rating": "5 z 5",
+    "comingSoon": "Stránka se připravuje",
+    "polishVersionNotice": "Tento dokument je k dispozici pouze v polštině — polská verze je právně závazná.",
+    "comingSoonInline": "Obsah bude brzy zveřejněn."
+  },
+  "metadata": {
+    "siteTitle": "FlexWelder Passport — Digitální pas svářeče",
+    "siteTitleTemplate": "%s | FlexWelder Passport",
+    "siteDescription": "První digitální pas svářeče v Evropě. Spravuj své certifikáty, vytvoř portfolio a sdílej kvalifikace jedním kliknutím.",
+    "aboutTitle": "O aplikaci",
+    "downloadTitle": "Stáhnout aplikaci",
+    "faqTitle": "Časté dotazy (FAQ)",
+    "eventsTitle": "Akce",
+    "aboutCompanyTitle": "O nás",
+    "companyDataTitle": "Údaje o společnosti",
+    "documentsTitle": "Dokumenty",
+    "privacyDocTitle": "Zásady ochrany osobních údajů",
+    "serviceTermsTitle": "Obchodní podmínky FlexWelder",
+    "cwiTermsTitle": "Podmínky účasti AWS CWI",
+    "trainingTermsTitle": "Podmínky školicích služeb"
+  },
+  "nav": {
+    "logoAria": "FlexWelder",
+    "menuAria": "Otevřít menu",
+    "about": "O aplikaci",
+    "events": "Akce",
+    "faq": "FAQ",
+    "languageAria": "Vybrat jazyk"
+  },
+  "footer": {
+    "tagline": "První digitální pas svářeče v Evropě. Všechny kvalifikace v jedné aplikaci.",
+    "navTitle": "Navigace",
+    "downloadTitle": "Stáhnout aplikaci",
+    "home": "Úvod",
+    "about": "O aplikaci",
+    "download": "Stáhnout",
+    "faq": "FAQ",
+    "events": "Akce",
+    "rights": "Všechna práva vyhrazena.",
+    "companyTitle": "Společnost",
+    "aboutCompany": "O nás",
+    "companyData": "Údaje o společnosti",
+    "documents": "Dokumenty"
+  },
+  "home": {
+    "kicker": "Digitální pas svářeče",
+    "h1Line1": "První",
+    "h1Line2": "digitální pas",
+    "h1Line3": "svářeče v Evropě",
+    "intro": "Spravuj své certifikáty, vytvoř profesionální portfolio a sdílej své kvalifikace jedním kliknutím. Vše v jedné bezplatné mobilní aplikaci.",
+    "featuresHeading": "Moderní správa kvalifikací svářeče",
+    "featuresIntro": "FlexWelder Passport je bezplatná mobilní aplikace, která uspořádá tvé certifikáty, zkušenosti a portfolio na jednom místě. S digitálním profilem máš své kvalifikace stále po ruce a během několika sekund je sdílíš se zaměstnavatelem.",
+    "features": [
+      {
+        "n": "01",
+        "title": "Převezmi kontrolu nad svými kvalifikacemi",
+        "body": "Eviduj certifikáty a zkušenosti na jednom místě. Tvůj digitální profil je důkazem dovedností, který máš vždy po ruce."
+      },
+      {
+        "n": "02",
+        "title": "Vždy aktuální certifikáty",
+        "body": "Už nezmeškáš termín obnovy oprávnění. FlexWelder Passport tě automaticky upozorní, když se blíží konec platnosti certifikátu."
+      },
+      {
+        "n": "03",
+        "title": "Rychlejší cesta k nové práci",
+        "body": "S ověřeným profilem ve FlexWelder Passport vidí náboráři tvé kvalifikace okamžitě — bez papírování, bez čekání."
+      }
+    ],
+    "valueHeading1": "Tvoje kariéra.",
+    "valueHeading2": "Jeden nástroj.",
+    "valueP1": "Aplikace FlexWelder funguje jako digitální profesní pas: umožňuje ukládat a spravovat svářečské certifikáty, životopis svářeče i fotoportfolio realizovaných prací — vše na jednom uspořádaném místě.",
+    "valueP2": "FlexWelder využívá AI k automatické analýze fotografií svárů a ke zpracování a kategorizaci dokumentů, které uživatelé nahrají. Systém podporuje předběžné posouzení kvality svárů a urychluje ověřování dokumentace.",
+    "testimonialsKicker": "Reference",
+    "testimonialsHeading": "Co říkají uživatelé",
+    "testimonialsIntro": "Zjisti, jak svářeči hodnotí FlexWelder Passport a jak jim aplikace pomáhá v každodenní práci a při hledání práce.",
+    "testimonials": [
+      {
+        "text": "Konečně mám všechny certifikáty na jednom místě a nemusím je pokaždé posílat zvlášť. Pošlu odkaz na svůj profil a zaměstnavatel hned vidí mé kvalifikace.",
+        "author": "Michał K.",
+        "role": "Svářeč TIG (nerezová ocel)"
+      },
+      {
+        "text": "Nejvíc oceňuji upozornění na končící oprávnění. Díky aplikaci jsem nezmeškal obnovu certifikátu a mohl jsem na projektu pracovat bez přerušení.",
+        "author": "Tomasz W.",
+        "role": "Svářeč ocelových konstrukcí"
+      },
+      {
+        "text": "Portfolio v aplikaci je velké plus. Můžu ukázat svou práci a kvalitu svárů, ne jen psát o zkušenostech v životopisu.",
+        "author": "Kamil R.",
+        "role": "Svářeč MIG/MAG"
+      }
+    ],
+    "ctaHeading": "Vytvoř si svůj digitální pas svářeče",
+    "ctaSub": "Aplikace je zcela zdarma. K dispozici pro iOS i Android."
+  },
+  "about": {
+    "kicker": "Digitální revoluce ve svářečské branži",
+    "h1Line1": "První",
+    "h1Line2": "digitální pas",
+    "h1Line3": "svářeče v Evropě",
+    "intro": "Spravuj certifikáty, vytvoř profesionální portfolio a ukaž kvalitu své práce na jednom místě.",
+    "techHeading": "Technologie, která dává řád svářečské branži",
+    "techIntro": "FlexWelder Passport automatizuje ověřování kvalifikací, zjednodušuje nábor a posiluje profesionální image svářečů.",
+    "features": [
+      {
+        "n": "01",
+        "title": "Digitální pas svářeče",
+        "body": "Moderní profesní profil, který automaticky generuje pečlivě zpracovaný životopis online i v PDF. Všechna data — zkušenosti, certifikáty, projekty a dostupnost — na jednom místě."
+      },
+      {
+        "n": "02",
+        "title": "Správa certifikátů",
+        "body": "Automatické sledování platnosti oprávnění a upozornění na blížící se obnovu. Rychlé ověřování dokumentů a snížení rizika přijetí někoho s neplatnými kvalifikacemi."
+      },
+      {
+        "n": "03",
+        "title": "Profesionální portfolio",
+        "body": "Prostor pro fotografie provedených svárů a realizovaných projektů. Zaměstnavatel vidí skutečnou kvalitu práce, ne jen výčet kompetencí v životopisu."
+      },
+      {
+        "n": "04",
+        "title": "Analýza svárů s využitím AI",
+        "body": "Systém podporuje hodnocení kvality svárů z fotografií podle platných norem. Snižuje subjektivitu vizuální kontroly a urychluje proces ověřování."
+      },
+      {
+        "n": "05",
+        "title": "Inteligentní párování s nabídkami",
+        "body": "Plánovaný modul umožní automaticky spojit pracovní nabídky s certifikáty, zkušenostmi a polohou svářeče. Cílem je zkrátit nábor a přesněji propojit kandidáty s projekty."
+      },
+      {
+        "n": "06",
+        "title": "Profesní rozvoj a tržní trendy",
+        "body": "Plánovaný modul představí aktuální tržní trendy, poptávku po konkrétních kvalifikacích a doporučení pro kariéru. Pomůže svářečům uvědoměle plánovat další certifikace."
+      }
+    ],
+    "stats": [
+      {
+        "value": "2 mil.+",
+        "label": "Výrobních firem v EU"
+      },
+      {
+        "value": "200+",
+        "label": "Registrovaných svářečů"
+      },
+      {
+        "value": "100+",
+        "label": "Certifikačních institucí v EU"
+      },
+      {
+        "value": "1,5 mil.",
+        "label": "Svářečů v Evropě"
+      }
+    ],
+    "portfolioHeading": "Tvoje portfolio",
+    "portfolioIntro": "Tvoje portfolio v aplikaci FlexWelder je digitální výkladní skříň tvých nejlepších svářečských prací — fotografií a videí, které ukazují kvalitu tvých svárů a projektů. Praktický doplněk k Welder Passport, díky němuž zaměstnavatelé vidí skutečné výsledky tvé práce, místo aby o nich jen četli v životopisu.",
+    "portfolioImageAlt": "Portfolio",
+    "certsHeading": "Tvé certifikáty",
+    "certsIntro": "Tvé certifikáty jsou ve FlexWelder Passport uloženy na jednom bezpečném místě a vždy dostupné online. Systém sleduje termíny platnosti a upozorňuje, když je třeba obnovit oprávnění — ty i tvůj zaměstnavatel tak máte jistotu, že kvalifikace jsou aktuální a ověřené.",
+    "certImageAlt": "Certifikát",
+    "stepsHeading": "Tvůj digitální pas ve 3 jednoduchých krocích",
+    "stepsIntro": "Vytvořit profesionální životopis svářeče nikdy nebylo tak jednoduché. Ve FlexWelder Passport vyplníš data jen jednou a systém automaticky vygeneruje digitální životopis připravený ke sdílení online nebo ke stažení v PDF.",
+    "stepImageAlt": "Krok",
+    "steps": [
+      {
+        "n": "01",
+        "title": "Doplň si zkušenosti a přidej certifikáty"
+      },
+      {
+        "n": "02",
+        "title": "Přilož fotografie ke svému portfoliu"
+      },
+      {
+        "n": "03",
+        "title": "Vygeneruj online životopis a pošli odkaz zaměstnavateli během několika sekund"
+      }
+    ]
+  },
+  "download": {
+    "h1": "Stáhni si bezplatnou aplikaci FlexWelder Passport",
+    "p1": "Vytvoř si digitální pas svářeče a měj všechny kvalifikace stále po ruce. Aplikace je zcela zdarma a je k dispozici pro zařízení s iOS i Androidem.",
+    "p2": "Díky aplikaci za pár minut vytvoříš profesionální životopis, jedním kliknutím ho sdílíš se zaměstnavatelem a hlídáš platnost svých oprávnění. Konec posílání dokumentů e-mailem v několika verzích.",
+    "screenAlts": {
+      "portfolio": "Obrazovka portfolia v aplikaci FlexWelder",
+      "cert": "Obrazovka certifikátů v aplikaci FlexWelder",
+      "profile": "Obrazovka profilu v aplikaci FlexWelder"
+    },
+    "testimonialsHeading": "Co říkají uživatelé aplikace?",
+    "testimonialsIntro": "Svářeči oceňují především jednoduchost, přehlednost a reálnou podporu v každodenní práci. Pro mnohé z nich je FlexWelder Passport prvním nástrojem, který sjednotí certifikáty, zkušenosti a portfolio na jednom místě.",
+    "testimonials": [
+      {
+        "text": "Konečně mám všechny certifikáty na jednom místě. Už nemusím hledat dokumenty v telefonu ani posílat několik verzí životopisu. Pošlu odkaz a téma je vyřešené.",
+        "author": "Michał",
+        "role": "Svářeč TIG (Německo)"
+      },
+      {
+        "text": "Nejvíc se mi líbí upozornění na konec platnosti oprávnění. Díky tomu jsem nezmeškal obnovu certifikátu a nepřišel o zakázku.",
+        "author": "Tomasz",
+        "role": "Svářeč ocelových konstrukcí"
+      },
+      {
+        "text": "Portfolio je game changer. Můžu ukázat sváry a realizace, ne jen psát o zkušenostech. Zaměstnavatelé hned vidí kvalitu.",
+        "author": "Kamil",
+        "role": "Montér / svářeč MIG-MAG"
+      },
+      {
+        "text": "Aplikace je jednoduchá a intuitivní. Profil jsem si nastavil za necelých dvacet minut a hned měl profesionální životopis v PDF.",
+        "author": "Adrian",
+        "role": "Operátor svářecího robota"
+      },
+      {
+        "text": "Při zahraničních pohovorech je to obrovské usnadnění. Vše mám v angličtině, můžu sdílet odkaz a nemusím vše překládat zvlášť.",
+        "author": "Łukasz",
+        "role": "Průmyslový svářeč (Nizozemsko)"
+      },
+      {
+        "text": "Konečně něco vytvořeného přímo pro svářeče, ne další obecný pracovní portál. Je vidět, že aplikace rozumí realitě naší branže.",
+        "author": "Paweł",
+        "role": "Svářeč vysokotlakých potrubí"
+      }
+    ]
+  },
+  "events": {
+    "kicker": "Akce",
+    "h1": "Sejdeme se naživo",
+    "intro": "Oborové akce, kterých se účastníme nebo které pořádáme. Mrkni na detaily a přidej se.",
+    "ctaLearnMore": "Zjistit více",
+    "items": [
+      {
+        "title": "HeatUp #2",
+        "subtitle": "Setkání svářečské branže",
+        "description": "Druhý ročník konference HeatUp — prostor pro výměnu zkušeností pro svářeče, certifikační instituce a výrobní firmy. Přednášky, panelové diskuse a networking.",
+        "url": "https://www.heatup.pro/",
+        "tag": "Setkání"
+      },
+      {
+        "title": "AWS CWI",
+        "subtitle": "První skupina v Polsku — 8.–13. června 2026, Żory",
+        "description": "Školení a oficiální zkouška AWS CWI v jednom termínu. Pro držitele diplomu IIW (IWE/IWT/IWS/IWI).",
+        "url": "https://www.cwi.flexwelder.com",
+        "tag": "Školení"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h1": "Časté dotazy",
+    "intro": "Vše, co potřebuješ vědět o FlexWelder Passport. Nenašel jsi odpověď? Napiš nám přes formulář v aplikaci.",
+    "groups": [
+      {
+        "category": "Obecné",
+        "items": [
+          {
+            "q": "Co je aplikace FlexWelder?",
+            "a": "FlexWelder je aplikace, která vytváří <strong>digitální profesní pas svářeče</strong>, kde si na jednom místě uložíš certifikáty, zkušenosti, životopis a portfolio prací."
+          },
+          {
+            "q": "Pro koho je aplikace FlexWelder určena?",
+            "a": "Pro svářeče, montéry, zaměstnavatele, personální agentury a certifikační instituce."
+          },
+          {
+            "q": "Nahrazuje FlexWelder životopis?",
+            "a": "Ano. FlexWelder <strong>nahrazuje tradiční životopis v PDF</strong> sjednoceným digitálním formátem profesního profilu."
+          }
+        ]
+      },
+      {
+        "category": "Účet a registrace",
+        "items": [
+          {
+            "q": "Jak si v aplikaci založím účet?",
+            "a": "Účet si zakládáš přímo v mobilní aplikaci zadáním základních údajů a výběrem typu účtu."
+          },
+          {
+            "q": "Můžu mít víc než jeden účet?",
+            "a": "Ne. Jeden uživatel = jeden e-mailový účet, přiřazený k jedné roli."
+          },
+          {
+            "q": "Můžu svůj účet smazat?",
+            "a": "Ano. Můžeš požádat o smazání účtu v souladu se zásadami ochrany osobních údajů."
+          }
+        ]
+      },
+      {
+        "category": "Certifikáty a dokumenty",
+        "items": [
+          {
+            "q": "Jak přidám svářečský certifikát?",
+            "a": "Certifikát můžeš přidat jako fotografii nebo PDF soubor přímo v aplikaci."
+          },
+          {
+            "q": "Jsou mé certifikáty ověřovány?",
+            "a": "Dokumenty mohou být <strong>automaticky kategorizovány a analyzovány AI</strong>; ověření mohou provést oprávněné instituce."
+          },
+          {
+            "q": "Můžu přidat certifikáty z různých zemí?",
+            "a": "Ano. Aplikace neomezuje zemi původu certifikátu."
+          }
+        ]
+      },
+      {
+        "category": "Portfolio a fotografie svárů",
+        "items": [
+          {
+            "q": "Můžu přidávat fotografie svých prací?",
+            "a": "Ano. Můžeš si vytvořit <strong>portfolio fotografií provedených svárů a projektů</strong>."
+          },
+          {
+            "q": "Jak funguje analýza fotografií svárů pomocí AI?",
+            "a": "Systém podporuje <strong>předběžné posouzení kvality svárů</strong> na základě fotografií. Pozn.: AI analýza nenahrazuje hodnocení zkušebního orgánu (povinná informace)."
+          }
+        ]
+      },
+      {
+        "category": "Sdílení profilu",
+        "items": [
+          {
+            "q": "Jak můžu profil sdílet se zaměstnavatelem?",
+            "a": "Profil můžeš sdílet jako odkaz nebo udělit přístup zaměstnavateli či agentuře."
+          },
+          {
+            "q": "Vidí zaměstnavatel všechna má data?",
+            "a": "Pouze ta, která sám sdílíš. Máš kontrolu nad viditelností údajů."
+          }
+        ]
+      },
+      {
+        "category": "Bezpečnost a data",
+        "items": [
+          {
+            "q": "Jsou má data v bezpečí?",
+            "a": "Ano. Data jsou ukládána a zpracovávána v souladu s GDPR a platnými předpisy."
+          },
+          {
+            "q": "Komu patří má data?",
+            "a": "Tobě. FlexWelder funguje jako nástroj pro správu dat a nečiní si na ně nárok."
+          }
+        ]
+      },
+      {
+        "category": "Technické",
+        "items": [
+          {
+            "q": "Je aplikace zdarma?",
+            "a": "Základní funkčnost je zdarma; část funkcí může být dostupná v placeném modelu (podle verze)."
+          },
+          {
+            "q": "Na jakých zařízeních aplikace funguje?",
+            "a": "Aplikace funguje na chytrých telefonech s Androidem (Google Play) a iOS (App Store)."
+          },
+          {
+            "q": "Můžu aplikaci používat v zahraničí?",
+            "a": "Ano. Aplikace je dostupná mezinárodně."
+          }
+        ]
+      },
+      {
+        "category": "Podpora",
+        "items": [
+          {
+            "q": "Co dělat, když mám s aplikací problém?",
+            "a": "Napiš nám přes kontaktní formulář nebo na e-mail uvedený v aplikaci."
+          },
+          {
+            "q": "Nabízí FlexWelder technickou podporu?",
+            "a": "Ano. Poskytujeme technickou podporu všem uživatelům aplikace."
+          }
+        ]
+      }
+    ]
+  },
+  "documents": {
+    "kicker": "Dokumenty",
+    "h1": "Dokumenty a podmínky",
+    "intro": "Úplné verze dokumentů upravujících používání platformy FlexWelder a naší školicí nabídky.",
+    "cta": "Číst dokument",
+    "items": [
+      {
+        "slug": "polityka-prywatnosci",
+        "title": "Zásady ochrany osobních údajů",
+        "subtitle": "Jak zpracováváme osobní údaje"
+      },
+      {
+        "slug": "regulamin-serwisu",
+        "title": "Obchodní podmínky FlexWelder",
+        "subtitle": "Pravidla používání platformy a aplikace"
+      },
+      {
+        "slug": "regulamin-aws-cwi",
+        "title": "Podmínky účasti AWS CWI",
+        "subtitle": "Podmínky účasti na kurzu"
+      },
+      {
+        "slug": "regulamin-uslug-szkoleniowych",
+        "title": "Podmínky školicích služeb",
+        "subtitle": "Obecné podmínky školení"
+      }
+    ]
+  },
+  "cwiBanner": {
+    "segments": [
+      "AWS CWI",
+      "Certifikovaný inspektor svařování",
+      "Červen 2026",
+      "Školení + oficiální zkouška"
+    ],
+    "cta": "Přihlásit se"
+  }
+}

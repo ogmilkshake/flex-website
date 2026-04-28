@@ -1,0 +1,418 @@
+{
+  "common": {
+    "downloadCta": "App herunterladen",
+    "learnMore": "Mehr erfahren",
+    "appStoreLabel": "Laden im",
+    "appStoreName": "App Store",
+    "appStoreAria": "Im App Store laden",
+    "googlePlayName": "Google Play",
+    "googlePlayAria": "Bei Google Play herunterladen",
+    "rating": "5 von 5",
+    "comingSoon": "Seite in Vorbereitung",
+    "polishVersionNotice": "Dieses Dokument ist nur in polnischer Sprache verfügbar — die polnische Fassung ist rechtlich verbindlich.",
+    "comingSoonInline": "Der Inhalt wird in Kürze veröffentlicht."
+  },
+  "metadata": {
+    "siteTitle": "FlexWelder Passport — Digitaler Schweißerpass",
+    "siteTitleTemplate": "%s | FlexWelder Passport",
+    "siteDescription": "Europas erster digitaler Schweißerpass. Verwalte deine Zertifikate, baue dein Portfolio auf und teile deine Qualifikationen mit einem Klick.",
+    "aboutTitle": "Über die App",
+    "downloadTitle": "App herunterladen",
+    "faqTitle": "Häufig gestellte Fragen (FAQ)",
+    "eventsTitle": "Veranstaltungen",
+    "aboutCompanyTitle": "Über uns",
+    "companyDataTitle": "Firmendaten",
+    "documentsTitle": "Dokumente",
+    "privacyDocTitle": "Datenschutzerklärung",
+    "serviceTermsTitle": "FlexWelder Nutzungsbedingungen",
+    "cwiTermsTitle": "AWS-CWI Teilnahmebedingungen",
+    "trainingTermsTitle": "Bedingungen für Schulungsdienstleistungen"
+  },
+  "nav": {
+    "logoAria": "FlexWelder",
+    "menuAria": "Menü öffnen",
+    "about": "Über die App",
+    "events": "Veranstaltungen",
+    "faq": "FAQ",
+    "languageAria": "Sprache wählen"
+  },
+  "footer": {
+    "tagline": "Europas erster digitaler Schweißerpass. Alle Qualifikationen in einer App.",
+    "navTitle": "Navigation",
+    "downloadTitle": "App herunterladen",
+    "home": "Startseite",
+    "about": "Über die App",
+    "download": "Download",
+    "faq": "FAQ",
+    "events": "Veranstaltungen",
+    "rights": "Alle Rechte vorbehalten.",
+    "companyTitle": "Unternehmen",
+    "aboutCompany": "Über uns",
+    "companyData": "Firmendaten",
+    "documents": "Dokumente"
+  },
+  "home": {
+    "kicker": "Digitaler Schweißerpass",
+    "h1Line1": "Europas erster",
+    "h1Line2": "digitaler",
+    "h1Line3": "Schweißerpass",
+    "intro": "Verwalte deine Zertifikate, baue ein professionelles Portfolio auf und teile deine Qualifikationen mit einem Klick. Alles in einer kostenlosen mobilen App.",
+    "featuresHeading": "Modernes Qualifikationsmanagement für Schweißer",
+    "featuresIntro": "FlexWelder Passport ist eine kostenlose mobile App, die deine Zertifikate, Berufserfahrung und dein Portfolio an einem Ort organisiert. Mit deinem digitalen Profil hast du deine Qualifikationen jederzeit zur Hand und kannst sie in Sekunden mit einem Arbeitgeber teilen.",
+    "features": [
+      {
+        "n": "01",
+        "title": "Behalte deine Qualifikationen im Griff",
+        "body": "Erfasse deine Zertifikate und Erfahrung an einem Ort. Dein digitales Profil ist der Nachweis deiner Fähigkeiten — immer griffbereit."
+      },
+      {
+        "n": "02",
+        "title": "Immer aktuelle Zertifikate",
+        "body": "Verpasse nie wieder eine Verlängerungsfrist. FlexWelder Passport erinnert dich automatisch, wenn ein Zertifikat abläuft."
+      },
+      {
+        "n": "03",
+        "title": "Schnellerer Weg zum nächsten Job",
+        "body": "Mit deinem verifizierten Profil im FlexWelder Passport sehen Recruiter deine Qualifikationen sofort — ohne Papierkram, ohne Wartezeit."
+      }
+    ],
+    "valueHeading1": "Deine Karriere.",
+    "valueHeading2": "Ein Werkzeug.",
+    "valueP1": "Die FlexWelder-App fungiert als digitaler Berufspass und ermöglicht dir, Schweißzertifikate, deinen Schweißer-Lebenslauf sowie ein Portfolio mit Fotos deiner Arbeiten zu speichern und zu verwalten — alles an einem geordneten Ort.",
+    "valueP2": "FlexWelder nutzt KI, um Schweißnaht-Fotos automatisch zu analysieren und von Nutzern hochgeladene Dokumente zu verarbeiten und zu kategorisieren. Das System unterstützt eine erste Bewertung der Schweißnahtqualität und beschleunigt die Dokumentenprüfung.",
+    "testimonialsKicker": "Stimmen",
+    "testimonialsHeading": "Das sagen unsere Nutzer",
+    "testimonialsIntro": "Erfahre, wie Schweißer FlexWelder Passport bewerten und wie die App sie im Arbeitsalltag und bei Bewerbungen unterstützt.",
+    "testimonials": [
+      {
+        "text": "Endlich habe ich alle Zertifikate an einem Ort und muss sie nicht jedes Mal einzeln verschicken. Ich teile einen Link zu meinem Profil und der Arbeitgeber sieht meine Qualifikationen sofort.",
+        "author": "Michał K.",
+        "role": "WIG-Schweißer (Edelstahl)"
+      },
+      {
+        "text": "Am meisten schätze ich die Erinnerungen an ablaufende Berechtigungen. Dank der App habe ich die Verlängerung meines Zertifikats nicht verpasst und konnte ohne Unterbrechung am Projekt weiterarbeiten.",
+        "author": "Tomasz W.",
+        "role": "Schweißer für Stahlkonstruktionen"
+      },
+      {
+        "text": "Das Portfolio in der App ist ein großer Pluspunkt. Ich kann meine Projekte und die Qualität meiner Schweißnähte zeigen, statt nur über Erfahrung im Lebenslauf zu schreiben.",
+        "author": "Kamil R.",
+        "role": "MIG/MAG-Schweißer"
+      }
+    ],
+    "ctaHeading": "Erstelle deinen digitalen Schweißerpass",
+    "ctaSub": "Die App ist komplett kostenlos. Verfügbar für iOS und Android."
+  },
+  "about": {
+    "kicker": "Eine digitale Revolution in der Schweißbranche",
+    "h1Line1": "Europas erster",
+    "h1Line2": "digitaler",
+    "h1Line3": "Schweißerpass",
+    "intro": "Verwalte deine Zertifikate, baue ein professionelles Portfolio auf und zeige die Qualität deiner Arbeit an einem Ort.",
+    "techHeading": "Technologie, die Ordnung in die Schweißbranche bringt",
+    "techIntro": "FlexWelder Passport automatisiert die Qualifikationsprüfung, vereinfacht die Rekrutierung und stärkt das professionelle Image von Schweißern.",
+    "features": [
+      {
+        "n": "01",
+        "title": "Digitaler Schweißerpass",
+        "body": "Ein modernes Berufsprofil, das automatisch einen professionellen Lebenslauf online und als PDF erstellt. Alle Daten — Erfahrung, Zertifikate, Projekte und Verfügbarkeit — an einem Ort."
+      },
+      {
+        "n": "02",
+        "title": "Zertifikatsverwaltung",
+        "body": "Automatische Überwachung der Gültigkeitsdaten und Benachrichtigungen, wenn eine Verlängerung ansteht. Schnelle Dokumentenprüfung reduziert das Risiko, jemanden mit veralteten Qualifikationen einzustellen."
+      },
+      {
+        "n": "03",
+        "title": "Professionelles Portfolio",
+        "body": "Platz für Fotos ausgeführter Schweißnähte und realisierter Projekte. Arbeitgeber sehen die tatsächliche Qualität der Arbeit — nicht nur eine Aufzählung von Kompetenzen im Lebenslauf."
+      },
+      {
+        "n": "04",
+        "title": "Schweißnahtanalyse mit KI",
+        "body": "Das System unterstützt die Bewertung der Schweißnahtqualität anhand von Fotos gemäß geltenden Normen. Es reduziert die Subjektivität der Sichtprüfung und beschleunigt den Verifizierungsprozess."
+      },
+      {
+        "n": "05",
+        "title": "Intelligentes Job-Matching",
+        "body": "Ein geplantes Modul wird Stellenangebote automatisch mit Zertifikaten, Erfahrung und Standort des Schweißers abgleichen. Ziel ist eine kürzere Rekrutierung und eine präzisere Verbindung zwischen Kandidaten und Projekten."
+      },
+      {
+        "n": "06",
+        "title": "Berufliche Entwicklung & Markttrends",
+        "body": "Ein geplantes Modul präsentiert aktuelle Markttrends, den Bedarf an bestimmten Qualifikationen und Empfehlungen zur Karriereentwicklung. Es hilft Schweißern, ihre nächsten Zertifizierungen bewusst zu planen."
+      }
+    ],
+    "stats": [
+      {
+        "value": "2 Mio.+",
+        "label": "Produktionsbetriebe in der EU"
+      },
+      {
+        "value": "200+",
+        "label": "Registrierte Schweißer"
+      },
+      {
+        "value": "100+",
+        "label": "Zertifizierungsstellen in der EU"
+      },
+      {
+        "value": "1,5 Mio.",
+        "label": "Schweißer in Europa"
+      }
+    ],
+    "portfolioHeading": "Dein Portfolio",
+    "portfolioIntro": "Dein Portfolio in der FlexWelder-App ist eine digitale Präsentation deiner besten Schweißarbeiten — Fotos und Videos, die die Qualität deiner Schweißnähte und Projekte zeigen. Eine praktische Ergänzung zum Welder Passport, die Arbeitgebern echte Arbeitsergebnisse zeigt — statt nur darüber im Lebenslauf zu lesen.",
+    "portfolioImageAlt": "Portfolio",
+    "certsHeading": "Deine Zertifikate",
+    "certsIntro": "Deine Zertifikate im FlexWelder Passport werden an einem sicheren Ort gespeichert und sind jederzeit online verfügbar. Das System überwacht die Gültigkeitsdaten und erinnert dich an fällige Verlängerungen — so können du und dein Arbeitgeber sicher sein, dass deine Qualifikationen aktuell und verifiziert sind.",
+    "certImageAlt": "Zertifikat",
+    "stepsHeading": "Dein digitaler Pass in 3 einfachen Schritten",
+    "stepsIntro": "Einen professionellen Schweißer-Lebenslauf zu erstellen war noch nie so einfach. Im FlexWelder Passport gibst du deine Daten nur einmal ein — das System generiert automatisch einen digitalen Lebenslauf, fertig zum Online-Teilen oder als PDF-Download.",
+    "stepImageAlt": "Schritt",
+    "steps": [
+      {
+        "n": "01",
+        "title": "Ergänze deine Erfahrung und füge Zertifikate hinzu"
+      },
+      {
+        "n": "02",
+        "title": "Lade Fotos in dein Portfolio hoch"
+      },
+      {
+        "n": "03",
+        "title": "Erstelle einen Online-Lebenslauf und sende den Link in Sekunden an deinen Arbeitgeber"
+      }
+    ]
+  },
+  "download": {
+    "h1": "Lade die kostenlose FlexWelder Passport App herunter",
+    "p1": "Erstelle deinen digitalen Schweißerpass und habe alle Qualifikationen immer griffbereit. Die App ist komplett kostenlos und verfügbar für Geräte mit iOS und Android.",
+    "p2": "Mit der App erstellst du in wenigen Minuten einen professionellen Lebenslauf, teilst ihn per Klick mit einem Arbeitgeber und behältst die Gültigkeit deiner Berechtigungen im Blick. Schluss mit dem Versand von Dokumenten per E-Mail in mehreren Versionen.",
+    "screenAlts": {
+      "portfolio": "Portfolio-Bildschirm in der FlexWelder-App",
+      "cert": "Zertifikate-Bildschirm in der FlexWelder-App",
+      "profile": "Profil-Bildschirm in der FlexWelder-App"
+    },
+    "testimonialsHeading": "Was unsere Nutzer sagen",
+    "testimonialsIntro": "Schweißer schätzen vor allem die Einfachheit, Übersichtlichkeit und echte Unterstützung im Arbeitsalltag. Für viele ist FlexWelder Passport das erste Werkzeug, das Zertifikate, Erfahrung und Portfolio an einem Ort zusammenführt.",
+    "testimonials": [
+      {
+        "text": "Endlich habe ich alle Zertifikate an einem Ort. Ich muss nicht mehr Dokumente im Handy suchen oder mehrere Versionen meines Lebenslaufs verschicken. Ich teile einen Link und das Thema ist erledigt.",
+        "author": "Michał",
+        "role": "WIG-Schweißer (Deutschland)"
+      },
+      {
+        "text": "Am besten gefällt mir die Erinnerung an ablaufende Berechtigungen. Dadurch habe ich die Verlängerung meines Zertifikats nicht verpasst und keinen Auftrag verloren.",
+        "author": "Tomasz",
+        "role": "Schweißer für Stahlkonstruktionen"
+      },
+      {
+        "text": "Das Portfolio ist ein Game Changer. Ich kann meine Schweißnähte und Projekte zeigen, statt nur über Erfahrung zu schreiben. Arbeitgeber sehen die Qualität sofort.",
+        "author": "Kamil",
+        "role": "Monteur / MIG-MAG-Schweißer"
+      },
+      {
+        "text": "Die App ist einfach und intuitiv. Ich habe mein Profil in einer Viertelstunde angelegt und sofort einen professionellen PDF-Lebenslauf gehabt.",
+        "author": "Adrian",
+        "role": "Bediener eines Schweißroboters"
+      },
+      {
+        "text": "Bei Bewerbungen im Ausland ist das eine enorme Erleichterung. Ich habe alles auf Englisch, kann den Link teilen und muss nicht jede Kleinigkeit einzeln übersetzen.",
+        "author": "Łukasz",
+        "role": "Industrieschweißer (Niederlande)"
+      },
+      {
+        "text": "Endlich etwas, das speziell für Schweißer gemacht wurde — und nicht wieder ein generisches Jobportal. Man merkt, dass die App die Realität unserer Branche versteht.",
+        "author": "Paweł",
+        "role": "Schweißer für Hochdruckrohre"
+      }
+    ]
+  },
+  "events": {
+    "kicker": "Veranstaltungen",
+    "h1": "Treffen wir uns persönlich",
+    "intro": "Branchenveranstaltungen, an denen wir teilnehmen oder die wir organisieren. Sieh dir die Details an und sei dabei.",
+    "ctaLearnMore": "Mehr erfahren",
+    "items": [
+      {
+        "title": "HeatUp #2",
+        "subtitle": "Treffen der Schweißbranche",
+        "description": "Die zweite Ausgabe der HeatUp-Konferenz — ein Raum für Schweißer, Zertifizierungsstellen und Produktionsbetriebe zum Erfahrungsaustausch. Vorträge, Podiumsdiskussionen und Networking.",
+        "url": "https://www.heatup.pro/",
+        "tag": "Treffen"
+      },
+      {
+        "title": "AWS CWI",
+        "subtitle": "Erster Jahrgang in Polen — 8.–13. Juni 2026, Żory",
+        "description": "Schulung und die offizielle AWS-CWI-Prüfung in einem Termin. Für Inhaber eines IIW-Diploms (IWE/IWT/IWS/IWI).",
+        "url": "https://www.cwi.flexwelder.com",
+        "tag": "Schulung"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h1": "Häufig gestellte Fragen",
+    "intro": "Alles, was du über FlexWelder Passport wissen musst. Keine Antwort gefunden? Kontaktiere uns über das Formular in der App.",
+    "groups": [
+      {
+        "category": "Allgemein",
+        "items": [
+          {
+            "q": "Was ist die FlexWelder-App?",
+            "a": "FlexWelder ist eine App, die einen <strong>digitalen Berufspass für Schweißer</strong> erstellt — hier speicherst du Zertifikate, Berufserfahrung, Lebenslauf und ein Portfolio deiner Arbeiten an einem Ort."
+          },
+          {
+            "q": "Für wen ist die FlexWelder-App?",
+            "a": "Für Schweißer, Monteure, Arbeitgeber, Personalvermittler und Zertifizierungsstellen."
+          },
+          {
+            "q": "Ersetzt FlexWelder einen Lebenslauf?",
+            "a": "Ja. FlexWelder <strong>ersetzt den klassischen PDF-Lebenslauf</strong> durch ein einheitliches, digitales Format des Berufsprofils."
+          }
+        ]
+      },
+      {
+        "category": "Konto & Registrierung",
+        "items": [
+          {
+            "q": "Wie erstelle ich ein Konto in der App?",
+            "a": "Du legst dein Konto direkt in der mobilen App an, indem du Basisdaten angibst und einen Kontotyp auswählst."
+          },
+          {
+            "q": "Kann ich mehr als ein Konto haben?",
+            "a": "Nein. Ein Nutzer = ein E-Mail-Konto, das einer Rolle zugewiesen ist."
+          },
+          {
+            "q": "Kann ich mein Konto löschen?",
+            "a": "Ja. Du kannst die Löschung deines Kontos gemäß Datenschutzerklärung beantragen."
+          }
+        ]
+      },
+      {
+        "category": "Zertifikate & Dokumente",
+        "items": [
+          {
+            "q": "Wie füge ich ein Schweißerzertifikat hinzu?",
+            "a": "Du kannst ein Zertifikat als Foto oder PDF direkt in der App hinzufügen."
+          },
+          {
+            "q": "Werden meine Zertifikate verifiziert?",
+            "a": "Dokumente können <strong>automatisch durch KI kategorisiert und analysiert</strong> werden; eine Verifizierung kann durch berechtigte Stellen erfolgen."
+          },
+          {
+            "q": "Kann ich Zertifikate aus verschiedenen Ländern hinzufügen?",
+            "a": "Ja. Die App schränkt das Herkunftsland eines Zertifikats nicht ein."
+          }
+        ]
+      },
+      {
+        "category": "Portfolio & Schweißnahtfotos",
+        "items": [
+          {
+            "q": "Kann ich Fotos meiner Arbeiten hinzufügen?",
+            "a": "Ja. Du kannst ein <strong>Portfolio aus Fotos ausgeführter Schweißnähte und Projekte</strong> aufbauen."
+          },
+          {
+            "q": "Wie funktioniert die KI-Analyse von Schweißnahtfotos?",
+            "a": "Das System unterstützt eine <strong>erste Bewertung der Schweißnahtqualität</strong> anhand von Fotos. Hinweis: Die KI-Analyse ersetzt nicht die Beurteilung eines Prüfers (Pflichthinweis)."
+          }
+        ]
+      },
+      {
+        "category": "Profil teilen",
+        "items": [
+          {
+            "q": "Wie kann ich mein Profil mit einem Arbeitgeber teilen?",
+            "a": "Du kannst dein Profil als Link teilen oder einem Arbeitgeber bzw. einer Agentur Zugriff gewähren."
+          },
+          {
+            "q": "Sieht der Arbeitgeber alle meine Daten?",
+            "a": "Nur die, die du freigibst. Du kontrollierst die Sichtbarkeit deiner Daten."
+          }
+        ]
+      },
+      {
+        "category": "Sicherheit & Daten",
+        "items": [
+          {
+            "q": "Sind meine Daten sicher?",
+            "a": "Ja. Die Daten werden gemäß DSGVO und geltenden Vorschriften gespeichert und verarbeitet."
+          },
+          {
+            "q": "Wem gehören meine Daten?",
+            "a": "Dir. FlexWelder fungiert als Werkzeug zur Datenverwaltung und übernimmt keine Rechte daran."
+          }
+        ]
+      },
+      {
+        "category": "Technisch",
+        "items": [
+          {
+            "q": "Ist die App kostenlos?",
+            "a": "Die Grundfunktionen sind kostenlos; einige Funktionen können je nach Version kostenpflichtig sein."
+          },
+          {
+            "q": "Auf welchen Geräten läuft die App?",
+            "a": "Die App läuft auf Smartphones mit Android (Google Play) und iOS (App Store)."
+          },
+          {
+            "q": "Kann ich die App im Ausland nutzen?",
+            "a": "Ja. Die App ist international verfügbar."
+          }
+        ]
+      },
+      {
+        "category": "Support",
+        "items": [
+          {
+            "q": "Was tue ich bei Problemen mit der App?",
+            "a": "Kontaktiere uns über das Kontaktformular oder die in der App angegebene E-Mail-Adresse."
+          },
+          {
+            "q": "Bietet FlexWelder technischen Support?",
+            "a": "Ja. Wir bieten technischen Support für alle Nutzer der App."
+          }
+        ]
+      }
+    ]
+  },
+  "documents": {
+    "kicker": "Dokumente",
+    "h1": "Dokumente und Bedingungen",
+    "intro": "Vollständige Fassungen der Dokumente, die die Nutzung der FlexWelder-Plattform und unseres Schulungsangebots regeln.",
+    "cta": "Dokument lesen",
+    "items": [
+      {
+        "slug": "polityka-prywatnosci",
+        "title": "Datenschutzerklärung",
+        "subtitle": "Wie wir personenbezogene Daten verarbeiten"
+      },
+      {
+        "slug": "regulamin-serwisu",
+        "title": "FlexWelder Nutzungsbedingungen",
+        "subtitle": "Regeln zur Nutzung der Plattform und App"
+      },
+      {
+        "slug": "regulamin-aws-cwi",
+        "title": "AWS-CWI Teilnahmebedingungen",
+        "subtitle": "Bedingungen für die Kursteilnahme"
+      },
+      {
+        "slug": "regulamin-uslug-szkoleniowych",
+        "title": "Bedingungen für Schulungsdienstleistungen",
+        "subtitle": "Allgemeine Schulungsbedingungen"
+      }
+    ]
+  },
+  "cwiBanner": {
+    "segments": [
+      "AWS CWI",
+      "Zertifizierter Schweißinspektor",
+      "Juni 2026",
+      "Schulung + offizielle Prüfung"
+    ],
+    "cta": "Bewerben"
+  }
+}

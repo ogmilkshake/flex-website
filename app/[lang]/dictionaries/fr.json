@@ -1,0 +1,418 @@
+{
+  "common": {
+    "downloadCta": "Télécharger l'application",
+    "learnMore": "En savoir plus",
+    "appStoreLabel": "Télécharger sur l'",
+    "appStoreName": "App Store",
+    "appStoreAria": "Télécharger sur l'App Store",
+    "googlePlayName": "Google Play",
+    "googlePlayAria": "Disponible sur Google Play",
+    "rating": "5 sur 5",
+    "comingSoon": "Page en préparation",
+    "polishVersionNotice": "Ce document est disponible uniquement en polonais — la version polonaise fait foi.",
+    "comingSoonInline": "Le contenu sera publié prochainement."
+  },
+  "metadata": {
+    "siteTitle": "FlexWelder Passport — Passeport numérique du soudeur",
+    "siteTitleTemplate": "%s | FlexWelder Passport",
+    "siteDescription": "Le premier passeport numérique du soudeur en Europe. Gère tes certificats, construis ton portfolio et partage tes qualifications en un clic.",
+    "aboutTitle": "À propos de l'application",
+    "downloadTitle": "Télécharger l'application",
+    "faqTitle": "Questions fréquentes (FAQ)",
+    "eventsTitle": "Événements",
+    "aboutCompanyTitle": "À propos",
+    "companyDataTitle": "Données de l’entreprise",
+    "documentsTitle": "Documents",
+    "privacyDocTitle": "Politique de confidentialité",
+    "serviceTermsTitle": "Conditions d’utilisation FlexWelder",
+    "cwiTermsTitle": "Conditions de participation AWS CWI",
+    "trainingTermsTitle": "Conditions des services de formation"
+  },
+  "nav": {
+    "logoAria": "FlexWelder",
+    "menuAria": "Ouvrir le menu",
+    "about": "À propos",
+    "events": "Événements",
+    "faq": "FAQ",
+    "languageAria": "Choisir la langue"
+  },
+  "footer": {
+    "tagline": "Le premier passeport numérique du soudeur en Europe. Toutes tes qualifications dans une seule application.",
+    "navTitle": "Navigation",
+    "downloadTitle": "Télécharger l'application",
+    "home": "Accueil",
+    "about": "À propos",
+    "download": "Télécharger",
+    "faq": "FAQ",
+    "events": "Événements",
+    "rights": "Tous droits réservés.",
+    "companyTitle": "Entreprise",
+    "aboutCompany": "À propos",
+    "companyData": "Données de l’entreprise",
+    "documents": "Documents"
+  },
+  "home": {
+    "kicker": "Passeport numérique du soudeur",
+    "h1Line1": "Le premier",
+    "h1Line2": "passeport numérique",
+    "h1Line3": "du soudeur en Europe",
+    "intro": "Gère tes certificats, construis un portfolio professionnel et partage tes qualifications en un clic. Tout dans une application mobile gratuite.",
+    "featuresHeading": "Une gestion moderne des qualifications du soudeur",
+    "featuresIntro": "FlexWelder Passport est une application mobile gratuite qui regroupe tes certificats, ton expérience et ton portfolio en un seul endroit. Avec ton profil numérique, tu as tes qualifications à portée de main et tu peux les partager avec un employeur en quelques secondes.",
+    "features": [
+      {
+        "n": "01",
+        "title": "Prends le contrôle de tes qualifications",
+        "body": "Enregistre tes certificats et ton expérience au même endroit. Ton profil numérique est la preuve de tes compétences, toujours à portée de main."
+      },
+      {
+        "n": "02",
+        "title": "Des certificats toujours à jour",
+        "body": "Ne rate plus aucune date de renouvellement. FlexWelder Passport te prévient automatiquement quand un certificat arrive à expiration."
+      },
+      {
+        "n": "03",
+        "title": "Un chemin plus rapide vers un nouveau poste",
+        "body": "Avec un profil vérifié dans FlexWelder Passport, les recruteurs voient tes qualifications immédiatement — sans paperasse, sans attente."
+      }
+    ],
+    "valueHeading1": "Ta carrière.",
+    "valueHeading2": "Un seul outil.",
+    "valueP1": "L'application FlexWelder fait office de passeport professionnel numérique : elle te permet de stocker et gérer tes certificats de soudage, ton CV de soudeur et un portfolio photo de tes réalisations — le tout dans un endroit organisé.",
+    "valueP2": "FlexWelder utilise l'IA pour analyser automatiquement les photos de soudures et pour traiter et catégoriser les documents envoyés par les utilisateurs. Le système soutient une première évaluation de la qualité des soudures et accélère la vérification des documents.",
+    "testimonialsKicker": "Témoignages",
+    "testimonialsHeading": "Ce que disent nos utilisateurs",
+    "testimonialsIntro": "Découvre comment les soudeurs évaluent FlexWelder Passport et comment l'application les accompagne dans leur travail quotidien et leurs recrutements.",
+    "testimonials": [
+      {
+        "text": "J'ai enfin tous mes certificats au même endroit et je n'ai plus besoin de les envoyer un par un. Je partage le lien de mon profil et l'employeur voit mes qualifications tout de suite.",
+        "author": "Michał K.",
+        "role": "Soudeur TIG (acier inoxydable)"
+      },
+      {
+        "text": "J'apprécie surtout les rappels concernant les habilitations qui expirent. Grâce à l'application, je n'ai pas raté le renouvellement de mon certificat et j'ai pu continuer le projet sans interruption.",
+        "author": "Tomasz W.",
+        "role": "Soudeur de structures métalliques"
+      },
+      {
+        "text": "Le portfolio dans l'application est un vrai plus. Je peux montrer mes réalisations et la qualité de mes soudures, au lieu de simplement décrire mon expérience dans un CV.",
+        "author": "Kamil R.",
+        "role": "Soudeur MIG/MAG"
+      }
+    ],
+    "ctaHeading": "Crée ton passeport numérique de soudeur",
+    "ctaSub": "L'application est entièrement gratuite. Disponible sur iOS et Android."
+  },
+  "about": {
+    "kicker": "Une révolution numérique dans la soudure",
+    "h1Line1": "Le premier",
+    "h1Line2": "passeport numérique",
+    "h1Line3": "du soudeur en Europe",
+    "intro": "Gère tes certificats, construis un portfolio professionnel et montre la qualité de ton travail en un seul endroit.",
+    "techHeading": "La technologie qui structure le secteur de la soudure",
+    "techIntro": "FlexWelder Passport automatise la vérification des qualifications, simplifie le recrutement et renforce l'image professionnelle des soudeurs.",
+    "features": [
+      {
+        "n": "01",
+        "title": "Passeport numérique du soudeur",
+        "body": "Un profil professionnel moderne qui génère automatiquement un CV soigné en version en ligne et PDF. Toutes les données — expérience, certificats, projets et disponibilité — au même endroit."
+      },
+      {
+        "n": "02",
+        "title": "Gestion des certificats",
+        "body": "Suivi automatique des dates d'expiration des qualifications et notifications à l'approche du renouvellement. Vérification rapide des documents et réduction du risque d'embaucher quelqu'un avec des qualifications périmées."
+      },
+      {
+        "n": "03",
+        "title": "Portfolio professionnel",
+        "body": "Un espace pour les photos de soudures réalisées et de projets en cours. L'employeur voit la qualité réelle du travail, pas seulement une liste de compétences sur un CV."
+      },
+      {
+        "n": "04",
+        "title": "Analyse des soudures par IA",
+        "body": "Le système soutient l'évaluation de la qualité des soudures à partir de photos, conformément aux normes en vigueur. Il réduit la subjectivité du contrôle visuel et accélère le processus de vérification."
+      },
+      {
+        "n": "05",
+        "title": "Mise en relation intelligente avec des offres",
+        "body": "Un module à venir permettra de faire correspondre automatiquement les offres d'emploi avec les certificats, l'expérience et la localisation du soudeur. L'objectif : raccourcir le recrutement et relier précisément les candidats aux projets."
+      },
+      {
+        "n": "06",
+        "title": "Évolution professionnelle et tendances du marché",
+        "body": "Un module à venir présentera les tendances actuelles du marché, la demande pour des qualifications spécifiques et des recommandations de carrière. Il aidera les soudeurs à planifier sereinement leurs prochaines certifications."
+      }
+    ],
+    "stats": [
+      {
+        "value": "2 M+",
+        "label": "Entreprises de production dans l'UE"
+      },
+      {
+        "value": "200+",
+        "label": "Soudeurs inscrits"
+      },
+      {
+        "value": "100+",
+        "label": "Organismes certificateurs dans l'UE"
+      },
+      {
+        "value": "1,5 M",
+        "label": "Soudeurs en Europe"
+      }
+    ],
+    "portfolioHeading": "Ton portfolio",
+    "portfolioIntro": "Ton portfolio dans l'application FlexWelder est une vitrine numérique de tes meilleures réalisations en soudage — photos et vidéos qui montrent la qualité de tes soudures et de tes projets. Un complément pratique au Welder Passport, qui permet aux employeurs de voir les vrais résultats de ton travail au lieu d'en lire seulement la description dans un CV.",
+    "portfolioImageAlt": "Portfolio",
+    "certsHeading": "Tes certificats",
+    "certsIntro": "Tes certificats dans FlexWelder Passport sont conservés dans un endroit sécurisé et toujours disponibles en ligne. Le système suit leurs dates d'expiration et te rappelle quand un renouvellement est nécessaire — toi et ton employeur avez ainsi la certitude que tes qualifications sont à jour et vérifiées.",
+    "certImageAlt": "Certificat",
+    "stepsHeading": "Ton passeport numérique en 3 étapes simples",
+    "stepsIntro": "Créer un CV de soudeur professionnel n'a jamais été aussi simple. Dans FlexWelder Passport, tu remplis tes données une seule fois, et le système génère automatiquement un CV numérique prêt à être partagé en ligne ou téléchargé en PDF.",
+    "stepImageAlt": "Étape",
+    "steps": [
+      {
+        "n": "01",
+        "title": "Complète ton expérience et ajoute tes certificats"
+      },
+      {
+        "n": "02",
+        "title": "Joins des photos à ton portfolio"
+      },
+      {
+        "n": "03",
+        "title": "Génère un CV en ligne et envoie le lien à ton employeur en quelques secondes"
+      }
+    ]
+  },
+  "download": {
+    "h1": "Télécharge l'application gratuite FlexWelder Passport",
+    "p1": "Construis ton passeport numérique de soudeur et garde toutes tes qualifications à portée de main. L'application est entièrement gratuite et disponible sur iOS et Android.",
+    "p2": "Avec l'application, tu crées un CV professionnel en quelques minutes, tu le partages avec un employeur en un clic et tu surveilles la validité de tes habilitations. Fini l'envoi de documents par e-mail en plusieurs versions.",
+    "screenAlts": {
+      "portfolio": "Écran portfolio dans l'application FlexWelder",
+      "cert": "Écran certificats dans l'application FlexWelder",
+      "profile": "Écran profil dans l'application FlexWelder"
+    },
+    "testimonialsHeading": "Ce que disent les utilisateurs de l'application",
+    "testimonialsIntro": "Les soudeurs apprécient avant tout la simplicité, la clarté et le soutien réel au quotidien. Pour beaucoup, FlexWelder Passport est le premier outil qui rassemble certificats, expérience et portfolio en un seul endroit.",
+    "testimonials": [
+      {
+        "text": "J'ai enfin tous mes certificats au même endroit. Je n'ai plus à chercher des documents dans mon téléphone ni à envoyer plusieurs versions de mon CV. Je partage un lien et c'est réglé.",
+        "author": "Michał",
+        "role": "Soudeur TIG (Allemagne)"
+      },
+      {
+        "text": "Ce que je préfère, c'est le rappel de la fin de validité des habilitations. Grâce à ça, je n'ai pas raté un renouvellement et je n'ai pas perdu de contrat.",
+        "author": "Tomasz",
+        "role": "Soudeur de structures métalliques"
+      },
+      {
+        "text": "Le portfolio change la donne. Je peux montrer mes soudures et mes réalisations, pas juste écrire sur mon expérience. Les employeurs voient la qualité tout de suite.",
+        "author": "Kamil",
+        "role": "Monteur / soudeur MIG-MAG"
+      },
+      {
+        "text": "L'application est simple et intuitive. J'ai créé mon profil en moins de vingt minutes et j'avais aussitôt un CV PDF professionnel.",
+        "author": "Adrian",
+        "role": "Opérateur de robot de soudage"
+      },
+      {
+        "text": "Pour les recrutements à l'étranger, c'est un énorme atout. Tout est en anglais, je peux partager le lien sans avoir à tout traduire séparément.",
+        "author": "Łukasz",
+        "role": "Soudeur industriel (Pays-Bas)"
+      },
+      {
+        "text": "Enfin un outil pensé spécifiquement pour les soudeurs, pas un énième portail d'emploi générique. On sent que l'application comprend la réalité de notre métier.",
+        "author": "Paweł",
+        "role": "Soudeur de tuyauteries haute pression"
+      }
+    ]
+  },
+  "events": {
+    "kicker": "Événements",
+    "h1": "Rencontrons-nous en personne",
+    "intro": "Événements professionnels auxquels nous participons ou que nous organisons. Découvre les détails et rejoins-nous.",
+    "ctaLearnMore": "En savoir plus",
+    "items": [
+      {
+        "title": "HeatUp #2",
+        "subtitle": "Rendez-vous du secteur de la soudure",
+        "description": "La deuxième édition de la conférence HeatUp — un espace d'échange pour les soudeurs, les organismes certificateurs et les entreprises de production. Conférences, tables rondes et networking.",
+        "url": "https://www.heatup.pro/",
+        "tag": "Rencontre"
+      },
+      {
+        "title": "AWS CWI",
+        "subtitle": "Première promotion en Pologne — 8–13 juin 2026, Żory",
+        "description": "Formation et examen officiel AWS CWI sur la même session. Pour les titulaires d’un diplôme IIW (IWE/IWT/IWS/IWI).",
+        "url": "https://www.cwi.flexwelder.com",
+        "tag": "Formation"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h1": "Questions fréquentes",
+    "intro": "Tout ce qu'il faut savoir sur FlexWelder Passport. Tu n'as pas trouvé de réponse ? Contacte-nous via le formulaire dans l'application.",
+    "groups": [
+      {
+        "category": "Général",
+        "items": [
+          {
+            "q": "Qu'est-ce que l'application FlexWelder ?",
+            "a": "FlexWelder est une application qui crée un <strong>passeport professionnel numérique du soudeur</strong>, où tu conserves tes certificats, ton expérience, ton CV et un portfolio de tes réalisations en un seul endroit."
+          },
+          {
+            "q": "À qui s'adresse l'application FlexWelder ?",
+            "a": "Aux soudeurs, monteurs, employeurs, agences de recrutement et organismes certificateurs."
+          },
+          {
+            "q": "FlexWelder remplace-t-il un CV ?",
+            "a": "Oui. FlexWelder <strong>remplace le CV PDF traditionnel</strong> en proposant un format numérique unifié pour ton profil professionnel."
+          }
+        ]
+      },
+      {
+        "category": "Compte et inscription",
+        "items": [
+          {
+            "q": "Comment créer un compte dans l'application ?",
+            "a": "Tu crées ton compte directement dans l'application mobile en renseignant les informations de base et en choisissant un type de compte."
+          },
+          {
+            "q": "Puis-je avoir plus d'un compte ?",
+            "a": "Non. Un utilisateur = un compte e-mail, attribué à un rôle unique."
+          },
+          {
+            "q": "Puis-je supprimer mon compte ?",
+            "a": "Oui. Tu peux demander la suppression de ton compte conformément à la politique de confidentialité."
+          }
+        ]
+      },
+      {
+        "category": "Certificats et documents",
+        "items": [
+          {
+            "q": "Comment ajouter un certificat de soudage ?",
+            "a": "Tu peux ajouter un certificat sous forme de photo ou de fichier PDF directement dans l'application."
+          },
+          {
+            "q": "Mes certificats sont-ils vérifiés ?",
+            "a": "Les documents peuvent être <strong>catégorisés et analysés automatiquement par IA</strong>, et leur vérification peut être effectuée par des organismes habilités."
+          },
+          {
+            "q": "Puis-je ajouter des certificats de différents pays ?",
+            "a": "Oui. L'application ne limite pas le pays d'origine du certificat."
+          }
+        ]
+      },
+      {
+        "category": "Portfolio et photos de soudures",
+        "items": [
+          {
+            "q": "Puis-je ajouter des photos de mes réalisations ?",
+            "a": "Oui. Tu peux constituer un <strong>portfolio de photos de soudures et de projets réalisés</strong>."
+          },
+          {
+            "q": "Comment fonctionne l'analyse IA des photos de soudures ?",
+            "a": "Le système soutient une <strong>évaluation initiale de la qualité des soudures</strong> à partir de photos. Note : l'analyse IA ne remplace pas l'évaluation d'un examinateur (mention obligatoire)."
+          }
+        ]
+      },
+      {
+        "category": "Partage du profil",
+        "items": [
+          {
+            "q": "Comment partager mon profil avec un employeur ?",
+            "a": "Tu peux partager ton profil sous forme de lien ou en accordant un accès à un employeur ou une agence."
+          },
+          {
+            "q": "L'employeur voit-il toutes mes données ?",
+            "a": "Uniquement celles que tu choisis de partager. Tu contrôles la visibilité de tes données."
+          }
+        ]
+      },
+      {
+        "category": "Sécurité et données",
+        "items": [
+          {
+            "q": "Mes données sont-elles en sécurité ?",
+            "a": "Oui. Les données sont stockées et traitées conformément au RGPD et à la réglementation en vigueur."
+          },
+          {
+            "q": "À qui appartiennent mes données ?",
+            "a": "À toi. FlexWelder agit comme un outil de gestion des données et n'en revendique aucun droit."
+          }
+        ]
+      },
+      {
+        "category": "Technique",
+        "items": [
+          {
+            "q": "L'application est-elle gratuite ?",
+            "a": "Les fonctionnalités de base sont gratuites ; certaines fonctions peuvent être payantes (selon la version)."
+          },
+          {
+            "q": "Sur quels appareils l'application fonctionne-t-elle ?",
+            "a": "L'application fonctionne sur les smartphones Android (Google Play) et iOS (App Store)."
+          },
+          {
+            "q": "Puis-je utiliser l'application à l'étranger ?",
+            "a": "Oui. L'application est disponible à l'international."
+          }
+        ]
+      },
+      {
+        "category": "Support",
+        "items": [
+          {
+            "q": "Que faire en cas de problème avec l'application ?",
+            "a": "Contacte-nous via le formulaire de contact ou l'adresse e-mail indiquée dans l'application."
+          },
+          {
+            "q": "FlexWelder propose-t-il une assistance technique ?",
+            "a": "Oui. Nous offrons une assistance technique à tous les utilisateurs de l'application."
+          }
+        ]
+      }
+    ]
+  },
+  "documents": {
+    "kicker": "Documents",
+    "h1": "Documents et conditions",
+    "intro": "Versions complètes des documents régissant l’utilisation de la plateforme FlexWelder et de notre offre de formation.",
+    "cta": "Lire le document",
+    "items": [
+      {
+        "slug": "polityka-prywatnosci",
+        "title": "Politique de confidentialité",
+        "subtitle": "Comment nous traitons les données personnelles"
+      },
+      {
+        "slug": "regulamin-serwisu",
+        "title": "Conditions d’utilisation FlexWelder",
+        "subtitle": "Règles d’utilisation de la plateforme et de l’application"
+      },
+      {
+        "slug": "regulamin-aws-cwi",
+        "title": "Conditions de participation AWS CWI",
+        "subtitle": "Conditions d’inscription au cours"
+      },
+      {
+        "slug": "regulamin-uslug-szkoleniowych",
+        "title": "Conditions des services de formation",
+        "subtitle": "Conditions générales de formation"
+      }
+    ]
+  },
+  "cwiBanner": {
+    "segments": [
+      "AWS CWI",
+      "Inspecteur en soudage certifié",
+      "Juin 2026",
+      "Formation + examen officiel"
+    ],
+    "cta": "Postuler"
+  }
+}

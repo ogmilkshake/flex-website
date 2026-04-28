@@ -1,0 +1,418 @@
+{
+  "common": {
+    "downloadCta": "下载应用",
+    "learnMore": "了解更多",
+    "appStoreLabel": "下载于",
+    "appStoreName": "App Store",
+    "appStoreAria": "在 App Store 下载",
+    "googlePlayName": "Google Play",
+    "googlePlayAria": "在 Google Play 获取",
+    "rating": "5 分（满分 5 分）",
+    "comingSoon": "页面正在准备中",
+    "polishVersionNotice": "本文件仅以波兰语提供 — 波兰语版本为具有法律约束力的版本。",
+    "comingSoonInline": "内容即将发布。"
+  },
+  "metadata": {
+    "siteTitle": "FlexWelder Passport — 数字焊工护照",
+    "siteTitleTemplate": "%s | FlexWelder Passport",
+    "siteDescription": "欧洲首个数字焊工护照。一键管理证书、构建作品集并分享你的资格。",
+    "aboutTitle": "关于应用",
+    "downloadTitle": "下载应用",
+    "faqTitle": "常见问题（FAQ）",
+    "eventsTitle": "活动",
+    "aboutCompanyTitle": "关于我们",
+    "companyDataTitle": "公司信息",
+    "documentsTitle": "文件",
+    "privacyDocTitle": "隐私政策",
+    "serviceTermsTitle": "FlexWelder 服务条款",
+    "cwiTermsTitle": "AWS CWI 参与条款",
+    "trainingTermsTitle": "培训服务条款"
+  },
+  "nav": {
+    "logoAria": "FlexWelder",
+    "menuAria": "打开菜单",
+    "about": "关于应用",
+    "events": "活动",
+    "faq": "FAQ",
+    "languageAria": "选择语言"
+  },
+  "footer": {
+    "tagline": "欧洲首个数字焊工护照。把所有资格集中到一个应用中。",
+    "navTitle": "导航",
+    "downloadTitle": "下载应用",
+    "home": "首页",
+    "about": "关于应用",
+    "download": "下载",
+    "faq": "FAQ",
+    "events": "活动",
+    "rights": "保留所有权利。",
+    "companyTitle": "公司",
+    "aboutCompany": "关于我们",
+    "companyData": "公司信息",
+    "documents": "文件"
+  },
+  "home": {
+    "kicker": "数字焊工护照",
+    "h1Line1": "欧洲首个",
+    "h1Line2": "数字焊工",
+    "h1Line3": "护照",
+    "intro": "管理证书、打造专业作品集，并一键分享资格。一切都在一款免费的移动应用中。",
+    "featuresHeading": "焊工资格的现代化管理",
+    "featuresIntro": "FlexWelder Passport 是一款免费的移动应用，将证书、经验和作品集集中在一个地方。借助数字档案，资格信息随手可得，几秒内即可分享给雇主。",
+    "features": [
+      {
+        "n": "01",
+        "title": "掌控你的资格证明",
+        "body": "把证书与经验记录在同一个地方。数字档案就是你的能力证明，随时可用。"
+      },
+      {
+        "n": "02",
+        "title": "证书始终保持更新",
+        "body": "再也不会错过续期日期。证书即将到期时，FlexWelder Passport 会自动提醒你。"
+      },
+      {
+        "n": "03",
+        "title": "通往新工作的更快路径",
+        "body": "通过 FlexWelder Passport 中已验证的档案，招聘者可以立即看到你的资格——无需纸质材料，也无需等待。"
+      }
+    ],
+    "valueHeading1": "你的职业生涯。",
+    "valueHeading2": "一个工具。",
+    "valueP1": "FlexWelder 应用如同一本数字职业护照，可让你存储和管理焊接证书、焊工简历以及以图片形式呈现的作品集——一切都集中在井然有序的一个空间。",
+    "valueP2": "FlexWelder 利用 AI 自动分析焊缝照片，并对用户上传的文档进行处理与分类。系统支持对焊缝质量进行初步评估，并加快文档审核流程。",
+    "testimonialsKicker": "用户反馈",
+    "testimonialsHeading": "用户怎么说",
+    "testimonialsIntro": "看看焊工们如何评价 FlexWelder Passport，以及该应用如何在日常工作和招聘流程中为他们提供支持。",
+    "testimonials": [
+      {
+        "text": "终于把所有证书都放在一个地方，再也不用每次单独发送了。我把档案链接发给雇主，他立刻就能看到我的资格。",
+        "author": "Michał K.",
+        "role": "TIG 焊工（不锈钢）"
+      },
+      {
+        "text": "我最看重的是即将到期资格的提醒。多亏了这款应用，我没有错过证书续期，并能不间断地推进项目。",
+        "author": "Tomasz W.",
+        "role": "钢结构焊工"
+      },
+      {
+        "text": "应用中的作品集是一大亮点。我可以展示自己的作品和焊缝质量，而不仅仅是在简历里写经历。",
+        "author": "Kamil R.",
+        "role": "MIG/MAG 焊工"
+      }
+    ],
+    "ctaHeading": "建立你的数字焊工护照",
+    "ctaSub": "应用完全免费。支持 iOS 和 Android。"
+  },
+  "about": {
+    "kicker": "焊接行业的数字革命",
+    "h1Line1": "欧洲首个",
+    "h1Line2": "数字焊工",
+    "h1Line3": "护照",
+    "intro": "管理证书、打造专业作品集，并在同一个地方展示你的工作质量。",
+    "techHeading": "为焊接行业带来秩序的技术",
+    "techIntro": "FlexWelder Passport 自动化资格审核，简化招聘流程，并强化焊工的专业形象。",
+    "features": [
+      {
+        "n": "01",
+        "title": "数字焊工护照",
+        "body": "现代化的职业档案，自动生成在线及 PDF 版的精致简历。所有数据——经验、证书、项目和可用时间——都集中在一个地方。"
+      },
+      {
+        "n": "02",
+        "title": "证书管理",
+        "body": "自动监控资格有效期，并在临近续期时发出提醒。文档可快速审核，降低聘用资格已过期人员的风险。"
+      },
+      {
+        "n": "03",
+        "title": "专业作品集",
+        "body": "用于展示已完成焊缝和正在进行项目照片的空间。雇主能看到工作的实际质量，而不仅仅是简历上罗列的能力清单。"
+      },
+      {
+        "n": "04",
+        "title": "AI 焊缝分析",
+        "body": "系统按照现行标准基于照片支持焊缝质量评估。降低目视检查的主观性，加快审核流程。"
+      },
+      {
+        "n": "05",
+        "title": "智能职位匹配",
+        "body": "计划中的模块将根据焊工的证书、经验和地点自动匹配职位。目标是缩短招聘周期，并将候选人精准对接合适的项目。"
+      },
+      {
+        "n": "06",
+        "title": "职业发展与市场趋势",
+        "body": "计划中的模块将呈现当前市场趋势、对特定资格的需求以及职业发展建议，帮助焊工有意识地规划下一步认证。"
+      }
+    ],
+    "stats": [
+      {
+        "value": "200 万+",
+        "label": "欧盟内的制造企业"
+      },
+      {
+        "value": "200+",
+        "label": "已注册焊工"
+      },
+      {
+        "value": "100+",
+        "label": "欧盟内的认证机构"
+      },
+      {
+        "value": "150 万",
+        "label": "欧洲焊工"
+      }
+    ],
+    "portfolioHeading": "你的作品集",
+    "portfolioIntro": "你在 FlexWelder 应用中的作品集是你最佳焊接成果的数字陈列——展示焊缝和项目质量的照片与视频。它是 Welder Passport 的实用补充，让雇主看到你工作的真实成果，而不只是简历里的描述。",
+    "portfolioImageAlt": "作品集",
+    "certsHeading": "你的证书",
+    "certsIntro": "FlexWelder Passport 中的证书集中存放在一个安全的位置，并随时可在线访问。系统跟踪有效期并在需要续期时提醒你——这样你和雇主都能确信资格保持最新且经过验证。",
+    "certImageAlt": "证书",
+    "stepsHeading": "三步建立你的数字护照",
+    "stepsIntro": "制作专业焊工简历从未如此简单。在 FlexWelder Passport 中只需填写一次资料，系统就会自动生成可在线分享或下载为 PDF 的数字简历。",
+    "stepImageAlt": "步骤",
+    "steps": [
+      {
+        "n": "01",
+        "title": "完善经验并添加证书"
+      },
+      {
+        "n": "02",
+        "title": "为作品集附上照片"
+      },
+      {
+        "n": "03",
+        "title": "生成在线简历，几秒内将链接发给雇主"
+      }
+    ]
+  },
+  "download": {
+    "h1": "免费下载 FlexWelder Passport 应用",
+    "p1": "建立你的数字焊工护照，让所有资格随时可查。应用完全免费，可在 iOS 和 Android 设备上使用。",
+    "p2": "借助应用，你可在几分钟内创建专业简历，一键分享给雇主，并跟踪资格的有效性。再也不用通过电子邮件发送多种版本的文件。",
+    "screenAlts": {
+      "portfolio": "FlexWelder 应用中的作品集页面",
+      "cert": "FlexWelder 应用中的证书页面",
+      "profile": "FlexWelder 应用中的档案页面"
+    },
+    "testimonialsHeading": "应用用户怎么说？",
+    "testimonialsIntro": "焊工们最看重的是简洁、清晰以及在日常工作中得到的真实支持。对许多人来说，FlexWelder Passport 是第一个把证书、经验和作品集汇集到一处的工具。",
+    "testimonials": [
+      {
+        "text": "终于把所有证书都集中在一个地方。再也不用在手机里翻找文件，也不用发好几个版本的简历。我分享一个链接，事情就解决了。",
+        "author": "Michał",
+        "role": "TIG 焊工（德国）"
+      },
+      {
+        "text": "我最喜欢的是关于资格到期的提醒。多亏了它，我没有错过证书续期，也没有失去订单。",
+        "author": "Tomasz",
+        "role": "钢结构焊工"
+      },
+      {
+        "text": "作品集是一项重要变化。我可以展示焊缝和项目，而不只是描述经验。雇主立刻就能看到质量。",
+        "author": "Kamil",
+        "role": "装配工 / MIG-MAG 焊工"
+      },
+      {
+        "text": "应用简洁直观。我用不到二十分钟就建好了档案，立刻拥有一份专业的 PDF 简历。",
+        "author": "Adrian",
+        "role": "焊接机器人操作员"
+      },
+      {
+        "text": "对海外招聘是一大帮助。一切都用英语保存，我可以分享链接，不用每件事单独翻译。",
+        "author": "Łukasz",
+        "role": "工业焊工（荷兰）"
+      },
+      {
+        "text": "终于有一款专门为焊工打造的工具，而不是又一个通用招聘门户。看得出应用懂得我们行业的实际情况。",
+        "author": "Paweł",
+        "role": "高压管道焊工"
+      }
+    ]
+  },
+  "events": {
+    "kicker": "活动",
+    "h1": "线下相见",
+    "intro": "我们参与或主办的行业活动。查看详情并加入我们。",
+    "ctaLearnMore": "了解更多",
+    "items": [
+      {
+        "title": "HeatUp #2",
+        "subtitle": "焊接行业聚会",
+        "description": "HeatUp 大会的第二届——为焊工、认证机构和制造企业提供经验交流的空间。演讲、圆桌讨论和社交。",
+        "url": "https://www.heatup.pro/",
+        "tag": "聚会"
+      },
+      {
+        "title": "AWS CWI",
+        "subtitle": "波兰首届班 — 2026 年 6 月 8–13 日，Żory",
+        "description": "培训与 AWS CWI 官方考试同期举行。面向持有 IIW 文凭（IWE/IWT/IWS/IWI）者。",
+        "url": "https://www.cwi.flexwelder.com",
+        "tag": "培训"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h1": "常见问题",
+    "intro": "关于 FlexWelder Passport，你需要知道的一切。没有找到答案？请通过应用内的表单联系我们。",
+    "groups": [
+      {
+        "category": "通用",
+        "items": [
+          {
+            "q": "FlexWelder 应用是什么？",
+            "a": "FlexWelder 是一款生成<strong>焊工数字职业护照</strong>的应用，可在一个地方保存证书、经验、简历和作品集。"
+          },
+          {
+            "q": "FlexWelder 应用面向哪些人？",
+            "a": "焊工、装配工、雇主、招聘机构和认证机构。"
+          },
+          {
+            "q": "FlexWelder 能取代简历吗？",
+            "a": "可以。FlexWelder <strong>用统一的职业档案数字格式取代传统的 PDF 简历</strong>。"
+          }
+        ]
+      },
+      {
+        "category": "账号与注册",
+        "items": [
+          {
+            "q": "如何在应用中创建账号？",
+            "a": "直接在移动应用中创建账号，填写基本资料并选择账号类型。"
+          },
+          {
+            "q": "我可以拥有多个账号吗？",
+            "a": "不可以。一个用户 = 一个邮箱账号，对应一个角色。"
+          },
+          {
+            "q": "我可以删除账号吗？",
+            "a": "可以。你可以根据隐私政策提交删除账号的申请。"
+          }
+        ]
+      },
+      {
+        "category": "证书与文件",
+        "items": [
+          {
+            "q": "如何添加焊接证书？",
+            "a": "可以直接在应用中以照片或 PDF 文件的形式添加证书。"
+          },
+          {
+            "q": "我的证书会被验证吗？",
+            "a": "文件可以<strong>由 AI 自动分类与分析</strong>，并由有资质的机构进行验证。"
+          },
+          {
+            "q": "我可以添加来自不同国家的证书吗？",
+            "a": "可以。应用不限制证书的来源国家。"
+          }
+        ]
+      },
+      {
+        "category": "作品集与焊缝照片",
+        "items": [
+          {
+            "q": "我可以添加自己的作品照片吗？",
+            "a": "可以。你可以建立一个<strong>由完成焊缝和项目照片组成的作品集</strong>。"
+          },
+          {
+            "q": "AI 焊缝照片分析是如何工作的？",
+            "a": "系统基于照片支持<strong>对焊缝质量的初步评估</strong>。注意：AI 分析不取代检验员的评定（强制性说明）。"
+          }
+        ]
+      },
+      {
+        "category": "档案分享",
+        "items": [
+          {
+            "q": "如何把档案分享给雇主？",
+            "a": "你可以通过链接分享档案，或为雇主或机构开放访问权限。"
+          },
+          {
+            "q": "雇主能看到我的全部数据吗？",
+            "a": "只能看到你主动分享的内容。可见性完全由你控制。"
+          }
+        ]
+      },
+      {
+        "category": "安全与数据",
+        "items": [
+          {
+            "q": "我的数据安全吗？",
+            "a": "安全。数据按照 GDPR 及现行法规存储与处理。"
+          },
+          {
+            "q": "我的数据归谁所有？",
+            "a": "归你所有。FlexWelder 仅作为数据管理工具，并不主张相关权利。"
+          }
+        ]
+      },
+      {
+        "category": "技术",
+        "items": [
+          {
+            "q": "应用是免费的吗？",
+            "a": "基本功能免费；部分功能可能采用付费模式（取决于版本）。"
+          },
+          {
+            "q": "应用可以在哪些设备上使用？",
+            "a": "应用可在 Android（Google Play）和 iOS（App Store）的智能手机上使用。"
+          },
+          {
+            "q": "我可以在国外使用应用吗？",
+            "a": "可以。应用面向全球。"
+          }
+        ]
+      },
+      {
+        "category": "支持",
+        "items": [
+          {
+            "q": "如果应用出现问题该怎么办？",
+            "a": "请通过联系表单或应用中提供的电子邮箱联系我们。"
+          },
+          {
+            "q": "FlexWelder 提供技术支持吗？",
+            "a": "提供。我们为所有应用用户提供技术支持。"
+          }
+        ]
+      }
+    ]
+  },
+  "documents": {
+    "kicker": "文件",
+    "h1": "文件与条款",
+    "intro": "FlexWelder 平台和培训服务使用规则的完整文件版本。",
+    "cta": "阅读文件",
+    "items": [
+      {
+        "slug": "polityka-prywatnosci",
+        "title": "隐私政策",
+        "subtitle": "我们如何处理个人数据"
+      },
+      {
+        "slug": "regulamin-serwisu",
+        "title": "FlexWelder 服务条款",
+        "subtitle": "平台和应用的使用规则"
+      },
+      {
+        "slug": "regulamin-aws-cwi",
+        "title": "AWS CWI 参与条款",
+        "subtitle": "参加课程的条件"
+      },
+      {
+        "slug": "regulamin-uslug-szkoleniowych",
+        "title": "培训服务条款",
+        "subtitle": "一般培训条款"
+      }
+    ]
+  },
+  "cwiBanner": {
+    "segments": [
+      "AWS CWI",
+      "认证焊接检验师",
+      "2026 年 6 月",
+      "培训 + 官方考试"
+    ],
+    "cta": "申请"
+  }
+}

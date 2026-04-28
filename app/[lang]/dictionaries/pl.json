@@ -1,0 +1,418 @@
+{
+  "common": {
+    "downloadCta": "Pobierz aplikację",
+    "learnMore": "Dowiedz się więcej",
+    "appStoreLabel": "Pobierz w",
+    "appStoreName": "App Store",
+    "appStoreAria": "Pobierz w App Store",
+    "googlePlayName": "Google Play",
+    "googlePlayAria": "Pobierz w Google Play",
+    "rating": "5 z 5",
+    "comingSoon": "Strona w przygotowaniu",
+    "polishVersionNotice": "",
+    "comingSoonInline": "Treść regulaminu zostanie wkrótce opublikowana."
+  },
+  "metadata": {
+    "siteTitle": "FlexWelder Passport — Cyfrowy Paszport Spawacza",
+    "siteTitleTemplate": "%s | FlexWelder Passport",
+    "siteDescription": "Pierwszy w Europie cyfrowy paszport spawacza. Zarządzaj certyfikatami, buduj portfolio i udostępniaj kwalifikacje jednym kliknięciem.",
+    "aboutTitle": "O aplikacji",
+    "downloadTitle": "Pobierz aplikację",
+    "faqTitle": "Najczęstsze pytania (FAQ)",
+    "eventsTitle": "Wydarzenia",
+    "aboutCompanyTitle": "O nas",
+    "companyDataTitle": "Dane firmy",
+    "documentsTitle": "Dokumenty",
+    "privacyDocTitle": "Polityka prywatności",
+    "serviceTermsTitle": "Regulamin serwisu FlexWelder",
+    "cwiTermsTitle": "Regulamin uczestnictwa AWS CWI",
+    "trainingTermsTitle": "Regulamin świadczenia usług szkoleniowych"
+  },
+  "nav": {
+    "logoAria": "FlexWelder",
+    "menuAria": "Toggle menu",
+    "about": "O aplikacji",
+    "events": "Wydarzenia",
+    "faq": "FAQ",
+    "languageAria": "Wybierz język"
+  },
+  "footer": {
+    "tagline": "Pierwszy w Europie cyfrowy paszport spawacza. Wszystkie kwalifikacje w jednej aplikacji.",
+    "navTitle": "Nawigacja",
+    "downloadTitle": "Pobierz aplikację",
+    "home": "Strona główna",
+    "about": "O aplikacji",
+    "download": "Pobierz",
+    "faq": "FAQ",
+    "events": "Wydarzenia",
+    "rights": "Wszystkie prawa zastrzeżone.",
+    "companyTitle": "Firma",
+    "aboutCompany": "O nas",
+    "companyData": "Dane firmy",
+    "documents": "Dokumenty"
+  },
+  "home": {
+    "kicker": "Cyfrowy paszport spawacza",
+    "h1Line1": "Pierwszy w Europie",
+    "h1Line2": "Cyfrowy Paszport",
+    "h1Line3": "Spawacza",
+    "intro": "Zarządzaj certyfikatami, buduj profesjonalne portfolio i udostępniaj swoje kwalifikacje jednym kliknięciem. Wszystko w jednej bezpłatnej aplikacji mobilnej.",
+    "featuresHeading": "Nowoczesne zarządzanie kwalifikacjami spawacza",
+    "featuresIntro": "FlexWelder Passport to bezpłatna aplikacja mobilna, która porządkuje Twoje certyfikaty, doświadczenie i portfolio w jednym miejscu. Dzięki cyfrowemu profilowi masz stały dostęp do swoich kwalifikacji i możesz udostępnić je pracodawcy w kilka sekund.",
+    "features": [
+      {
+        "n": "01",
+        "title": "Zdobądź kontrolę nad swoimi kwalifikacjami",
+        "body": "Zarejestruj swoje certyfikaty i doświadczenie w jednym miejscu. Twój cyfrowy profil to dowód umiejętności, który zawsze masz pod ręką."
+      },
+      {
+        "n": "02",
+        "title": "Zawsze aktualne certyfikaty",
+        "body": "Nie przegapisz już terminu odnowienia swoich uprawnień. FlexWelder Passport automatycznie przypomni Ci, gdy Twój certyfikat zbliża się do końca ważności."
+      },
+      {
+        "n": "03",
+        "title": "Szybsza droga do nowej pracy",
+        "body": "Dzięki zweryfikowanemu profilowi w FlexWelder Passport rekruterzy widzą Twoje kwalifikacje od razu — bez papierów, bez czekania."
+      }
+    ],
+    "valueHeading1": "Twoja kariera.",
+    "valueHeading2": "Jedno narzędzie.",
+    "valueP1": "Aplikacja FlexWelder pełni funkcję cyfrowego paszportu zawodowego, umożliwiając przechowywanie i zarządzanie certyfikatami spawalniczymi, CV spawacza oraz portfolio wykonanych prac w formie zdjęć — wszystko w jednym, uporządkowanym miejscu.",
+    "valueP2": "FlexWelder wykorzystuje technologię AI do automatycznej analizy zdjęć spoin, a także do przetwarzania i kategoryzacji dokumentów przesyłanych przez użytkowników. System wspiera wstępną ocenę jakości spoin oraz przyspiesza weryfikację dokumentacji.",
+    "testimonialsKicker": "Testimonials",
+    "testimonialsHeading": "Opinie użytkowników",
+    "testimonialsIntro": "Sprawdź, jak spawacze oceniają FlexWelder Passport i w jaki sposób aplikacja wspiera ich w codziennej pracy oraz procesie rekrutacji.",
+    "testimonials": [
+      {
+        "text": "W końcu mam wszystkie certyfikaty w jednym miejscu i nie muszę ich za każdym razem wysyłać osobno. Wysyłam link do mojego profilu i pracodawca od razu widzi moje kwalifikacje.",
+        "author": "Michał K.",
+        "role": "Spawacz TIG (stal nierdzewna)"
+      },
+      {
+        "text": "Najbardziej doceniam przypomnienia o kończących się uprawnieniach. Dzięki aplikacji nie przegapiłem odnowienia certyfikatu i mogłem bez przerwy pracować przy projekcie.",
+        "author": "Tomasz W.",
+        "role": "Spawacz konstrukcji stalowych"
+      },
+      {
+        "text": "Portfolio w aplikacji to duży plus. Mogę pokazać swoje realizacje i jakość spoin, a nie tylko pisać o doświadczeniu w CV.",
+        "author": "Kamil R.",
+        "role": "Spawacz MIG/MAG"
+      }
+    ],
+    "ctaHeading": "Zbuduj swój cyfrowy paszport spawacza",
+    "ctaSub": "Aplikacja jest całkowicie bezpłatna. Dostępna na iOS i Android."
+  },
+  "about": {
+    "kicker": "Cyfrowa rewolucja w branży spawalniczej",
+    "h1Line1": "Pierwszy w Europie",
+    "h1Line2": "Cyfrowy Paszport",
+    "h1Line3": "Spawacza",
+    "intro": "Zarządzaj certyfikatami, buduj profesjonalne portfolio i pokaż jakość swojej pracy w jednym miejscu.",
+    "techHeading": "Technologia, która porządkuje branżę spawalniczą",
+    "techIntro": "FlexWelder Passport automatyzuje weryfikację kwalifikacji, usprawnia rekrutację i buduje profesjonalny wizerunek spawaczy.",
+    "features": [
+      {
+        "n": "01",
+        "title": "Cyfrowy Paszport Spawacza",
+        "body": "Nowoczesny profil zawodowy, który automatycznie generuje profesjonalne CV w wersji online i PDF. Wszystkie dane — doświadczenie, certyfikaty, projekty i dostępność — znajdują się w jednym miejscu."
+      },
+      {
+        "n": "02",
+        "title": "Zarządzanie Certyfikatami",
+        "body": "Automatyczne monitorowanie terminów ważności uprawnień oraz powiadomienia o konieczności ich odnowienia. Możliwość szybkiej weryfikacji dokumentów i ograniczenie ryzyka zatrudnienia osoby z nieaktualnymi kwalifikacjami."
+      },
+      {
+        "n": "03",
+        "title": "Profesjonalne Portfolio",
+        "body": "Przestrzeń na zdjęcia wykonanych spoin oraz realizowanych projektów. Pracodawca może zobaczyć rzeczywistą jakość pracy, a nie tylko opis kompetencji w CV."
+      },
+      {
+        "n": "04",
+        "title": "Analiza Spoin z Wykorzystaniem AI",
+        "body": "System wspiera ocenę jakości spoin na podstawie zdjęć zgodnie z obowiązującymi normami. Redukuje subiektywność kontroli wizualnej i przyspiesza proces weryfikacji."
+      },
+      {
+        "n": "05",
+        "title": "Inteligentne Dopasowanie Ofert",
+        "body": "Planowany moduł umożliwi automatyczne dopasowanie ofert pracy do certyfikatów, doświadczenia i lokalizacji spawacza. Celem jest skrócenie procesu rekrutacji oraz precyzyjne łączenie kandydatów z projektami."
+      },
+      {
+        "n": "06",
+        "title": "Rozwój Zawodowy i Trendy Rynkowe",
+        "body": "W planach moduł prezentujący aktualne trendy rynkowe, zapotrzebowanie na konkretne kwalifikacje oraz rekomendacje rozwoju kariery. System pomoże spawaczom świadomie planować kolejne certyfikacje."
+      }
+    ],
+    "stats": [
+      {
+        "value": "2 mln+",
+        "label": "Firm produkcyjnych w UE"
+      },
+      {
+        "value": "200+",
+        "label": "Zarejestrowanych spawaczy"
+      },
+      {
+        "value": "100+",
+        "label": "Instytucji certyfikujących w UE"
+      },
+      {
+        "value": "1,5 mln",
+        "label": "Spawaczy w Europie"
+      }
+    ],
+    "portfolioHeading": "Twoje portfolio",
+    "portfolioIntro": "Twoje portfolio w aplikacji FlexWelder to cyfrowa prezentacja Twoich najlepszych realizacji spawalniczych — zdjęć i filmów pokazujących jakość wykonanych spoin oraz projektów. To praktyczne uzupełnienie Welder Passport, które pozwala pracodawcom zobaczyć realne efekty pracy, a nie tylko przeczytać o nich w CV.",
+    "portfolioImageAlt": "Portfolio",
+    "certsHeading": "Twoje certyfikaty",
+    "certsIntro": "Twoje certyfikaty w FlexWelder Passport są przechowywane w jednym, bezpiecznym miejscu i zawsze dostępne online. System monitoruje terminy ich ważności oraz przypomina o konieczności odnowienia uprawnień. Dzięki temu Ty i Twój pracodawca macie pewność, że kwalifikacje są aktualne i zweryfikowane.",
+    "certImageAlt": "Certyfikat",
+    "stepsHeading": "Twój cyfrowy paszport w 3 prostych krokach",
+    "stepsIntro": "Stworzenie profesjonalnego CV spawacza nigdy nie było tak proste. W FlexWelder Passport uzupełniasz swoje dane tylko raz, a system automatycznie generuje cyfrowe CV gotowe do udostępnienia online lub pobrania w PDF.",
+    "stepImageAlt": "Krok",
+    "steps": [
+      {
+        "n": "01",
+        "title": "Uzupełnij doświadczenie i dodaj certyfikaty"
+      },
+      {
+        "n": "02",
+        "title": "Załącz zdjęcia do swojego portfolio"
+      },
+      {
+        "n": "03",
+        "title": "Wygeneruj CV online i wyślij link pracodawcy w kilka sekund"
+      }
+    ]
+  },
+  "download": {
+    "h1": "Pobierz bezpłatną aplikację FlexWelder Passport",
+    "p1": "Zbuduj swój cyfrowy paszport spawacza i miej wszystkie kwalifikacje zawsze pod ręką. Aplikacja jest całkowicie bezpłatna i dostępna na urządzenia z systemem iOS oraz Android.",
+    "p2": "Dzięki aplikacji w kilka minut stworzysz profesjonalne CV, udostępnisz je pracodawcy jednym kliknięciem i monitorować będziesz ważność swoich uprawnień. Koniec z wysyłaniem dokumentów przez e-mail czy w wielu wersjach.",
+    "screenAlts": {
+      "portfolio": "Ekran portfolio w aplikacji FlexWelder",
+      "cert": "Ekran certyfikatów w aplikacji FlexWelder",
+      "profile": "Ekran profilu w aplikacji FlexWelder"
+    },
+    "testimonialsHeading": "Co mówią użytkownicy aplikacji?",
+    "testimonialsIntro": "Spawacze doceniają przede wszystkim prostotę, przejrzystość i realne wsparcie w codziennej pracy. Dla wielu z nich FlexWelder Passport to pierwsze narzędzie, które porządkuje certyfikaty, doświadczenie i portfolio w jednym miejscu.",
+    "testimonials": [
+      {
+        "text": "W końcu mam wszystkie certyfikaty w jednym miejscu. Nie muszę już szukać dokumentów w telefonie ani wysyłać kilku wersji CV. Wysyłam link i temat zamknięty.",
+        "author": "Michał",
+        "role": "Spawacz TIG (Niemcy)"
+      },
+      {
+        "text": "Najbardziej podoba mi się przypomnienie o końcu ważności uprawnień. Dzięki temu nie przegapiłem odnowienia certyfikatu i nie straciłem zlecenia.",
+        "author": "Tomasz",
+        "role": "Spawacz konstrukcji stalowych"
+      },
+      {
+        "text": "Portfolio to game changer. Mogę pokazać swoje spoiny i realizacje, a nie tylko pisać o doświadczeniu. Pracodawcy od razu widzą jakość.",
+        "author": "Kamil",
+        "role": "Monter / spawacz MIG-MAG"
+      },
+      {
+        "text": "Aplikacja jest prosta i intuicyjna. Założyłem profil w kilkanaście minut i od razu mam profesjonalne CV w PDF.",
+        "author": "Adrian",
+        "role": "Operator robota spawalniczego"
+      },
+      {
+        "text": "Przy rekrutacjach zagranicznych to ogromne ułatwienie. Wszystko mam po angielsku, mogę udostępnić link i nie tłumaczę każdej rzeczy osobno.",
+        "author": "Łukasz",
+        "role": "Spawacz przemysłowy (Holandia)"
+      },
+      {
+        "text": "Wreszcie coś stworzone specjalnie dla spawaczy, a nie kolejny ogólny portal pracy. Widać, że aplikacja rozumie realia naszej branży.",
+        "author": "Paweł",
+        "role": "Spawacz rur wysokociśnieniowych"
+      }
+    ]
+  },
+  "events": {
+    "kicker": "Wydarzenia",
+    "h1": "Spotkajmy się na żywo",
+    "intro": "Wydarzenia branżowe, w których uczestniczymy lub które organizujemy. Sprawdź szczegóły i dołącz.",
+    "ctaLearnMore": "Dowiedz się więcej",
+    "items": [
+      {
+        "title": "HeatUp #2",
+        "subtitle": "Spotkanie branży spawalniczej",
+        "description": "Druga edycja konferencji HeatUp — przestrzeń wymiany doświadczeń dla spawaczy, instytucji certyfikujących i firm produkcyjnych. Prelekcje, panele dyskusyjne i networking.",
+        "url": "https://www.heatup.pro/",
+        "tag": "Spotkanie"
+      },
+      {
+        "title": "AWS CWI",
+        "subtitle": "Pierwsza edycja w Polsce — 8–13 czerwca 2026, Żory",
+        "description": "Szkolenie i oficjalny egzamin AWS CWI w jednym terminie. Dla osób z dyplomem IIW (IWE/IWT/IWS/IWI).",
+        "url": "https://www.cwi.flexwelder.com",
+        "tag": "Szkolenie"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h1": "Najczęstsze pytania",
+    "intro": "Wszystko, co musisz wiedzieć o FlexWelder Passport. Nie znalazłeś odpowiedzi? Skontaktuj się z nami przez formularz w aplikacji.",
+    "groups": [
+      {
+        "category": "Ogólne",
+        "items": [
+          {
+            "q": "Czym jest aplikacja FlexWelder?",
+            "a": "FlexWelder to aplikacja tworząca <strong>cyfrowy paszport zawodowy spawacza</strong>, w którym przechowujesz certyfikaty, doświadczenie, CV oraz portfolio prac w jednym miejscu."
+          },
+          {
+            "q": "Dla kogo jest aplikacja FlexWelder?",
+            "a": "Dla spawaczy, monterów, pracodawców, agencji pracy oraz instytucji certyfikujących."
+          },
+          {
+            "q": "Czy FlexWelder zastępuje CV?",
+            "a": "Tak. FlexWelder <strong>zastępuje tradycyjne CV w PDF</strong>, oferując ujednolicony, cyfrowy format profilu zawodowego."
+          }
+        ]
+      },
+      {
+        "category": "Konto i rejestracja",
+        "items": [
+          {
+            "q": "Jak założyć konto w aplikacji?",
+            "a": "Konto zakładasz bezpośrednio w aplikacji mobilnej, podając podstawowe dane i wybierając typ konta."
+          },
+          {
+            "q": "Czy mogę mieć więcej niż jedno konto?",
+            "a": "Nie. Jeden użytkownik = jedno konto email, przypisane do jednej roli."
+          },
+          {
+            "q": "Czy mogę usunąć swoje konto?",
+            "a": "Tak. Możesz złożyć wniosek o usunięcie konta zgodnie z polityką prywatności."
+          }
+        ]
+      },
+      {
+        "category": "Certyfikaty i dokumenty",
+        "items": [
+          {
+            "q": "Jak dodać certyfikat spawalniczy?",
+            "a": "Certyfikat możesz dodać jako zdjęcie lub plik PDF bezpośrednio w aplikacji."
+          },
+          {
+            "q": "Czy moje certyfikaty są weryfikowane?",
+            "a": "Dokumenty mogą być <strong>automatycznie kategoryzowane i analizowane przez AI</strong>, a ich weryfikacja może być przeprowadzona przez uprawnione instytucje."
+          },
+          {
+            "q": "Czy mogę dodać certyfikaty z różnych krajów?",
+            "a": "Tak. Aplikacja nie ogranicza kraju pochodzenia certyfikatu."
+          }
+        ]
+      },
+      {
+        "category": "Portfolio i zdjęcia spoin",
+        "items": [
+          {
+            "q": "Czy mogę dodawać zdjęcia swoich prac?",
+            "a": "Tak. Możesz budować <strong>portfolio zdjęć wykonanych spoin i projektów</strong>."
+          },
+          {
+            "q": "Jak działa analiza zdjęć spoin przez AI?",
+            "a": "System wspiera <strong>wstępną ocenę jakości spoin</strong> na podstawie zdjęć. Uwaga: analiza AI nie zastępuje oceny egzaminatora (informacja obowiązkowa)."
+          }
+        ]
+      },
+      {
+        "category": "Udostępnianie profilu",
+        "items": [
+          {
+            "q": "Jak mogę udostępnić swój profil pracodawcy?",
+            "a": "Profil możesz udostępnić w formie linku lub poprzez dostęp nadany pracodawcy/agencji."
+          },
+          {
+            "q": "Czy pracodawca widzi wszystkie moje dane?",
+            "a": "Tylko te, które udostępnisz. Masz kontrolę nad widocznością danych."
+          }
+        ]
+      },
+      {
+        "category": "Bezpieczeństwo i dane",
+        "items": [
+          {
+            "q": "Czy moje dane są bezpieczne?",
+            "a": "Tak. Dane są przechowywane i przetwarzane zgodnie z RODO i obowiązującymi przepisami."
+          },
+          {
+            "q": "Kto jest właścicielem moich danych?",
+            "a": "Ty. FlexWelder działa jako narzędzie do zarządzania danymi, nie przejmuje praw do nich."
+          }
+        ]
+      },
+      {
+        "category": "Techniczne",
+        "items": [
+          {
+            "q": "Czy aplikacja jest darmowa?",
+            "a": "Podstawowa funkcjonalność jest bezpłatna; część funkcji może być dostępna w modelu płatnym (w zależności od wersji)."
+          },
+          {
+            "q": "Na jakich urządzeniach działa aplikacja?",
+            "a": "Aplikacja działa na smartfonach z systemem Android (Google Play) oraz iOS (App Store)."
+          },
+          {
+            "q": "Czy mogę korzystać z aplikacji za granicą?",
+            "a": "Tak. Aplikacja jest dostępna międzynarodowo."
+          }
+        ]
+      },
+      {
+        "category": "Wsparcie",
+        "items": [
+          {
+            "q": "Co zrobić, jeśli mam problem z aplikacją?",
+            "a": "Skontaktuj się z nami przez formularz kontaktowy lub adres e-mail podany w aplikacji."
+          },
+          {
+            "q": "Czy FlexWelder oferuje pomoc techniczną?",
+            "a": "Tak. Zapewniamy wsparcie techniczne dla użytkowników aplikacji."
+          }
+        ]
+      }
+    ]
+  },
+  "documents": {
+    "kicker": "Dokumenty",
+    "h1": "Dokumenty i regulaminy",
+    "intro": "Pełne wersje dokumentów regulujących korzystanie z platformy FlexWelder oraz oferty szkoleń.",
+    "cta": "Czytaj dokument",
+    "items": [
+      {
+        "slug": "polityka-prywatnosci",
+        "title": "Polityka prywatności",
+        "subtitle": "Jak przetwarzamy dane osobowe"
+      },
+      {
+        "slug": "regulamin-serwisu",
+        "title": "Regulamin serwisu FlexWelder",
+        "subtitle": "Zasady korzystania z platformy i aplikacji"
+      },
+      {
+        "slug": "regulamin-aws-cwi",
+        "title": "Regulamin uczestnictwa AWS CWI",
+        "subtitle": "Warunki udziału w kursie"
+      },
+      {
+        "slug": "regulamin-uslug-szkoleniowych",
+        "title": "Regulamin świadczenia usług szkoleniowych",
+        "subtitle": "Ogólne warunki szkoleń"
+      }
+    ]
+  },
+  "cwiBanner": {
+    "segments": [
+      "AWS CWI",
+      "Certyfikacja inspektora spawalnictwa",
+      "Czerwiec 2026",
+      "Szkolenie + oficjalny egzamin"
+    ],
+    "cta": "Aplikuj"
+  }
+}

@@ -1,0 +1,418 @@
+{
+  "common": {
+    "downloadCta": "Download the app",
+    "learnMore": "Learn more",
+    "appStoreLabel": "Download on the",
+    "appStoreName": "App Store",
+    "appStoreAria": "Download on the App Store",
+    "googlePlayName": "Google Play",
+    "googlePlayAria": "Get it on Google Play",
+    "rating": "5 out of 5",
+    "comingSoon": "Page coming soon",
+    "polishVersionNotice": "This document is available in Polish only — the Polish version is the legally binding version.",
+    "comingSoonInline": "The content will be published soon."
+  },
+  "metadata": {
+    "siteTitle": "FlexWelder Passport — Digital Welder Passport",
+    "siteTitleTemplate": "%s | FlexWelder Passport",
+    "siteDescription": "Europe's first digital welder passport. Manage your certificates, build your portfolio and share your qualifications with a single click.",
+    "aboutTitle": "About the app",
+    "downloadTitle": "Download the app",
+    "faqTitle": "Frequently asked questions (FAQ)",
+    "eventsTitle": "Events",
+    "aboutCompanyTitle": "About us",
+    "companyDataTitle": "Company data",
+    "documentsTitle": "Documents",
+    "privacyDocTitle": "Privacy policy",
+    "serviceTermsTitle": "FlexWelder terms of service",
+    "cwiTermsTitle": "AWS CWI participation terms",
+    "trainingTermsTitle": "Training services terms"
+  },
+  "nav": {
+    "logoAria": "FlexWelder",
+    "menuAria": "Toggle menu",
+    "about": "About",
+    "events": "Events",
+    "faq": "FAQ",
+    "languageAria": "Choose language"
+  },
+  "footer": {
+    "tagline": "Europe's first digital welder passport. All your qualifications in a single app.",
+    "navTitle": "Navigation",
+    "downloadTitle": "Download the app",
+    "home": "Home",
+    "about": "About",
+    "download": "Download",
+    "faq": "FAQ",
+    "events": "Events",
+    "rights": "All rights reserved.",
+    "companyTitle": "Company",
+    "aboutCompany": "About us",
+    "companyData": "Company data",
+    "documents": "Documents"
+  },
+  "home": {
+    "kicker": "Digital welder passport",
+    "h1Line1": "Europe's First",
+    "h1Line2": "Digital Welder",
+    "h1Line3": "Passport",
+    "intro": "Manage your certificates, build a professional portfolio and share your qualifications with a single click. All in one free mobile app.",
+    "featuresHeading": "Modern qualification management for welders",
+    "featuresIntro": "FlexWelder Passport is a free mobile app that organises your certificates, experience and portfolio in one place. With your digital profile you have your qualifications at your fingertips and can share them with an employer in seconds.",
+    "features": [
+      {
+        "n": "01",
+        "title": "Take control of your qualifications",
+        "body": "Register your certificates and experience in one place. Your digital profile is proof of your skills, always close at hand."
+      },
+      {
+        "n": "02",
+        "title": "Always up-to-date certificates",
+        "body": "Never miss a renewal deadline again. FlexWelder Passport reminds you automatically when your certificate is about to expire."
+      },
+      {
+        "n": "03",
+        "title": "A faster path to your next job",
+        "body": "With a verified profile in FlexWelder Passport, recruiters see your qualifications instantly — no paperwork, no waiting."
+      }
+    ],
+    "valueHeading1": "Your career.",
+    "valueHeading2": "One tool.",
+    "valueP1": "The FlexWelder app works as a digital professional passport, letting you store and manage your welding certificates, welder CV and a portfolio of completed work in photos — all in one organised place.",
+    "valueP2": "FlexWelder uses AI to automatically analyse weld photos and to process and categorise documents uploaded by users. The system supports an initial assessment of weld quality and speeds up document verification.",
+    "testimonialsKicker": "Testimonials",
+    "testimonialsHeading": "What users are saying",
+    "testimonialsIntro": "See how welders rate FlexWelder Passport and how the app supports them in their daily work and during recruitment.",
+    "testimonials": [
+      {
+        "text": "I finally have all my certificates in one place and I no longer have to send them out one by one. I share a link to my profile and the employer sees my qualifications straight away.",
+        "author": "Michał K.",
+        "role": "TIG welder (stainless steel)"
+      },
+      {
+        "text": "What I value most are the reminders about expiring qualifications. Thanks to the app I didn't miss my certificate renewal and could keep working on the project without interruption.",
+        "author": "Tomasz W.",
+        "role": "Steel structure welder"
+      },
+      {
+        "text": "The portfolio in the app is a huge plus. I can show off my projects and the quality of my welds, instead of just writing about my experience in a CV.",
+        "author": "Kamil R.",
+        "role": "MIG/MAG welder"
+      }
+    ],
+    "ctaHeading": "Build your digital welder passport",
+    "ctaSub": "The app is completely free. Available on iOS and Android."
+  },
+  "about": {
+    "kicker": "A digital revolution in the welding industry",
+    "h1Line1": "Europe's First",
+    "h1Line2": "Digital Welder",
+    "h1Line3": "Passport",
+    "intro": "Manage your certificates, build a professional portfolio and showcase the quality of your work in one place.",
+    "techHeading": "Technology that brings order to the welding industry",
+    "techIntro": "FlexWelder Passport automates qualification verification, streamlines recruitment and builds a professional image for welders.",
+    "features": [
+      {
+        "n": "01",
+        "title": "Digital Welder Passport",
+        "body": "A modern professional profile that automatically generates a polished CV in both online and PDF formats. All your data — experience, certificates, projects and availability — in a single place."
+      },
+      {
+        "n": "02",
+        "title": "Certificate Management",
+        "body": "Automatic tracking of qualification expiry dates and notifications when renewal is due. Documents can be verified quickly, reducing the risk of hiring someone with out-of-date qualifications."
+      },
+      {
+        "n": "03",
+        "title": "Professional Portfolio",
+        "body": "A space for photos of completed welds and ongoing projects. Employers can see the actual quality of your work, not just a list of skills on a CV."
+      },
+      {
+        "n": "04",
+        "title": "AI-powered Weld Analysis",
+        "body": "The system supports weld quality assessment from photos, in line with current standards. It reduces subjectivity in visual inspection and speeds up the verification process."
+      },
+      {
+        "n": "05",
+        "title": "Smart Job Matching",
+        "body": "A planned module will automatically match job offers with a welder's certificates, experience and location. The aim is to shorten the recruitment process and connect candidates with the right projects."
+      },
+      {
+        "n": "06",
+        "title": "Career Growth & Market Trends",
+        "body": "A planned module will present current market trends, demand for specific qualifications and career development recommendations — helping welders plan their next certifications with confidence."
+      }
+    ],
+    "stats": [
+      {
+        "value": "2M+",
+        "label": "Manufacturing companies in the EU"
+      },
+      {
+        "value": "200+",
+        "label": "Registered welders"
+      },
+      {
+        "value": "100+",
+        "label": "Certifying institutions in the EU"
+      },
+      {
+        "value": "1.5M",
+        "label": "Welders in Europe"
+      }
+    ],
+    "portfolioHeading": "Your portfolio",
+    "portfolioIntro": "Your portfolio in the FlexWelder app is a digital showcase of your best welding work — photos and videos that demonstrate the quality of your welds and projects. It's a practical complement to the Welder Passport, letting employers see real results of your work rather than just reading about them in a CV.",
+    "portfolioImageAlt": "Portfolio",
+    "certsHeading": "Your certificates",
+    "certsIntro": "Your certificates in FlexWelder Passport are kept in one secure place and always available online. The system tracks their expiry dates and reminds you when a renewal is due — so you and your employer can be confident that your qualifications are current and verified.",
+    "certImageAlt": "Certificate",
+    "stepsHeading": "Your digital passport in 3 simple steps",
+    "stepsIntro": "Creating a professional welder CV has never been easier. In FlexWelder Passport you fill in your details just once, and the system automatically generates a digital CV ready to share online or download as a PDF.",
+    "stepImageAlt": "Step",
+    "steps": [
+      {
+        "n": "01",
+        "title": "Add your experience and certificates"
+      },
+      {
+        "n": "02",
+        "title": "Attach photos to your portfolio"
+      },
+      {
+        "n": "03",
+        "title": "Generate an online CV and send the link to your employer in seconds"
+      }
+    ]
+  },
+  "download": {
+    "h1": "Download the free FlexWelder Passport app",
+    "p1": "Build your digital welder passport and keep all your qualifications close at hand. The app is completely free and available on iOS and Android devices.",
+    "p2": "With the app you can create a professional CV in minutes, share it with an employer in one click and track the validity of your qualifications. No more sending documents by email in multiple versions.",
+    "screenAlts": {
+      "portfolio": "Portfolio screen in the FlexWelder app",
+      "cert": "Certificates screen in the FlexWelder app",
+      "profile": "Profile screen in the FlexWelder app"
+    },
+    "testimonialsHeading": "What our users say",
+    "testimonialsIntro": "Welders particularly appreciate the simplicity, clarity and real support in their daily work. For many of them, FlexWelder Passport is the first tool that brings their certificates, experience and portfolio together in one place.",
+    "testimonials": [
+      {
+        "text": "I finally have all my certificates in one place. No more digging through documents on my phone or sending out multiple versions of my CV. I share a link and that's it.",
+        "author": "Michał",
+        "role": "TIG welder (Germany)"
+      },
+      {
+        "text": "What I like most is the reminder about expiring qualifications. Thanks to it I didn't miss my certificate renewal and didn't lose a contract.",
+        "author": "Tomasz",
+        "role": "Steel structure welder"
+      },
+      {
+        "text": "The portfolio is a game changer. I can show off my welds and projects, instead of just writing about my experience. Employers see the quality straight away.",
+        "author": "Kamil",
+        "role": "Fitter / MIG-MAG welder"
+      },
+      {
+        "text": "The app is simple and intuitive. I set up my profile in less than twenty minutes and immediately had a professional PDF CV.",
+        "author": "Adrian",
+        "role": "Welding robot operator"
+      },
+      {
+        "text": "For overseas recruitment it's a huge help. I have everything in English, I can share the link and don't have to translate everything separately.",
+        "author": "Łukasz",
+        "role": "Industrial welder (Netherlands)"
+      },
+      {
+        "text": "At last, something built specifically for welders, not yet another generic job portal. You can tell the app actually understands our industry.",
+        "author": "Paweł",
+        "role": "High-pressure pipe welder"
+      }
+    ]
+  },
+  "events": {
+    "kicker": "Events",
+    "h1": "Let's meet in person",
+    "intro": "Industry events we take part in or organise. Check the details and join us.",
+    "ctaLearnMore": "Learn more",
+    "items": [
+      {
+        "title": "HeatUp #2",
+        "subtitle": "Welding industry meetup",
+        "description": "The second edition of the HeatUp conference — a space for welders, certifying institutions and manufacturing companies to share experiences. Talks, panel discussions and networking.",
+        "url": "https://www.heatup.pro/",
+        "tag": "Meetup"
+      },
+      {
+        "title": "AWS CWI",
+        "subtitle": "First cohort in Poland — June 8–13, 2026, Żory",
+        "description": "Training and the official AWS CWI exam in a single session. For holders of an IIW diploma (IWE/IWT/IWS/IWI).",
+        "url": "https://www.cwi.flexwelder.com",
+        "tag": "Training"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h1": "Frequently asked questions",
+    "intro": "Everything you need to know about FlexWelder Passport. Didn't find an answer? Get in touch through the form in the app.",
+    "groups": [
+      {
+        "category": "General",
+        "items": [
+          {
+            "q": "What is the FlexWelder app?",
+            "a": "FlexWelder is an app that creates a <strong>digital professional welder passport</strong>, where you store your certificates, experience, CV and a portfolio of your work in one place."
+          },
+          {
+            "q": "Who is the FlexWelder app for?",
+            "a": "For welders, fitters, employers, recruitment agencies and certifying institutions."
+          },
+          {
+            "q": "Does FlexWelder replace a CV?",
+            "a": "Yes. FlexWelder <strong>replaces the traditional PDF CV</strong>, offering a unified, digital format for your professional profile."
+          }
+        ]
+      },
+      {
+        "category": "Account & registration",
+        "items": [
+          {
+            "q": "How do I create an account in the app?",
+            "a": "You set up an account directly in the mobile app, providing your basic details and choosing an account type."
+          },
+          {
+            "q": "Can I have more than one account?",
+            "a": "No. One user = one email account, assigned to a single role."
+          },
+          {
+            "q": "Can I delete my account?",
+            "a": "Yes. You can request account deletion in line with the privacy policy."
+          }
+        ]
+      },
+      {
+        "category": "Certificates & documents",
+        "items": [
+          {
+            "q": "How do I add a welding certificate?",
+            "a": "You can add a certificate as a photo or PDF file directly in the app."
+          },
+          {
+            "q": "Are my certificates verified?",
+            "a": "Documents can be <strong>automatically categorised and analysed by AI</strong>, and verification can be carried out by authorised institutions."
+          },
+          {
+            "q": "Can I add certificates from different countries?",
+            "a": "Yes. The app does not limit the country of origin of a certificate."
+          }
+        ]
+      },
+      {
+        "category": "Portfolio & weld photos",
+        "items": [
+          {
+            "q": "Can I add photos of my work?",
+            "a": "Yes. You can build a <strong>portfolio of photos of completed welds and projects</strong>."
+          },
+          {
+            "q": "How does AI weld photo analysis work?",
+            "a": "The system supports an <strong>initial assessment of weld quality</strong> based on photos. Note: AI analysis does not replace an examiner's evaluation (mandatory disclosure)."
+          }
+        ]
+      },
+      {
+        "category": "Sharing your profile",
+        "items": [
+          {
+            "q": "How can I share my profile with an employer?",
+            "a": "You can share your profile as a link or by granting access to an employer or agency."
+          },
+          {
+            "q": "Does an employer see all my data?",
+            "a": "Only what you choose to share. You're in control of what is visible."
+          }
+        ]
+      },
+      {
+        "category": "Security & data",
+        "items": [
+          {
+            "q": "Is my data safe?",
+            "a": "Yes. Data is stored and processed in line with GDPR and applicable regulations."
+          },
+          {
+            "q": "Who owns my data?",
+            "a": "You do. FlexWelder acts as a tool for managing your data and does not take ownership of it."
+          }
+        ]
+      },
+      {
+        "category": "Technical",
+        "items": [
+          {
+            "q": "Is the app free?",
+            "a": "Core functionality is free; some features may be available under a paid model (depending on the version)."
+          },
+          {
+            "q": "Which devices does the app work on?",
+            "a": "The app works on smartphones running Android (Google Play) and iOS (App Store)."
+          },
+          {
+            "q": "Can I use the app abroad?",
+            "a": "Yes. The app is available internationally."
+          }
+        ]
+      },
+      {
+        "category": "Support",
+        "items": [
+          {
+            "q": "What should I do if I have a problem with the app?",
+            "a": "Get in touch through the contact form or the email address shown in the app."
+          },
+          {
+            "q": "Does FlexWelder offer technical support?",
+            "a": "Yes. We provide technical support to all app users."
+          }
+        ]
+      }
+    ]
+  },
+  "documents": {
+    "kicker": "Documents",
+    "h1": "Documents and terms",
+    "intro": "Full versions of documents governing the use of the FlexWelder platform and our training offer.",
+    "cta": "Read document",
+    "items": [
+      {
+        "slug": "polityka-prywatnosci",
+        "title": "Privacy policy",
+        "subtitle": "How we process personal data"
+      },
+      {
+        "slug": "regulamin-serwisu",
+        "title": "FlexWelder terms of service",
+        "subtitle": "Rules for using the platform and the app"
+      },
+      {
+        "slug": "regulamin-aws-cwi",
+        "title": "AWS CWI participation terms",
+        "subtitle": "Conditions for joining the course"
+      },
+      {
+        "slug": "regulamin-uslug-szkoleniowych",
+        "title": "Training services terms",
+        "subtitle": "General terms of training"
+      }
+    ]
+  },
+  "cwiBanner": {
+    "segments": [
+      "AWS CWI",
+      "Certified Welding Inspector",
+      "June 2026",
+      "Training + official exam"
+    ],
+    "cta": "Apply"
+  }
+}

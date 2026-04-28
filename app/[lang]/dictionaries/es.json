@@ -1,0 +1,418 @@
+{
+  "common": {
+    "downloadCta": "Descargar la aplicación",
+    "learnMore": "Más información",
+    "appStoreLabel": "Disponible en",
+    "appStoreName": "App Store",
+    "appStoreAria": "Disponible en App Store",
+    "googlePlayName": "Google Play",
+    "googlePlayAria": "Disponible en Google Play",
+    "rating": "5 de 5",
+    "comingSoon": "Página en preparación",
+    "polishVersionNotice": "Este documento está disponible únicamente en polaco — la versión polaca es la jurídicamente vinculante.",
+    "comingSoonInline": "El contenido se publicará próximamente."
+  },
+  "metadata": {
+    "siteTitle": "FlexWelder Passport — Pasaporte digital del soldador",
+    "siteTitleTemplate": "%s | FlexWelder Passport",
+    "siteDescription": "El primer pasaporte digital del soldador en Europa. Gestiona tus certificados, construye tu portfolio y comparte tus cualificaciones con un solo clic.",
+    "aboutTitle": "Sobre la app",
+    "downloadTitle": "Descargar la aplicación",
+    "faqTitle": "Preguntas frecuentes (FAQ)",
+    "eventsTitle": "Eventos",
+    "aboutCompanyTitle": "Sobre nosotros",
+    "companyDataTitle": "Datos de la empresa",
+    "documentsTitle": "Documentos",
+    "privacyDocTitle": "Política de privacidad",
+    "serviceTermsTitle": "Condiciones de uso de FlexWelder",
+    "cwiTermsTitle": "Condiciones de participación AWS CWI",
+    "trainingTermsTitle": "Condiciones de servicios de formación"
+  },
+  "nav": {
+    "logoAria": "FlexWelder",
+    "menuAria": "Abrir menú",
+    "about": "Sobre la app",
+    "events": "Eventos",
+    "faq": "FAQ",
+    "languageAria": "Elegir idioma"
+  },
+  "footer": {
+    "tagline": "El primer pasaporte digital del soldador en Europa. Todas tus cualificaciones en una sola aplicación.",
+    "navTitle": "Navegación",
+    "downloadTitle": "Descargar la aplicación",
+    "home": "Inicio",
+    "about": "Sobre la app",
+    "download": "Descargar",
+    "faq": "FAQ",
+    "events": "Eventos",
+    "rights": "Todos los derechos reservados.",
+    "companyTitle": "Empresa",
+    "aboutCompany": "Sobre nosotros",
+    "companyData": "Datos de la empresa",
+    "documents": "Documentos"
+  },
+  "home": {
+    "kicker": "Pasaporte digital del soldador",
+    "h1Line1": "El primer",
+    "h1Line2": "pasaporte digital",
+    "h1Line3": "del soldador en Europa",
+    "intro": "Gestiona tus certificados, construye un portfolio profesional y comparte tus cualificaciones con un solo clic. Todo en una aplicación móvil gratuita.",
+    "featuresHeading": "Gestión moderna de las cualificaciones del soldador",
+    "featuresIntro": "FlexWelder Passport es una aplicación móvil gratuita que organiza tus certificados, experiencia y portfolio en un único lugar. Con tu perfil digital tienes tus cualificaciones siempre a mano y puedes compartirlas con un empleador en segundos.",
+    "features": [
+      {
+        "n": "01",
+        "title": "Toma el control de tus cualificaciones",
+        "body": "Registra tus certificados y experiencia en un solo lugar. Tu perfil digital es la prueba de tus habilidades, siempre al alcance de la mano."
+      },
+      {
+        "n": "02",
+        "title": "Certificados siempre al día",
+        "body": "Nunca más se te escapará una fecha de renovación. FlexWelder Passport te avisa automáticamente cuando un certificado está a punto de caducar."
+      },
+      {
+        "n": "03",
+        "title": "Un camino más rápido al siguiente trabajo",
+        "body": "Con un perfil verificado en FlexWelder Passport, los reclutadores ven tus cualificaciones al instante — sin papeles, sin esperas."
+      }
+    ],
+    "valueHeading1": "Tu carrera.",
+    "valueHeading2": "Una sola herramienta.",
+    "valueP1": "La aplicación FlexWelder funciona como un pasaporte profesional digital: te permite almacenar y gestionar tus certificados de soldadura, tu CV de soldador y un portfolio fotográfico de los trabajos realizados — todo en un único lugar ordenado.",
+    "valueP2": "FlexWelder utiliza IA para analizar automáticamente fotos de soldaduras y para procesar y categorizar los documentos que suben los usuarios. El sistema apoya una evaluación inicial de la calidad de las soldaduras y agiliza la verificación de la documentación.",
+    "testimonialsKicker": "Testimonios",
+    "testimonialsHeading": "Lo que dicen nuestros usuarios",
+    "testimonialsIntro": "Descubre cómo valoran los soldadores FlexWelder Passport y cómo la aplicación les acompaña en su trabajo diario y en los procesos de selección.",
+    "testimonials": [
+      {
+        "text": "Por fin tengo todos los certificados en un mismo sitio y no tengo que enviarlos por separado cada vez. Comparto el enlace de mi perfil y el empleador ve mis cualificaciones de inmediato.",
+        "author": "Michał K.",
+        "role": "Soldador TIG (acero inoxidable)"
+      },
+      {
+        "text": "Lo que más valoro son los avisos sobre habilitaciones a punto de caducar. Gracias a la app no se me pasó renovar el certificado y pude seguir con el proyecto sin interrupción.",
+        "author": "Tomasz W.",
+        "role": "Soldador de estructuras metálicas"
+      },
+      {
+        "text": "El portfolio en la aplicación es un gran plus. Puedo enseñar mis trabajos y la calidad de mis soldaduras en lugar de solo describir mi experiencia en un CV.",
+        "author": "Kamil R.",
+        "role": "Soldador MIG/MAG"
+      }
+    ],
+    "ctaHeading": "Crea tu pasaporte digital de soldador",
+    "ctaSub": "La aplicación es totalmente gratuita. Disponible en iOS y Android."
+  },
+  "about": {
+    "kicker": "Una revolución digital en la soldadura",
+    "h1Line1": "El primer",
+    "h1Line2": "pasaporte digital",
+    "h1Line3": "del soldador en Europa",
+    "intro": "Gestiona tus certificados, construye un portfolio profesional y muestra la calidad de tu trabajo en un solo lugar.",
+    "techHeading": "Tecnología que pone orden en el sector de la soldadura",
+    "techIntro": "FlexWelder Passport automatiza la verificación de cualificaciones, agiliza la selección de personal y refuerza la imagen profesional de los soldadores.",
+    "features": [
+      {
+        "n": "01",
+        "title": "Pasaporte digital del soldador",
+        "body": "Un perfil profesional moderno que genera automáticamente un CV pulido en versión online y PDF. Todos los datos — experiencia, certificados, proyectos y disponibilidad — en un único lugar."
+      },
+      {
+        "n": "02",
+        "title": "Gestión de certificados",
+        "body": "Seguimiento automático de las fechas de caducidad y avisos cuando toca renovar. Verificación rápida de documentos y reducción del riesgo de contratar a alguien con cualificaciones caducadas."
+      },
+      {
+        "n": "03",
+        "title": "Portfolio profesional",
+        "body": "Espacio para fotos de soldaduras realizadas y proyectos en curso. El empleador ve la calidad real del trabajo, no solo una lista de competencias en un CV."
+      },
+      {
+        "n": "04",
+        "title": "Análisis de soldaduras con IA",
+        "body": "El sistema apoya la evaluación de la calidad de las soldaduras a partir de fotos, conforme a las normas vigentes. Reduce la subjetividad de la inspección visual y acelera el proceso de verificación."
+      },
+      {
+        "n": "05",
+        "title": "Emparejamiento inteligente con ofertas",
+        "body": "Un módulo previsto permitirá emparejar automáticamente las ofertas de empleo con los certificados, la experiencia y la ubicación del soldador. El objetivo: acortar la selección y conectar candidatos con los proyectos adecuados."
+      },
+      {
+        "n": "06",
+        "title": "Desarrollo profesional y tendencias del mercado",
+        "body": "Un módulo previsto presentará tendencias actuales del mercado, demanda de cualificaciones concretas y recomendaciones de desarrollo profesional. Ayudará a los soldadores a planificar sus próximas certificaciones con criterio."
+      }
+    ],
+    "stats": [
+      {
+        "value": "2 M+",
+        "label": "Empresas industriales en la UE"
+      },
+      {
+        "value": "200+",
+        "label": "Soldadores registrados"
+      },
+      {
+        "value": "100+",
+        "label": "Entidades certificadoras en la UE"
+      },
+      {
+        "value": "1,5 M",
+        "label": "Soldadores en Europa"
+      }
+    ],
+    "portfolioHeading": "Tu portfolio",
+    "portfolioIntro": "Tu portfolio en la aplicación FlexWelder es una vitrina digital de tus mejores trabajos de soldadura — fotos y vídeos que muestran la calidad de tus soldaduras y proyectos. Un complemento práctico al Welder Passport, que permite a los empleadores ver resultados reales de tu trabajo en lugar de solo leer sobre ellos en un CV.",
+    "portfolioImageAlt": "Portfolio",
+    "certsHeading": "Tus certificados",
+    "certsIntro": "Tus certificados en FlexWelder Passport se guardan en un lugar seguro y siempre están disponibles online. El sistema controla sus fechas de caducidad y te avisa cuando toca renovar — así tú y tu empleador podéis estar seguros de que tus cualificaciones están al día y verificadas.",
+    "certImageAlt": "Certificado",
+    "stepsHeading": "Tu pasaporte digital en 3 pasos sencillos",
+    "stepsIntro": "Crear un CV profesional de soldador nunca ha sido tan fácil. En FlexWelder Passport rellenas tus datos una sola vez y el sistema genera automáticamente un CV digital listo para compartir online o descargar en PDF.",
+    "stepImageAlt": "Paso",
+    "steps": [
+      {
+        "n": "01",
+        "title": "Completa tu experiencia y añade tus certificados"
+      },
+      {
+        "n": "02",
+        "title": "Adjunta fotos a tu portfolio"
+      },
+      {
+        "n": "03",
+        "title": "Genera un CV online y envía el enlace al empleador en segundos"
+      }
+    ]
+  },
+  "download": {
+    "h1": "Descarga gratis la aplicación FlexWelder Passport",
+    "p1": "Construye tu pasaporte digital de soldador y ten todas tus cualificaciones siempre a mano. La aplicación es totalmente gratuita y está disponible en iOS y Android.",
+    "p2": "Con la aplicación creas un CV profesional en pocos minutos, lo compartes con un empleador con un solo clic y controlas la validez de tus habilitaciones. Se acabó enviar documentos por correo en varias versiones.",
+    "screenAlts": {
+      "portfolio": "Pantalla de portfolio en la aplicación FlexWelder",
+      "cert": "Pantalla de certificados en la aplicación FlexWelder",
+      "profile": "Pantalla de perfil en la aplicación FlexWelder"
+    },
+    "testimonialsHeading": "¿Qué dicen los usuarios de la aplicación?",
+    "testimonialsIntro": "Los soldadores valoran sobre todo la sencillez, la claridad y el apoyo real en su trabajo diario. Para muchos, FlexWelder Passport es la primera herramienta que reúne certificados, experiencia y portfolio en un único lugar.",
+    "testimonials": [
+      {
+        "text": "Por fin tengo todos los certificados en un solo sitio. Ya no tengo que buscar documentos en el móvil ni mandar varias versiones del CV. Comparto un enlace y listo.",
+        "author": "Michał",
+        "role": "Soldador TIG (Alemania)"
+      },
+      {
+        "text": "Lo que más me gusta es el aviso del fin de validez de las habilitaciones. Gracias a eso no se me pasó renovar el certificado y no perdí el encargo.",
+        "author": "Tomasz",
+        "role": "Soldador de estructuras metálicas"
+      },
+      {
+        "text": "El portfolio cambia las reglas del juego. Puedo enseñar mis soldaduras y trabajos en lugar de solo escribir sobre la experiencia. Los empleadores ven la calidad enseguida.",
+        "author": "Kamil",
+        "role": "Montador / soldador MIG-MAG"
+      },
+      {
+        "text": "La aplicación es sencilla e intuitiva. Creé mi perfil en menos de veinte minutos y al instante tenía un CV PDF profesional.",
+        "author": "Adrian",
+        "role": "Operador de robot de soldadura"
+      },
+      {
+        "text": "Para procesos de selección en el extranjero es una gran ayuda. Lo tengo todo en inglés, comparto el enlace y no tengo que traducir cada cosa por separado.",
+        "author": "Łukasz",
+        "role": "Soldador industrial (Países Bajos)"
+      },
+      {
+        "text": "Por fin algo pensado específicamente para soldadores y no otro portal de empleo genérico más. Se nota que la aplicación entiende la realidad de nuestro sector.",
+        "author": "Paweł",
+        "role": "Soldador de tuberías de alta presión"
+      }
+    ]
+  },
+  "events": {
+    "kicker": "Eventos",
+    "h1": "Conozcámonos en persona",
+    "intro": "Eventos del sector en los que participamos o que organizamos. Consulta los detalles y únete.",
+    "ctaLearnMore": "Más información",
+    "items": [
+      {
+        "title": "HeatUp #2",
+        "subtitle": "Encuentro del sector de la soldadura",
+        "description": "La segunda edición de la conferencia HeatUp — un espacio para soldadores, entidades certificadoras y empresas industriales para compartir experiencias. Ponencias, mesas redondas y networking.",
+        "url": "https://www.heatup.pro/",
+        "tag": "Encuentro"
+      },
+      {
+        "title": "AWS CWI",
+        "subtitle": "Primera promoción en Polonia — 8–13 de junio de 2026, Żory",
+        "description": "Formación y examen oficial AWS CWI en una misma convocatoria. Para titulares de un diploma IIW (IWE/IWT/IWS/IWI).",
+        "url": "https://www.cwi.flexwelder.com",
+        "tag": "Formación"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h1": "Preguntas frecuentes",
+    "intro": "Todo lo que necesitas saber sobre FlexWelder Passport. ¿No has encontrado la respuesta? Escríbenos a través del formulario de la app.",
+    "groups": [
+      {
+        "category": "General",
+        "items": [
+          {
+            "q": "¿Qué es la aplicación FlexWelder?",
+            "a": "FlexWelder es una aplicación que crea un <strong>pasaporte profesional digital del soldador</strong>, donde guardas tus certificados, experiencia, CV y un portfolio de tus trabajos en un único lugar."
+          },
+          {
+            "q": "¿A quién va dirigida la aplicación FlexWelder?",
+            "a": "A soldadores, montadores, empleadores, agencias de empleo y entidades certificadoras."
+          },
+          {
+            "q": "¿FlexWelder sustituye al CV?",
+            "a": "Sí. FlexWelder <strong>sustituye al CV en PDF tradicional</strong>, ofreciendo un formato digital unificado del perfil profesional."
+          }
+        ]
+      },
+      {
+        "category": "Cuenta y registro",
+        "items": [
+          {
+            "q": "¿Cómo creo una cuenta en la aplicación?",
+            "a": "Creas la cuenta directamente en la app móvil indicando tus datos básicos y eligiendo un tipo de cuenta."
+          },
+          {
+            "q": "¿Puedo tener más de una cuenta?",
+            "a": "No. Un usuario = una cuenta de email, asociada a un único rol."
+          },
+          {
+            "q": "¿Puedo eliminar mi cuenta?",
+            "a": "Sí. Puedes solicitar la eliminación de tu cuenta conforme a la política de privacidad."
+          }
+        ]
+      },
+      {
+        "category": "Certificados y documentos",
+        "items": [
+          {
+            "q": "¿Cómo añado un certificado de soldadura?",
+            "a": "Puedes añadir un certificado como foto o archivo PDF directamente en la aplicación."
+          },
+          {
+            "q": "¿Mis certificados se verifican?",
+            "a": "Los documentos pueden ser <strong>categorizados y analizados automáticamente por IA</strong>, y su verificación puede llevarla a cabo entidades autorizadas."
+          },
+          {
+            "q": "¿Puedo añadir certificados de distintos países?",
+            "a": "Sí. La aplicación no limita el país de origen del certificado."
+          }
+        ]
+      },
+      {
+        "category": "Portfolio y fotos de soldaduras",
+        "items": [
+          {
+            "q": "¿Puedo añadir fotos de mis trabajos?",
+            "a": "Sí. Puedes construir un <strong>portfolio de fotos de soldaduras y proyectos realizados</strong>."
+          },
+          {
+            "q": "¿Cómo funciona el análisis de fotos de soldaduras con IA?",
+            "a": "El sistema apoya una <strong>evaluación inicial de la calidad de las soldaduras</strong> a partir de fotos. Nota: el análisis con IA no sustituye a la evaluación de un examinador (información obligatoria)."
+          }
+        ]
+      },
+      {
+        "category": "Compartir el perfil",
+        "items": [
+          {
+            "q": "¿Cómo comparto mi perfil con un empleador?",
+            "a": "Puedes compartir tu perfil mediante un enlace o concediendo acceso a un empleador o agencia."
+          },
+          {
+            "q": "¿El empleador ve todos mis datos?",
+            "a": "Solo los que decidas compartir. Tú controlas la visibilidad de tus datos."
+          }
+        ]
+      },
+      {
+        "category": "Seguridad y datos",
+        "items": [
+          {
+            "q": "¿Mis datos están seguros?",
+            "a": "Sí. Los datos se almacenan y procesan conforme al RGPD y a la normativa vigente."
+          },
+          {
+            "q": "¿De quién son mis datos?",
+            "a": "Tuyos. FlexWelder actúa como una herramienta para gestionar los datos y no se atribuye derechos sobre ellos."
+          }
+        ]
+      },
+      {
+        "category": "Técnico",
+        "items": [
+          {
+            "q": "¿La aplicación es gratis?",
+            "a": "La funcionalidad básica es gratuita; algunas funciones pueden estar disponibles en modelo de pago (según la versión)."
+          },
+          {
+            "q": "¿En qué dispositivos funciona la aplicación?",
+            "a": "La aplicación funciona en smartphones con Android (Google Play) e iOS (App Store)."
+          },
+          {
+            "q": "¿Puedo usar la aplicación en el extranjero?",
+            "a": "Sí. La aplicación está disponible internacionalmente."
+          }
+        ]
+      },
+      {
+        "category": "Soporte",
+        "items": [
+          {
+            "q": "¿Qué hago si tengo un problema con la aplicación?",
+            "a": "Escríbenos a través del formulario de contacto o de la dirección de email indicada en la aplicación."
+          },
+          {
+            "q": "¿FlexWelder ofrece soporte técnico?",
+            "a": "Sí. Ofrecemos soporte técnico a todos los usuarios de la aplicación."
+          }
+        ]
+      }
+    ]
+  },
+  "documents": {
+    "kicker": "Documentos",
+    "h1": "Documentos y condiciones",
+    "intro": "Versiones completas de los documentos que rigen el uso de la plataforma FlexWelder y nuestra oferta formativa.",
+    "cta": "Leer el documento",
+    "items": [
+      {
+        "slug": "polityka-prywatnosci",
+        "title": "Política de privacidad",
+        "subtitle": "Cómo tratamos los datos personales"
+      },
+      {
+        "slug": "regulamin-serwisu",
+        "title": "Condiciones de uso de FlexWelder",
+        "subtitle": "Normas de uso de la plataforma y la app"
+      },
+      {
+        "slug": "regulamin-aws-cwi",
+        "title": "Condiciones de participación AWS CWI",
+        "subtitle": "Condiciones para inscribirse al curso"
+      },
+      {
+        "slug": "regulamin-uslug-szkoleniowych",
+        "title": "Condiciones de servicios de formación",
+        "subtitle": "Condiciones generales de formación"
+      }
+    ]
+  },
+  "cwiBanner": {
+    "segments": [
+      "AWS CWI",
+      "Inspector de soldadura certificado",
+      "Junio 2026",
+      "Formación + examen oficial"
+    ],
+    "cta": "Solicitar"
+  }
+}

@@ -1,0 +1,418 @@
+{
+  "common": {
+    "downloadCta": "Uygulamayı indir",
+    "learnMore": "Daha fazla bilgi",
+    "appStoreLabel": "İndir",
+    "appStoreName": "App Store",
+    "appStoreAria": "App Store'dan indir",
+    "googlePlayName": "Google Play",
+    "googlePlayAria": "Google Play'den edinin",
+    "rating": "5 üzerinden 5",
+    "comingSoon": "Sayfa hazırlanıyor",
+    "polishVersionNotice": "Bu belge yalnızca Lehçe olarak mevcuttur — Lehçe sürüm yasal olarak bağlayıcıdır.",
+    "comingSoonInline": "İçerik yakında yayınlanacaktır."
+  },
+  "metadata": {
+    "siteTitle": "FlexWelder Passport — Dijital Kaynakçı Pasaportu",
+    "siteTitleTemplate": "%s | FlexWelder Passport",
+    "siteDescription": "Avrupa'nın ilk dijital kaynakçı pasaportu. Sertifikalarını yönet, portföyünü oluştur ve niteliklerini tek tıkla paylaş.",
+    "aboutTitle": "Uygulama hakkında",
+    "downloadTitle": "Uygulamayı indir",
+    "faqTitle": "Sıkça sorulan sorular (SSS)",
+    "eventsTitle": "Etkinlikler",
+    "aboutCompanyTitle": "Hakkımızda",
+    "companyDataTitle": "Şirket bilgileri",
+    "documentsTitle": "Belgeler",
+    "privacyDocTitle": "Gizlilik politikası",
+    "serviceTermsTitle": "FlexWelder kullanım koşulları",
+    "cwiTermsTitle": "AWS CWI katılım koşulları",
+    "trainingTermsTitle": "Eğitim hizmetleri koşulları"
+  },
+  "nav": {
+    "logoAria": "FlexWelder",
+    "menuAria": "Menüyü aç",
+    "about": "Hakkında",
+    "events": "Etkinlikler",
+    "faq": "SSS",
+    "languageAria": "Dil seç"
+  },
+  "footer": {
+    "tagline": "Avrupa'nın ilk dijital kaynakçı pasaportu. Tüm niteliklerin tek bir uygulamada.",
+    "navTitle": "Gezinme",
+    "downloadTitle": "Uygulamayı indir",
+    "home": "Ana sayfa",
+    "about": "Hakkında",
+    "download": "İndir",
+    "faq": "SSS",
+    "events": "Etkinlikler",
+    "rights": "Tüm hakları saklıdır.",
+    "companyTitle": "Şirket",
+    "aboutCompany": "Hakkımızda",
+    "companyData": "Şirket bilgileri",
+    "documents": "Belgeler"
+  },
+  "home": {
+    "kicker": "Dijital kaynakçı pasaportu",
+    "h1Line1": "Avrupa'nın ilk",
+    "h1Line2": "dijital",
+    "h1Line3": "kaynakçı pasaportu",
+    "intro": "Sertifikalarını yönet, profesyonel bir portföy oluştur ve niteliklerini tek tıkla paylaş. Her şey tek bir ücretsiz mobil uygulamada.",
+    "featuresHeading": "Kaynakçı niteliklerinin modern yönetimi",
+    "featuresIntro": "FlexWelder Passport; sertifikalarını, deneyimini ve portföyünü tek bir yerde toplayan ücretsiz bir mobil uygulamadır. Dijital profilin sayesinde niteliklerin her zaman elinin altındadır ve onları saniyeler içinde bir işverenle paylaşabilirsin.",
+    "features": [
+      {
+        "n": "01",
+        "title": "Niteliklerinin kontrolünü ele al",
+        "body": "Sertifikalarını ve deneyimini tek bir yerde kayıt altına al. Dijital profilin, her an elinin altında olan beceri kanıtındır."
+      },
+      {
+        "n": "02",
+        "title": "Her zaman güncel sertifikalar",
+        "body": "Yenileme tarihini bir daha kaçırmazsın. Sertifikanın geçerlilik süresi yaklaşırken FlexWelder Passport seni otomatik olarak uyarır."
+      },
+      {
+        "n": "03",
+        "title": "Yeni işe daha hızlı yol",
+        "body": "FlexWelder Passport'ta doğrulanmış bir profille işe alım uzmanları niteliklerini anında görür — kâğıt işi yok, bekleme yok."
+      }
+    ],
+    "valueHeading1": "Senin kariyerin.",
+    "valueHeading2": "Tek bir araç.",
+    "valueP1": "FlexWelder uygulaması dijital bir mesleki pasaport gibi çalışır: kaynak sertifikalarını, kaynakçı CV'ni ve yapılan işlerin fotoğraflı portföyünü saklamana ve yönetmene olanak tanır — hepsi tek ve düzenli bir yerde.",
+    "valueP2": "FlexWelder, kaynak fotoğraflarını otomatik olarak analiz etmek ve kullanıcıların yüklediği belgeleri işleyip kategorilere ayırmak için yapay zeka kullanır. Sistem, kaynak kalitesinin ön değerlendirmesini destekler ve belge doğrulamasını hızlandırır.",
+    "testimonialsKicker": "Yorumlar",
+    "testimonialsHeading": "Kullanıcılar ne diyor",
+    "testimonialsIntro": "Kaynakçıların FlexWelder Passport'u nasıl değerlendirdiğini ve uygulamanın günlük işte ve işe alım sürecinde onlara nasıl yardımcı olduğunu gör.",
+    "testimonials": [
+      {
+        "text": "Sonunda bütün sertifikalar tek bir yerde ve her seferinde ayrı ayrı göndermek zorunda değilim. Profilime bir bağlantı paylaşıyorum, işveren niteliklerimi hemen görüyor.",
+        "author": "Michał K.",
+        "role": "TIG kaynakçısı (paslanmaz çelik)"
+      },
+      {
+        "text": "En çok değer verdiğim şey, biten yetkilere ilişkin hatırlatmalar. Uygulama sayesinde sertifika yenilememi kaçırmadım ve projede kesintisiz çalışabildim.",
+        "author": "Tomasz W.",
+        "role": "Çelik konstrüksiyon kaynakçısı"
+      },
+      {
+        "text": "Uygulamadaki portföy büyük bir artı. CV'de deneyim hakkında yazmak yerine işlerimi ve kaynak kalitemi gösterebiliyorum.",
+        "author": "Kamil R.",
+        "role": "MIG/MAG kaynakçısı"
+      }
+    ],
+    "ctaHeading": "Dijital kaynakçı pasaportunu oluştur",
+    "ctaSub": "Uygulama tamamen ücretsizdir. iOS ve Android için kullanılabilir."
+  },
+  "about": {
+    "kicker": "Kaynak sektöründe dijital devrim",
+    "h1Line1": "Avrupa'nın ilk",
+    "h1Line2": "dijital",
+    "h1Line3": "kaynakçı pasaportu",
+    "intro": "Sertifikalarını yönet, profesyonel bir portföy oluştur ve işinin kalitesini tek bir yerde göster.",
+    "techHeading": "Kaynak sektörüne düzen getiren teknoloji",
+    "techIntro": "FlexWelder Passport, niteliklerin doğrulanmasını otomatikleştirir, işe alımı kolaylaştırır ve kaynakçıların profesyonel imajını güçlendirir.",
+    "features": [
+      {
+        "n": "01",
+        "title": "Dijital kaynakçı pasaportu",
+        "body": "Modern bir mesleki profil; çevrimiçi ve PDF biçiminde özenli bir CV'yi otomatik olarak oluşturur. Tüm veriler — deneyim, sertifikalar, projeler ve uygunluk durumu — tek bir yerde."
+      },
+      {
+        "n": "02",
+        "title": "Sertifika yönetimi",
+        "body": "Yetki geçerlilik tarihlerinin otomatik takibi ve yenileme zamanı yaklaştığında bildirimler. Hızlı belge doğrulaması ve süresi geçmiş niteliklere sahip birini işe alma riskinin azalması."
+      },
+      {
+        "n": "03",
+        "title": "Profesyonel portföy",
+        "body": "Yapılan kaynak ve süregelen projelerin fotoğrafları için bir alan. İşveren CV'deki yetkinlik listesini değil, işin gerçek kalitesini görür."
+      },
+      {
+        "n": "04",
+        "title": "Yapay zekayla kaynak analizi",
+        "body": "Sistem, fotoğraflar üzerinden geçerli standartlara uygun olarak kaynak kalitesi değerlendirmesini destekler. Görsel muayenedeki öznelliği azaltır ve doğrulama sürecini hızlandırır."
+      },
+      {
+        "n": "05",
+        "title": "Akıllı iş ilanı eşleştirmesi",
+        "body": "Planlanan modül, iş ilanlarını kaynakçının sertifika, deneyim ve konumuyla otomatik olarak eşleştirecek. Hedef: işe alım süresini kısaltmak ve adayları doğru projelerle daha kesin bir şekilde buluşturmak."
+      },
+      {
+        "n": "06",
+        "title": "Mesleki gelişim ve pazar trendleri",
+        "body": "Planlanan modül, güncel pazar trendlerini, belirli niteliklere olan talebi ve kariyer gelişimi önerilerini sunacak. Kaynakçıların bir sonraki sertifikasyonlarını bilinçli planlamasına yardımcı olacak."
+      }
+    ],
+    "stats": [
+      {
+        "value": "2 milyon+",
+        "label": "AB'deki üretim şirketi"
+      },
+      {
+        "value": "200+",
+        "label": "Kayıtlı kaynakçı"
+      },
+      {
+        "value": "100+",
+        "label": "AB'deki sertifikasyon kuruluşu"
+      },
+      {
+        "value": "1,5 milyon",
+        "label": "Avrupa'daki kaynakçı"
+      }
+    ],
+    "portfolioHeading": "Senin portföyün",
+    "portfolioIntro": "FlexWelder uygulamasındaki portföyün, en iyi kaynak işlerinin dijital vitrini — kaynaklarının ve projelerinin kalitesini gösteren fotoğraf ve videolar. Welder Passport'a pratik bir tamamlayıcıdır; işverenlerin işinin gerçek sonuçlarını görmesini sağlar, sadece CV'de okumasını değil.",
+    "portfolioImageAlt": "Portföy",
+    "certsHeading": "Senin sertifikaların",
+    "certsIntro": "FlexWelder Passport'taki sertifikaların güvenli tek bir yerde saklanır ve her zaman çevrimiçi erişilebilir. Sistem geçerlilik tarihlerini takip eder ve yenileme zamanı geldiğinde sana hatırlatır — böylece hem sen hem de işverenin niteliklerinin güncel ve doğrulanmış olduğundan emin olabilirsiniz.",
+    "certImageAlt": "Sertifika",
+    "stepsHeading": "Dijital pasaportun 3 basit adımda",
+    "stepsIntro": "Profesyonel bir kaynakçı CV'si oluşturmak hiç bu kadar kolay olmamıştı. FlexWelder Passport'ta verilerini sadece bir kez girersin; sistem, çevrimiçi paylaşmaya veya PDF olarak indirmeye hazır bir dijital CV'yi otomatik olarak oluşturur.",
+    "stepImageAlt": "Adım",
+    "steps": [
+      {
+        "n": "01",
+        "title": "Deneyimini tamamla ve sertifikalarını ekle"
+      },
+      {
+        "n": "02",
+        "title": "Portföyüne fotoğraflar ekle"
+      },
+      {
+        "n": "03",
+        "title": "Çevrimiçi bir CV oluştur ve bağlantıyı işverene saniyeler içinde gönder"
+      }
+    ]
+  },
+  "download": {
+    "h1": "Ücretsiz FlexWelder Passport uygulamasını indir",
+    "p1": "Dijital kaynakçı pasaportunu oluştur ve tüm niteliklerini her zaman elinin altında tut. Uygulama tamamen ücretsizdir ve iOS ile Android cihazlarda kullanılabilir.",
+    "p2": "Uygulamayla birkaç dakika içinde profesyonel bir CV oluşturur, tek tıkla bir işverenle paylaşır ve yetkilerinin geçerlilik durumunu takip edersin. Belgeleri e-posta ile birden çok sürümde göndermenin sonu.",
+    "screenAlts": {
+      "portfolio": "FlexWelder uygulamasındaki portföy ekranı",
+      "cert": "FlexWelder uygulamasındaki sertifikalar ekranı",
+      "profile": "FlexWelder uygulamasındaki profil ekranı"
+    },
+    "testimonialsHeading": "Uygulama kullanıcıları ne diyor?",
+    "testimonialsIntro": "Kaynakçılar her şeyden önce sadeliği, anlaşılırlığı ve günlük işteki gerçek desteği takdir ediyor. Birçoğu için FlexWelder Passport, sertifikaları, deneyimi ve portföyü tek bir yerde toplayan ilk araç.",
+    "testimonials": [
+      {
+        "text": "Sonunda bütün sertifikalar tek bir yerde. Artık telefonda belge aramama veya CV'nin birden çok sürümünü göndermeme gerek yok. Bir bağlantı paylaşıyorum ve mesele kapanıyor.",
+        "author": "Michał",
+        "role": "TIG kaynakçısı (Almanya)"
+      },
+      {
+        "text": "En çok yetki bitiş tarihiyle ilgili hatırlatmayı seviyorum. Bu sayede sertifika yenilememi kaçırmadım ve bir işi kaybetmedim.",
+        "author": "Tomasz",
+        "role": "Çelik konstrüksiyon kaynakçısı"
+      },
+      {
+        "text": "Portföy oyunu değiştiriyor. Sadece deneyimden bahsetmek yerine kaynaklarımı ve işlerimi gösterebiliyorum. İşverenler kaliteyi anında görüyor.",
+        "author": "Kamil",
+        "role": "Montajcı / MIG-MAG kaynakçısı"
+      },
+      {
+        "text": "Uygulama basit ve sezgisel. Profilimi yirmi dakikadan kısa sürede oluşturdum ve hemen profesyonel bir PDF CV elime geçti.",
+        "author": "Adrian",
+        "role": "Kaynak robotu operatörü"
+      },
+      {
+        "text": "Yurt dışı işe alımlarda büyük bir kolaylık. Her şey İngilizce, bağlantıyı paylaşıyorum ve her şeyi ayrı ayrı çevirmek zorunda kalmıyorum.",
+        "author": "Łukasz",
+        "role": "Endüstriyel kaynakçı (Hollanda)"
+      },
+      {
+        "text": "Sonunda bir başka genel iş portalı değil, doğrudan kaynakçılar için tasarlanmış bir şey. Uygulamanın sektörümüzün gerçeklerini anladığı belli.",
+        "author": "Paweł",
+        "role": "Yüksek basınçlı boru kaynakçısı"
+      }
+    ]
+  },
+  "events": {
+    "kicker": "Etkinlikler",
+    "h1": "Yüz yüze tanışalım",
+    "intro": "Katıldığımız veya düzenlediğimiz sektör etkinlikleri. Detayları inceleyin ve bize katılın.",
+    "ctaLearnMore": "Daha fazla bilgi",
+    "items": [
+      {
+        "title": "HeatUp #2",
+        "subtitle": "Kaynak sektörü buluşması",
+        "description": "HeatUp konferansının ikincisi — kaynakçılar, sertifikasyon kuruluşları ve üretim şirketleri için deneyim paylaşım alanı. Sunumlar, panel tartışmaları ve networking.",
+        "url": "https://www.heatup.pro/",
+        "tag": "Buluşma"
+      },
+      {
+        "title": "AWS CWI",
+        "subtitle": "Polonya’da ilk grup — 8–13 Haziran 2026, Żory",
+        "description": "Eğitim ve resmi AWS CWI sınavı aynı oturumda. IIW diploması (IWE/IWT/IWS/IWI) sahipleri için.",
+        "url": "https://www.cwi.flexwelder.com",
+        "tag": "Eğitim"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "SSS",
+    "h1": "Sıkça sorulan sorular",
+    "intro": "FlexWelder Passport hakkında bilmen gereken her şey. Cevabını bulamadın mı? Uygulamadaki form aracılığıyla bizimle iletişime geç.",
+    "groups": [
+      {
+        "category": "Genel",
+        "items": [
+          {
+            "q": "FlexWelder uygulaması nedir?",
+            "a": "FlexWelder, sertifikalarını, deneyimini, CV'ni ve işlerinin portföyünü tek bir yerde sakladığın <strong>dijital bir kaynakçı mesleki pasaportu</strong> oluşturan bir uygulamadır."
+          },
+          {
+            "q": "FlexWelder uygulaması kimler için?",
+            "a": "Kaynakçılar, montajcılar, işverenler, işe alım ajansları ve sertifikasyon kuruluşları için."
+          },
+          {
+            "q": "FlexWelder bir CV'nin yerini tutar mı?",
+            "a": "Evet. FlexWelder, geleneksel <strong>PDF CV'nin yerini</strong> mesleki profilin birleşik dijital biçimi ile alır."
+          }
+        ]
+      },
+      {
+        "category": "Hesap ve kayıt",
+        "items": [
+          {
+            "q": "Uygulamada nasıl hesap oluştururum?",
+            "a": "Hesabı doğrudan mobil uygulamada, temel bilgileri girerek ve hesap türünü seçerek oluşturursun."
+          },
+          {
+            "q": "Birden fazla hesabım olabilir mi?",
+            "a": "Hayır. Bir kullanıcı = bir e-posta hesabı, tek bir role atanmış."
+          },
+          {
+            "q": "Hesabımı silebilir miyim?",
+            "a": "Evet. Gizlilik politikasına uygun olarak hesabının silinmesini talep edebilirsin."
+          }
+        ]
+      },
+      {
+        "category": "Sertifikalar ve belgeler",
+        "items": [
+          {
+            "q": "Kaynak sertifikası nasıl eklenir?",
+            "a": "Sertifikayı doğrudan uygulama içinden fotoğraf veya PDF dosyası olarak ekleyebilirsin."
+          },
+          {
+            "q": "Sertifikalarım doğrulanıyor mu?",
+            "a": "Belgeler <strong>yapay zeka tarafından otomatik olarak kategorize edilebilir ve analiz edilebilir</strong>; doğrulama yetkili kuruluşlarca yapılabilir."
+          },
+          {
+            "q": "Farklı ülkelere ait sertifikaları ekleyebilir miyim?",
+            "a": "Evet. Uygulama, sertifikanın menşe ülkesini sınırlamaz."
+          }
+        ]
+      },
+      {
+        "category": "Portföy ve kaynak fotoğrafları",
+        "items": [
+          {
+            "q": "İşlerimin fotoğraflarını ekleyebilir miyim?",
+            "a": "Evet. <strong>Yapılan kaynakların ve projelerin fotoğraflarından bir portföy</strong> oluşturabilirsin."
+          },
+          {
+            "q": "Kaynak fotoğraflarının yapay zeka analizi nasıl çalışıyor?",
+            "a": "Sistem, fotoğraflar üzerinden <strong>kaynak kalitesinin ön değerlendirmesini</strong> destekler. Not: Yapay zeka analizi, bir sınav görevlisinin değerlendirmesinin yerine geçmez (zorunlu bilgi)."
+          }
+        ]
+      },
+      {
+        "category": "Profili paylaşma",
+        "items": [
+          {
+            "q": "Profilimi bir işverenle nasıl paylaşırım?",
+            "a": "Profilini bir bağlantı olarak paylaşabilir veya bir işverene ya da ajansa erişim verebilirsin."
+          },
+          {
+            "q": "İşveren tüm verilerimi görüyor mu?",
+            "a": "Sadece paylaşmayı seçtiklerini. Verilerinin görünürlüğünü sen kontrol edersin."
+          }
+        ]
+      },
+      {
+        "category": "Güvenlik ve veri",
+        "items": [
+          {
+            "q": "Verilerim güvende mi?",
+            "a": "Evet. Veriler GDPR'a ve yürürlükteki mevzuata uygun olarak saklanır ve işlenir."
+          },
+          {
+            "q": "Verilerim kime ait?",
+            "a": "Sana. FlexWelder veri yönetimi için bir araç olarak çalışır ve onlar üzerinde hak iddia etmez."
+          }
+        ]
+      },
+      {
+        "category": "Teknik",
+        "items": [
+          {
+            "q": "Uygulama ücretsiz mi?",
+            "a": "Temel işlevler ücretsizdir; bazı özellikler ücretli olabilir (sürüme bağlı olarak)."
+          },
+          {
+            "q": "Uygulama hangi cihazlarda çalışır?",
+            "a": "Uygulama Android (Google Play) ve iOS (App Store) akıllı telefonlarda çalışır."
+          },
+          {
+            "q": "Uygulamayı yurt dışında kullanabilir miyim?",
+            "a": "Evet. Uygulama uluslararası olarak kullanılabilir."
+          }
+        ]
+      },
+      {
+        "category": "Destek",
+        "items": [
+          {
+            "q": "Uygulamayla ilgili sorun yaşarsam ne yapmalıyım?",
+            "a": "İletişim formu veya uygulamada belirtilen e-posta adresi üzerinden bize ulaşabilirsin."
+          },
+          {
+            "q": "FlexWelder teknik destek sunuyor mu?",
+            "a": "Evet. Tüm uygulama kullanıcılarına teknik destek sağlıyoruz."
+          }
+        ]
+      }
+    ]
+  },
+  "documents": {
+    "kicker": "Belgeler",
+    "h1": "Belgeler ve koşullar",
+    "intro": "FlexWelder platformunun ve eğitim teklifimizin kullanımını düzenleyen belgelerin tam sürümleri.",
+    "cta": "Belgeyi oku",
+    "items": [
+      {
+        "slug": "polityka-prywatnosci",
+        "title": "Gizlilik politikası",
+        "subtitle": "Kişisel verileri nasıl işliyoruz"
+      },
+      {
+        "slug": "regulamin-serwisu",
+        "title": "FlexWelder kullanım koşulları",
+        "subtitle": "Platform ve uygulama kullanım kuralları"
+      },
+      {
+        "slug": "regulamin-aws-cwi",
+        "title": "AWS CWI katılım koşulları",
+        "subtitle": "Kursa katılım koşulları"
+      },
+      {
+        "slug": "regulamin-uslug-szkoleniowych",
+        "title": "Eğitim hizmetleri koşulları",
+        "subtitle": "Genel eğitim koşulları"
+      }
+    ]
+  },
+  "cwiBanner": {
+    "segments": [
+      "AWS CWI",
+      "Sertifikalı kaynak müfettişi",
+      "Haziran 2026",
+      "Eğitim + resmi sınav"
+    ],
+    "cta": "Başvur"
+  }
+}

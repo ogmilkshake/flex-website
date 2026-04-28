@@ -1,0 +1,418 @@
+{
+  "common": {
+    "downloadCta": "Prenesi aplikacijo",
+    "learnMore": "Več informacij",
+    "appStoreLabel": "Prenesi v",
+    "appStoreName": "App Store",
+    "appStoreAria": "Prenesi v App Store",
+    "googlePlayName": "Google Play",
+    "googlePlayAria": "Na voljo v Google Playu",
+    "rating": "5 od 5",
+    "comingSoon": "Stran je v pripravi",
+    "polishVersionNotice": "Ta dokument je na voljo samo v poljščini — poljska različica je pravno zavezujoča.",
+    "comingSoonInline": "Vsebina bo kmalu objavljena."
+  },
+  "metadata": {
+    "siteTitle": "FlexWelder Passport — Digitalni varilski potni list",
+    "siteTitleTemplate": "%s | FlexWelder Passport",
+    "siteDescription": "Prvi digitalni varilski potni list v Evropi. Upravljaj svoje certifikate, gradi portfelj in deli kvalifikacije z enim klikom.",
+    "aboutTitle": "O aplikaciji",
+    "downloadTitle": "Prenesi aplikacijo",
+    "faqTitle": "Pogosta vprašanja (FAQ)",
+    "eventsTitle": "Dogodki",
+    "aboutCompanyTitle": "O nas",
+    "companyDataTitle": "Podatki podjetja",
+    "documentsTitle": "Dokumenti",
+    "privacyDocTitle": "Politika zasebnosti",
+    "serviceTermsTitle": "Pogoji uporabe FlexWelder",
+    "cwiTermsTitle": "Pogoji udeležbe AWS CWI",
+    "trainingTermsTitle": "Pogoji storitev usposabljanja"
+  },
+  "nav": {
+    "logoAria": "FlexWelder",
+    "menuAria": "Odpri meni",
+    "about": "O aplikaciji",
+    "events": "Dogodki",
+    "faq": "FAQ",
+    "languageAria": "Izberi jezik"
+  },
+  "footer": {
+    "tagline": "Prvi digitalni varilski potni list v Evropi. Vse kvalifikacije v eni aplikaciji.",
+    "navTitle": "Navigacija",
+    "downloadTitle": "Prenesi aplikacijo",
+    "home": "Domov",
+    "about": "O aplikaciji",
+    "download": "Prenos",
+    "faq": "FAQ",
+    "events": "Dogodki",
+    "rights": "Vse pravice pridržane.",
+    "companyTitle": "Podjetje",
+    "aboutCompany": "O nas",
+    "companyData": "Podatki podjetja",
+    "documents": "Dokumenti"
+  },
+  "home": {
+    "kicker": "Digitalni varilski potni list",
+    "h1Line1": "Prvi",
+    "h1Line2": "digitalni varilski",
+    "h1Line3": "potni list v Evropi",
+    "intro": "Upravljaj svoje certifikate, zgradi profesionalen portfelj in deli kvalifikacije z enim klikom. Vse v eni brezplačni mobilni aplikaciji.",
+    "featuresHeading": "Sodobno upravljanje varilčevih kvalifikacij",
+    "featuresIntro": "FlexWelder Passport je brezplačna mobilna aplikacija, ki ureja tvoje certifikate, izkušnje in portfelj na enem mestu. Z digitalnim profilom imaš svoje kvalifikacije ves čas pri roki in jih lahko v nekaj sekundah deliš z delodajalcem.",
+    "features": [
+      {
+        "n": "01",
+        "title": "Prevzemi nadzor nad svojimi kvalifikacijami",
+        "body": "Zabeleži certifikate in izkušnje na enem mestu. Tvoj digitalni profil je dokaz tvojih sposobnosti, ki ga imaš vedno pri roki."
+      },
+      {
+        "n": "02",
+        "title": "Vedno aktualni certifikati",
+        "body": "Nikoli več ne boš zamudil roka za podaljšanje. FlexWelder Passport te samodejno opomni, ko se certifikatu izteka veljavnost."
+      },
+      {
+        "n": "03",
+        "title": "Hitrejša pot do nove zaposlitve",
+        "body": "S preverjenim profilom v FlexWelder Passportu vidijo kadrovniki tvoje kvalifikacije takoj — brez papirjev, brez čakanja."
+      }
+    ],
+    "valueHeading1": "Tvoja kariera.",
+    "valueHeading2": "Eno orodje.",
+    "valueP1": "Aplikacija FlexWelder deluje kot digitalni poklicni potni list: omogoča shranjevanje in upravljanje varilskih certifikatov, varilčevega življenjepisa ter foto portfelja opravljenih del — vse na enem urejenem mestu.",
+    "valueP2": "FlexWelder uporablja UI za samodejno analizo fotografij zvarov ter za obdelavo in razvrščanje dokumentov, ki jih naložijo uporabniki. Sistem podpira začetno oceno kakovosti zvarov in pospeši preverjanje dokumentacije.",
+    "testimonialsKicker": "Mnenja",
+    "testimonialsHeading": "Kaj pravijo uporabniki",
+    "testimonialsIntro": "Poglej, kako varilci ocenjujejo FlexWelder Passport in kako jim aplikacija pomaga pri vsakdanjem delu in zaposlovanju.",
+    "testimonials": [
+      {
+        "text": "Končno imam vse certifikate na enem mestu in mi jih ni treba vsakič posebej pošiljati. Pošljem povezavo do svojega profila in delodajalec takoj vidi moje kvalifikacije.",
+        "author": "Michał K.",
+        "role": "TIG-varilec (nerjavno jeklo)"
+      },
+      {
+        "text": "Najbolj cenim opomnike o pooblastilih, ki se jim izteka veljavnost. Zaradi aplikacije nisem zamudil podaljšanja certifikata in sem lahko brez prekinitve delal na projektu.",
+        "author": "Tomasz W.",
+        "role": "Varilec jeklenih konstrukcij"
+      },
+      {
+        "text": "Portfelj v aplikaciji je velik plus. Lahko pokažem svoje delo in kakovost zvarov, ne pa le pišem o izkušnjah v življenjepisu.",
+        "author": "Kamil R.",
+        "role": "MIG/MAG-varilec"
+      }
+    ],
+    "ctaHeading": "Zgradi svoj digitalni varilski potni list",
+    "ctaSub": "Aplikacija je popolnoma brezplačna. Na voljo za iOS in Android."
+  },
+  "about": {
+    "kicker": "Digitalna revolucija v varilski stroki",
+    "h1Line1": "Prvi",
+    "h1Line2": "digitalni varilski",
+    "h1Line3": "potni list v Evropi",
+    "intro": "Upravljaj certifikate, zgradi profesionalen portfelj in pokaži kakovost svojega dela na enem mestu.",
+    "techHeading": "Tehnologija, ki vnaša red v varilsko stroko",
+    "techIntro": "FlexWelder Passport avtomatizira preverjanje kvalifikacij, poenostavlja zaposlovanje in krepi profesionalno podobo varilcev.",
+    "features": [
+      {
+        "n": "01",
+        "title": "Digitalni varilski potni list",
+        "body": "Sodoben poklicni profil, ki samodejno ustvari urejen življenjepis v spletni in PDF različici. Vsi podatki — izkušnje, certifikati, projekti in razpoložljivost — na enem mestu."
+      },
+      {
+        "n": "02",
+        "title": "Upravljanje certifikatov",
+        "body": "Samodejno spremljanje rokov veljavnosti pooblastil in obvestila pred podaljšanjem. Hitro preverjanje dokumentov in manjše tveganje zaposlitve osebe z neaktualnimi kvalifikacijami."
+      },
+      {
+        "n": "03",
+        "title": "Profesionalen portfelj",
+        "body": "Prostor za fotografije izdelanih zvarov in tekočih projektov. Delodajalec vidi resnično kakovost dela, ne le seznama kompetenc v življenjepisu."
+      },
+      {
+        "n": "04",
+        "title": "Analiza zvarov z UI",
+        "body": "Sistem podpira oceno kakovosti zvarov na podlagi fotografij v skladu z veljavnimi standardi. Zmanjša subjektivnost vizualnega pregleda in pospeši postopek preverjanja."
+      },
+      {
+        "n": "05",
+        "title": "Pametno usklajevanje s ponudbami",
+        "body": "Načrtovani modul bo samodejno usklajeval delovne ponudbe s certifikati, izkušnjami in lokacijo varilca. Cilj: krajše zaposlovanje in natančnejša povezava kandidatov s projekti."
+      },
+      {
+        "n": "06",
+        "title": "Poklicni razvoj in tržni trendi",
+        "body": "Načrtovani modul bo predstavil aktualne tržne trende, povpraševanje po določenih kvalifikacijah in priporočila za razvoj kariere. Pomagal bo varilcem zavestno načrtovati naslednje certifikate."
+      }
+    ],
+    "stats": [
+      {
+        "value": "2 mio.+",
+        "label": "Proizvodnih podjetij v EU"
+      },
+      {
+        "value": "200+",
+        "label": "Registriranih varilcev"
+      },
+      {
+        "value": "100+",
+        "label": "Certifikacijskih ustanov v EU"
+      },
+      {
+        "value": "1,5 mio.",
+        "label": "Varilcev v Evropi"
+      }
+    ],
+    "portfolioHeading": "Tvoj portfelj",
+    "portfolioIntro": "Tvoj portfelj v aplikaciji FlexWelder je digitalna predstavitev tvojih najboljših varilskih del — fotografij in videov, ki prikazujejo kakovost tvojih zvarov in projektov. Praktično dopolnilo Welder Passporta, ki delodajalcem omogoča, da vidijo dejanske rezultate tvojega dela, namesto da bi o njih le brali v življenjepisu.",
+    "portfolioImageAlt": "Portfelj",
+    "certsHeading": "Tvoji certifikati",
+    "certsIntro": "Tvoji certifikati so v FlexWelder Passportu shranjeni na enem varnem mestu in vedno na voljo prek spleta. Sistem spremlja roke veljavnosti in te opomni, ko je čas za podaljšanje — tako sta ti in tvoj delodajalec lahko prepričana, da so kvalifikacije aktualne in preverjene.",
+    "certImageAlt": "Certifikat",
+    "stepsHeading": "Tvoj digitalni potni list v 3 preprostih korakih",
+    "stepsIntro": "Ustvarjanje profesionalnega varilskega življenjepisa še nikoli ni bilo tako preprosto. V FlexWelder Passportu vneseš podatke samo enkrat, sistem pa samodejno ustvari digitalni življenjepis, pripravljen za spletno deljenje ali prenos v PDF.",
+    "stepImageAlt": "Korak",
+    "steps": [
+      {
+        "n": "01",
+        "title": "Dopolni izkušnje in dodaj certifikate"
+      },
+      {
+        "n": "02",
+        "title": "Dodaj fotografije v svoj portfelj"
+      },
+      {
+        "n": "03",
+        "title": "Ustvari spletni življenjepis in pošlji povezavo delodajalcu v nekaj sekundah"
+      }
+    ]
+  },
+  "download": {
+    "h1": "Brezplačno prenesi aplikacijo FlexWelder Passport",
+    "p1": "Zgradi svoj digitalni varilski potni list in imej vse kvalifikacije vedno pri roki. Aplikacija je popolnoma brezplačna in na voljo za naprave z iOS in Androidom.",
+    "p2": "Z aplikacijo v nekaj minutah ustvariš profesionalen življenjepis, ga z enim klikom deliš z delodajalcem in spremljaš veljavnost svojih pooblastil. Konec pošiljanja dokumentov po e-pošti v več različicah.",
+    "screenAlts": {
+      "portfolio": "Zaslon portfelja v aplikaciji FlexWelder",
+      "cert": "Zaslon certifikatov v aplikaciji FlexWelder",
+      "profile": "Zaslon profila v aplikaciji FlexWelder"
+    },
+    "testimonialsHeading": "Kaj pravijo uporabniki aplikacije?",
+    "testimonialsIntro": "Varilci cenijo predvsem preprostost, preglednost in resnično podporo pri vsakdanjem delu. Za mnoge je FlexWelder Passport prvo orodje, ki združuje certifikate, izkušnje in portfelj na enem mestu.",
+    "testimonials": [
+      {
+        "text": "Končno imam vse certifikate na enem mestu. Ne iščem več dokumentov v telefonu in ne pošiljam več različic življenjepisa. Pošljem povezavo in zadeva je urejena.",
+        "author": "Michał",
+        "role": "TIG-varilec (Nemčija)"
+      },
+      {
+        "text": "Najbolj mi je všeč opomnik o izteku veljavnosti pooblastil. Zaradi tega nisem zamudil podaljšanja certifikata in nisem izgubil naročila.",
+        "author": "Tomasz",
+        "role": "Varilec jeklenih konstrukcij"
+      },
+      {
+        "text": "Portfelj je prelomna stvar. Lahko pokažem zvare in projekte, ne pa le pišem o izkušnjah. Delodajalci takoj vidijo kakovost.",
+        "author": "Kamil",
+        "role": "Monter / MIG-MAG-varilec"
+      },
+      {
+        "text": "Aplikacija je preprosta in intuitivna. Profil sem ustvaril v manj kot dvajsetih minutah in takoj imel profesionalen PDF življenjepis.",
+        "author": "Adrian",
+        "role": "Operater varilskega robota"
+      },
+      {
+        "text": "Pri zaposlovanju v tujini je velika pomoč. Vse imam v angleščini, lahko delim povezavo in mi ni treba vsega prevajati posebej.",
+        "author": "Łukasz",
+        "role": "Industrijski varilec (Nizozemska)"
+      },
+      {
+        "text": "Končno nekaj, narejenega posebej za varilce, in ne še en splošni zaposlitveni portal. Vidi se, da aplikacija razume realnost naše stroke.",
+        "author": "Paweł",
+        "role": "Varilec visokotlačnih cevi"
+      }
+    ]
+  },
+  "events": {
+    "kicker": "Dogodki",
+    "h1": "Spoznajmo se v živo",
+    "intro": "Panožni dogodki, na katerih sodelujemo ali jih organiziramo. Preveri podrobnosti in se pridruži.",
+    "ctaLearnMore": "Več informacij",
+    "items": [
+      {
+        "title": "HeatUp #2",
+        "subtitle": "Srečanje varilske stroke",
+        "description": "Druga izvedba konference HeatUp — prostor za izmenjavo izkušenj med varilci, certifikacijskimi ustanovami in proizvodnimi podjetji. Predavanja, panelne razprave in mreženje.",
+        "url": "https://www.heatup.pro/",
+        "tag": "Srečanje"
+      },
+      {
+        "title": "AWS CWI",
+        "subtitle": "Prva skupina na Poljskem — 8.–13. junij 2026, Żory",
+        "description": "Usposabljanje in uradni izpit AWS CWI v enem terminu. Za imetnike diplome IIW (IWE/IWT/IWS/IWI).",
+        "url": "https://www.cwi.flexwelder.com",
+        "tag": "Izobraževanje"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h1": "Pogosta vprašanja",
+    "intro": "Vse, kar moraš vedeti o FlexWelder Passportu. Nisi našel odgovora? Stopi v stik z nami prek obrazca v aplikaciji.",
+    "groups": [
+      {
+        "category": "Splošno",
+        "items": [
+          {
+            "q": "Kaj je aplikacija FlexWelder?",
+            "a": "FlexWelder je aplikacija, ki ustvari <strong>digitalni poklicni potni list varilca</strong>, kjer na enem mestu hraniš certifikate, izkušnje, življenjepis in portfelj svojih del."
+          },
+          {
+            "q": "Komu je namenjena aplikacija FlexWelder?",
+            "a": "Varilcem, monterjem, delodajalcem, kadrovskim agencijam in certifikacijskim ustanovam."
+          },
+          {
+            "q": "Ali FlexWelder nadomešča življenjepis?",
+            "a": "Da. FlexWelder <strong>nadomesti tradicionalni življenjepis v PDF</strong> z enotno digitalno obliko poklicnega profila."
+          }
+        ]
+      },
+      {
+        "category": "Račun in registracija",
+        "items": [
+          {
+            "q": "Kako ustvarim račun v aplikaciji?",
+            "a": "Račun ustvariš neposredno v mobilni aplikaciji z vnosom osnovnih podatkov in izbiro vrste računa."
+          },
+          {
+            "q": "Lahko imam več kot en račun?",
+            "a": "Ne. En uporabnik = en e-poštni račun, povezan z eno vlogo."
+          },
+          {
+            "q": "Lahko izbrišem svoj račun?",
+            "a": "Da. Izbris računa lahko zahtevaš v skladu s pravilnikom o zasebnosti."
+          }
+        ]
+      },
+      {
+        "category": "Certifikati in dokumenti",
+        "items": [
+          {
+            "q": "Kako dodam varilski certifikat?",
+            "a": "Certifikat lahko dodaš kot fotografijo ali datoteko PDF neposredno v aplikaciji."
+          },
+          {
+            "q": "Ali se moji certifikati preverijo?",
+            "a": "Dokumenti se lahko <strong>samodejno razvrstijo in analizirajo z UI</strong>, preverjanje pa lahko opravijo pooblaščene ustanove."
+          },
+          {
+            "q": "Lahko dodam certifikate iz različnih držav?",
+            "a": "Da. Aplikacija ne omejuje države izvora certifikata."
+          }
+        ]
+      },
+      {
+        "category": "Portfelj in fotografije zvarov",
+        "items": [
+          {
+            "q": "Lahko dodam fotografije svojih del?",
+            "a": "Da. Lahko zgradiš <strong>portfelj fotografij izdelanih zvarov in projektov</strong>."
+          },
+          {
+            "q": "Kako deluje analiza fotografij zvarov z UI?",
+            "a": "Sistem podpira <strong>začetno oceno kakovosti zvarov</strong> na podlagi fotografij. Opomba: analiza UI ne nadomešča ocene preglednika (obvezna informacija)."
+          }
+        ]
+      },
+      {
+        "category": "Deljenje profila",
+        "items": [
+          {
+            "q": "Kako lahko delim svoj profil z delodajalcem?",
+            "a": "Profil lahko deliš v obliki povezave ali z dodelitvijo dostopa delodajalcu oziroma agenciji."
+          },
+          {
+            "q": "Ali delodajalec vidi vse moje podatke?",
+            "a": "Samo tiste, ki jih sam izbereš za deljenje. Vidnost podatkov nadzoruješ ti."
+          }
+        ]
+      },
+      {
+        "category": "Varnost in podatki",
+        "items": [
+          {
+            "q": "Ali so moji podatki varni?",
+            "a": "Da. Podatki se shranjujejo in obdelujejo v skladu z GDPR in veljavnimi predpisi."
+          },
+          {
+            "q": "Komu pripadajo moji podatki?",
+            "a": "Tebi. FlexWelder deluje kot orodje za upravljanje podatkov in si ne lasti pravic do njih."
+          }
+        ]
+      },
+      {
+        "category": "Tehnično",
+        "items": [
+          {
+            "q": "Ali je aplikacija brezplačna?",
+            "a": "Osnovne funkcije so brezplačne; nekatere funkcije so lahko na voljo v plačljivem modelu (odvisno od različice)."
+          },
+          {
+            "q": "Na katerih napravah deluje aplikacija?",
+            "a": "Aplikacija deluje na pametnih telefonih z Androidom (Google Play) in iOS (App Store)."
+          },
+          {
+            "q": "Lahko aplikacijo uporabljam v tujini?",
+            "a": "Da. Aplikacija je na voljo mednarodno."
+          }
+        ]
+      },
+      {
+        "category": "Podpora",
+        "items": [
+          {
+            "q": "Kaj naj storim, če imam težave z aplikacijo?",
+            "a": "Stopi v stik z nami prek kontaktnega obrazca ali e-poštnega naslova, navedenega v aplikaciji."
+          },
+          {
+            "q": "Ali FlexWelder ponuja tehnično podporo?",
+            "a": "Da. Tehnično podporo zagotavljamo vsem uporabnikom aplikacije."
+          }
+        ]
+      }
+    ]
+  },
+  "documents": {
+    "kicker": "Dokumenti",
+    "h1": "Dokumenti in pogoji",
+    "intro": "Polne različice dokumentov, ki urejajo uporabo platforme FlexWelder in naše ponudbe usposabljanj.",
+    "cta": "Preberi dokument",
+    "items": [
+      {
+        "slug": "polityka-prywatnosci",
+        "title": "Politika zasebnosti",
+        "subtitle": "Kako obdelujemo osebne podatke"
+      },
+      {
+        "slug": "regulamin-serwisu",
+        "title": "Pogoji uporabe FlexWelder",
+        "subtitle": "Pravila za uporabo platforme in aplikacije"
+      },
+      {
+        "slug": "regulamin-aws-cwi",
+        "title": "Pogoji udeležbe AWS CWI",
+        "subtitle": "Pogoji za vključitev v tečaj"
+      },
+      {
+        "slug": "regulamin-uslug-szkoleniowych",
+        "title": "Pogoji storitev usposabljanja",
+        "subtitle": "Splošni pogoji usposabljanja"
+      }
+    ]
+  },
+  "cwiBanner": {
+    "segments": [
+      "AWS CWI",
+      "Pooblaščen inšpektor varjenja",
+      "Junij 2026",
+      "Usposabljanje + uradni izpit"
+    ],
+    "cta": "Prijavi se"
+  }
+}

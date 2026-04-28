@@ -1,0 +1,418 @@
+{
+  "common": {
+    "downloadCta": "Ladda ner appen",
+    "learnMore": "Läs mer",
+    "appStoreLabel": "Hämta i",
+    "appStoreName": "App Store",
+    "appStoreAria": "Hämta i App Store",
+    "googlePlayName": "Google Play",
+    "googlePlayAria": "Hämta på Google Play",
+    "rating": "5 av 5",
+    "comingSoon": "Sidan är under arbete",
+    "polishVersionNotice": "Detta dokument är endast tillgängligt på polska — den polska versionen är den juridiskt bindande.",
+    "comingSoonInline": "Innehållet publiceras snart."
+  },
+  "metadata": {
+    "siteTitle": "FlexWelder Passport — Digitalt svetsarpass",
+    "siteTitleTemplate": "%s | FlexWelder Passport",
+    "siteDescription": "Europas första digitala svetsarpass. Hantera dina certifikat, bygg en portfölj och dela dina kvalifikationer med ett klick.",
+    "aboutTitle": "Om appen",
+    "downloadTitle": "Ladda ner appen",
+    "faqTitle": "Vanliga frågor (FAQ)",
+    "eventsTitle": "Evenemang",
+    "aboutCompanyTitle": "Om oss",
+    "companyDataTitle": "Företagsuppgifter",
+    "documentsTitle": "Dokument",
+    "privacyDocTitle": "Integritetspolicy",
+    "serviceTermsTitle": "FlexWelder användarvillkor",
+    "cwiTermsTitle": "AWS CWI deltagarvillkor",
+    "trainingTermsTitle": "Villkor för utbildningstjänster"
+  },
+  "nav": {
+    "logoAria": "FlexWelder",
+    "menuAria": "Öppna meny",
+    "about": "Om appen",
+    "events": "Evenemang",
+    "faq": "FAQ",
+    "languageAria": "Välj språk"
+  },
+  "footer": {
+    "tagline": "Europas första digitala svetsarpass. Alla kvalifikationer i en app.",
+    "navTitle": "Navigering",
+    "downloadTitle": "Ladda ner appen",
+    "home": "Hem",
+    "about": "Om appen",
+    "download": "Ladda ner",
+    "faq": "FAQ",
+    "events": "Evenemang",
+    "rights": "Med ensamrätt.",
+    "companyTitle": "Företag",
+    "aboutCompany": "Om oss",
+    "companyData": "Företagsuppgifter",
+    "documents": "Dokument"
+  },
+  "home": {
+    "kicker": "Digitalt svetsarpass",
+    "h1Line1": "Europas första",
+    "h1Line2": "digitala",
+    "h1Line3": "svetsarpass",
+    "intro": "Hantera dina certifikat, bygg en professionell portfölj och dela dina kvalifikationer med ett klick. Allt i en gratis mobilapp.",
+    "featuresHeading": "Modern hantering av svetsarens kvalifikationer",
+    "featuresIntro": "FlexWelder Passport är en gratis mobilapp som samlar dina certifikat, din erfarenhet och din portfölj på ett ställe. Med din digitala profil har du dina kvalifikationer alltid till hands och kan dela dem med en arbetsgivare på några sekunder.",
+    "features": [
+      {
+        "n": "01",
+        "title": "Ta kontroll över dina kvalifikationer",
+        "body": "Registrera dina certifikat och din erfarenhet på ett ställe. Din digitala profil är beviset på din kompetens — alltid nära till hands."
+      },
+      {
+        "n": "02",
+        "title": "Alltid aktuella certifikat",
+        "body": "Du missar aldrig mer en förnyelse. FlexWelder Passport påminner dig automatiskt när ett certifikat snart går ut."
+      },
+      {
+        "n": "03",
+        "title": "Snabbare väg till nästa jobb",
+        "body": "Med en verifierad profil i FlexWelder Passport ser rekryterare dina kvalifikationer direkt — utan papper, utan väntan."
+      }
+    ],
+    "valueHeading1": "Din karriär.",
+    "valueHeading2": "Ett verktyg.",
+    "valueP1": "FlexWelder-appen fungerar som ett digitalt yrkespass där du kan spara och hantera svetscertifikat, ditt svetsar-CV och en bildportfölj av utfört arbete — allt på en organiserad plats.",
+    "valueP2": "FlexWelder använder AI för att automatiskt analysera bilder på svetsar och för att bearbeta och kategorisera dokument som användare laddar upp. Systemet stödjer en första bedömning av svetskvaliteten och snabbar upp dokumentkontrollen.",
+    "testimonialsKicker": "Omdömen",
+    "testimonialsHeading": "Vad användarna säger",
+    "testimonialsIntro": "Se hur svetsare bedömer FlexWelder Passport och hur appen stöttar dem i det dagliga arbetet och vid rekrytering.",
+    "testimonials": [
+      {
+        "text": "Äntligen har jag alla certifikat på samma ställe och behöver inte skicka dem var för sig varje gång. Jag delar en länk till min profil och arbetsgivaren ser mina kvalifikationer direkt.",
+        "author": "Michał K.",
+        "role": "TIG-svetsare (rostfritt stål)"
+      },
+      {
+        "text": "Det jag uppskattar mest är påminnelserna om utgående behörigheter. Tack vare appen missade jag inte förnyelsen av mitt certifikat och kunde jobba vidare på projektet utan avbrott.",
+        "author": "Tomasz W.",
+        "role": "Svetsare för stålkonstruktioner"
+      },
+      {
+        "text": "Portföljen i appen är ett stort plus. Jag kan visa mina jobb och kvaliteten på mina svetsar i stället för att bara skriva om erfarenhet i ett CV.",
+        "author": "Kamil R.",
+        "role": "MIG/MAG-svetsare"
+      }
+    ],
+    "ctaHeading": "Bygg ditt digitala svetsarpass",
+    "ctaSub": "Appen är helt gratis. Tillgänglig på iOS och Android."
+  },
+  "about": {
+    "kicker": "En digital revolution inom svetsbranschen",
+    "h1Line1": "Europas första",
+    "h1Line2": "digitala",
+    "h1Line3": "svetsarpass",
+    "intro": "Hantera dina certifikat, bygg en professionell portfölj och visa kvaliteten på ditt arbete på ett ställe.",
+    "techHeading": "Teknik som skapar ordning i svetsbranschen",
+    "techIntro": "FlexWelder Passport automatiserar kvalifikationsverifieringen, effektiviserar rekryteringen och stärker svetsarnas yrkesimage.",
+    "features": [
+      {
+        "n": "01",
+        "title": "Digitalt svetsarpass",
+        "body": "En modern yrkesprofil som automatiskt skapar ett snyggt CV i online-version och som PDF. Alla data — erfarenhet, certifikat, projekt och tillgänglighet — på en plats."
+      },
+      {
+        "n": "02",
+        "title": "Certifikathantering",
+        "body": "Automatisk bevakning av giltighetsdatum och aviseringar inför förnyelse. Snabb dokumentkontroll och minskad risk att anställa någon med utgångna kvalifikationer."
+      },
+      {
+        "n": "03",
+        "title": "Professionell portfölj",
+        "body": "Plats för bilder på utförda svetsar och pågående projekt. Arbetsgivaren ser den faktiska kvaliteten i arbetet — inte bara en lista över kompetenser i ett CV."
+      },
+      {
+        "n": "04",
+        "title": "Svetsanalys med AI",
+        "body": "Systemet stödjer bedömning av svetskvalitet utifrån bilder, i enlighet med gällande standarder. Det minskar subjektiviteten i visuell inspektion och snabbar upp verifieringen."
+      },
+      {
+        "n": "05",
+        "title": "Smart matchning av jobb",
+        "body": "En planerad modul gör det möjligt att automatiskt matcha jobbannonser med svetsarens certifikat, erfarenhet och plats. Målet: kortare rekrytering och bättre koppling mellan kandidater och projekt."
+      },
+      {
+        "n": "06",
+        "title": "Yrkesutveckling och marknadstrender",
+        "body": "En planerad modul presenterar aktuella marknadstrender, efterfrågan på specifika kvalifikationer och rekommendationer för karriärutveckling. Den hjälper svetsare att medvetet planera nästa certifieringar."
+      }
+    ],
+    "stats": [
+      {
+        "value": "2 mn+",
+        "label": "Tillverkningsföretag i EU"
+      },
+      {
+        "value": "200+",
+        "label": "Registrerade svetsare"
+      },
+      {
+        "value": "100+",
+        "label": "Certifieringsorgan i EU"
+      },
+      {
+        "value": "1,5 mn",
+        "label": "Svetsare i Europa"
+      }
+    ],
+    "portfolioHeading": "Din portfölj",
+    "portfolioIntro": "Din portfölj i FlexWelder-appen är en digital visning av dina bästa svetsarbeten — bilder och videor som visar kvaliteten på dina svetsar och projekt. Ett praktiskt komplement till Welder Passport som låter arbetsgivare se de verkliga resultaten av ditt arbete i stället för att bara läsa om dem i ett CV.",
+    "portfolioImageAlt": "Portfölj",
+    "certsHeading": "Dina certifikat",
+    "certsIntro": "Dina certifikat i FlexWelder Passport förvaras på en säker plats och är alltid tillgängliga online. Systemet bevakar giltighetsdatum och påminner när det är dags att förnya — du och din arbetsgivare kan vara säkra på att kvalifikationerna är aktuella och verifierade.",
+    "certImageAlt": "Certifikat",
+    "stepsHeading": "Ditt digitala pass i 3 enkla steg",
+    "stepsIntro": "Att skapa ett professionellt svetsar-CV har aldrig varit så enkelt. I FlexWelder Passport fyller du i dina uppgifter en gång och systemet skapar automatiskt ett digitalt CV som är klart att dela online eller ladda ner som PDF.",
+    "stepImageAlt": "Steg",
+    "steps": [
+      {
+        "n": "01",
+        "title": "Fyll i din erfarenhet och lägg till certifikat"
+      },
+      {
+        "n": "02",
+        "title": "Lägg till bilder i din portfölj"
+      },
+      {
+        "n": "03",
+        "title": "Skapa ett online-CV och skicka länken till arbetsgivaren på några sekunder"
+      }
+    ]
+  },
+  "download": {
+    "h1": "Ladda ner FlexWelder Passport-appen gratis",
+    "p1": "Bygg ditt digitala svetsarpass och ha alla kvalifikationer alltid till hands. Appen är helt gratis och tillgänglig för iOS- och Android-enheter.",
+    "p2": "Med appen skapar du ett professionellt CV på några minuter, delar det med en arbetsgivare med ett klick och håller koll på giltigheten i dina behörigheter. Slut på att skicka dokument via e-post i flera versioner.",
+    "screenAlts": {
+      "portfolio": "Portföljvy i FlexWelder-appen",
+      "cert": "Certifikatsvy i FlexWelder-appen",
+      "profile": "Profilvy i FlexWelder-appen"
+    },
+    "testimonialsHeading": "Vad säger användarna om appen?",
+    "testimonialsIntro": "Svetsare uppskattar framför allt enkelheten, tydligheten och det reella stödet i det dagliga arbetet. För många är FlexWelder Passport det första verktyget som samlar certifikat, erfarenhet och portfölj på ett ställe.",
+    "testimonials": [
+      {
+        "text": "Äntligen har jag alla certifikat på ett ställe. Jag behöver inte längre leta dokument i mobilen eller skicka flera versioner av CV:t. Jag delar en länk och saken är klar.",
+        "author": "Michał",
+        "role": "TIG-svetsare (Tyskland)"
+      },
+      {
+        "text": "Det jag gillar bäst är påminnelsen om utgående behörigheter. Tack vare den missade jag inte förnyelsen av mitt certifikat och förlorade inget uppdrag.",
+        "author": "Tomasz",
+        "role": "Svetsare för stålkonstruktioner"
+      },
+      {
+        "text": "Portföljen är en game changer. Jag kan visa mina svetsar och projekt i stället för att bara skriva om erfarenhet. Arbetsgivare ser kvaliteten direkt.",
+        "author": "Kamil",
+        "role": "Montör / MIG-MAG-svetsare"
+      },
+      {
+        "text": "Appen är enkel och intuitiv. Jag skapade min profil på under tjugo minuter och hade direkt ett professionellt PDF-CV.",
+        "author": "Adrian",
+        "role": "Operatör av svetsrobot"
+      },
+      {
+        "text": "Vid utländska rekryteringar är det en enorm hjälp. Jag har allt på engelska, kan dela länken och behöver inte översätta varje sak för sig.",
+        "author": "Łukasz",
+        "role": "Industrisvetsare (Nederländerna)"
+      },
+      {
+        "text": "Äntligen något som är gjort specifikt för svetsare och inte ännu en allmän jobbportal. Det märks att appen förstår vår bransch.",
+        "author": "Paweł",
+        "role": "Svetsare av högtrycksrör"
+      }
+    ]
+  },
+  "events": {
+    "kicker": "Evenemang",
+    "h1": "Låt oss träffas på riktigt",
+    "intro": "Branschevenemang som vi deltar i eller arrangerar. Kolla detaljerna och var med.",
+    "ctaLearnMore": "Läs mer",
+    "items": [
+      {
+        "title": "HeatUp #2",
+        "subtitle": "Träff för svetsbranschen",
+        "description": "Andra upplagan av HeatUp-konferensen — en mötesplats för svetsare, certifieringsorgan och tillverkningsföretag att utbyta erfarenheter. Föredrag, paneldebatter och networking.",
+        "url": "https://www.heatup.pro/",
+        "tag": "Träff"
+      },
+      {
+        "title": "AWS CWI",
+        "subtitle": "Första kullen i Polen — 8–13 juni 2026, Żory",
+        "description": "Utbildning och det officiella AWS CWI-provet vid samma tillfälle. För innehavare av IIW-diplom (IWE/IWT/IWS/IWI).",
+        "url": "https://www.cwi.flexwelder.com",
+        "tag": "Utbildning"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h1": "Vanliga frågor",
+    "intro": "Allt du behöver veta om FlexWelder Passport. Hittade du inget svar? Hör av dig via formuläret i appen.",
+    "groups": [
+      {
+        "category": "Allmänt",
+        "items": [
+          {
+            "q": "Vad är FlexWelder-appen?",
+            "a": "FlexWelder är en app som skapar ett <strong>digitalt yrkespass för svetsare</strong>, där du sparar certifikat, erfarenhet, CV och en portfölj av dina arbeten på ett ställe."
+          },
+          {
+            "q": "Vem är FlexWelder-appen för?",
+            "a": "För svetsare, montörer, arbetsgivare, bemanningsföretag och certifieringsorgan."
+          },
+          {
+            "q": "Ersätter FlexWelder ett CV?",
+            "a": "Ja. FlexWelder <strong>ersätter det traditionella PDF-CV:t</strong> med ett enhetligt digitalt format för yrkesprofilen."
+          }
+        ]
+      },
+      {
+        "category": "Konto och registrering",
+        "items": [
+          {
+            "q": "Hur skapar jag ett konto i appen?",
+            "a": "Du skapar kontot direkt i mobilappen genom att fylla i grundläggande uppgifter och välja kontotyp."
+          },
+          {
+            "q": "Får jag ha mer än ett konto?",
+            "a": "Nej. En användare = ett e-postkonto, kopplat till en roll."
+          },
+          {
+            "q": "Kan jag ta bort mitt konto?",
+            "a": "Ja. Du kan begära borttagning av kontot i enlighet med integritetspolicyn."
+          }
+        ]
+      },
+      {
+        "category": "Certifikat och dokument",
+        "items": [
+          {
+            "q": "Hur lägger jag till ett svetscertifikat?",
+            "a": "Du kan lägga till ett certifikat som bild eller PDF-fil direkt i appen."
+          },
+          {
+            "q": "Verifieras mina certifikat?",
+            "a": "Dokument kan <strong>kategoriseras och analyseras automatiskt av AI</strong>; verifiering kan utföras av behöriga organ."
+          },
+          {
+            "q": "Kan jag lägga till certifikat från olika länder?",
+            "a": "Ja. Appen begränsar inte ursprungslandet för certifikatet."
+          }
+        ]
+      },
+      {
+        "category": "Portfölj och svetsbilder",
+        "items": [
+          {
+            "q": "Får jag lägga till bilder på mina arbeten?",
+            "a": "Ja. Du kan bygga en <strong>portfölj med bilder på utförda svetsar och projekt</strong>."
+          },
+          {
+            "q": "Hur fungerar AI-analysen av svetsbilder?",
+            "a": "Systemet stödjer en <strong>första bedömning av svetskvaliteten</strong> utifrån bilder. Obs: AI-analysen ersätter inte en granskares bedömning (obligatorisk information)."
+          }
+        ]
+      },
+      {
+        "category": "Dela profil",
+        "items": [
+          {
+            "q": "Hur delar jag min profil med en arbetsgivare?",
+            "a": "Du kan dela profilen som en länk eller ge åtkomst till en arbetsgivare eller bemanningsföretag."
+          },
+          {
+            "q": "Ser arbetsgivaren alla mina uppgifter?",
+            "a": "Bara det du väljer att dela. Du styr vad som är synligt."
+          }
+        ]
+      },
+      {
+        "category": "Säkerhet och data",
+        "items": [
+          {
+            "q": "Är mina uppgifter säkra?",
+            "a": "Ja. Uppgifter sparas och behandlas i enlighet med GDPR och gällande regelverk."
+          },
+          {
+            "q": "Vem äger mina uppgifter?",
+            "a": "Du. FlexWelder fungerar som verktyg för att hantera data och gör inte anspråk på rättigheter till den."
+          }
+        ]
+      },
+      {
+        "category": "Tekniskt",
+        "items": [
+          {
+            "q": "Är appen gratis?",
+            "a": "Grundfunktionerna är gratis; vissa funktioner kan vara tillgängliga mot betalning (beroende på version)."
+          },
+          {
+            "q": "På vilka enheter fungerar appen?",
+            "a": "Appen fungerar på smartphones med Android (Google Play) och iOS (App Store)."
+          },
+          {
+            "q": "Får jag använda appen utomlands?",
+            "a": "Ja. Appen är tillgänglig internationellt."
+          }
+        ]
+      },
+      {
+        "category": "Support",
+        "items": [
+          {
+            "q": "Vad gör jag om jag har problem med appen?",
+            "a": "Hör av dig via kontaktformuläret eller e-postadressen som finns i appen."
+          },
+          {
+            "q": "Erbjuder FlexWelder teknisk support?",
+            "a": "Ja. Vi erbjuder teknisk support till alla användare av appen."
+          }
+        ]
+      }
+    ]
+  },
+  "documents": {
+    "kicker": "Dokument",
+    "h1": "Dokument och villkor",
+    "intro": "Fullständiga versioner av dokumenten som reglerar användningen av FlexWelder-plattformen och vårt utbildningsutbud.",
+    "cta": "Läs dokumentet",
+    "items": [
+      {
+        "slug": "polityka-prywatnosci",
+        "title": "Integritetspolicy",
+        "subtitle": "Hur vi behandlar personuppgifter"
+      },
+      {
+        "slug": "regulamin-serwisu",
+        "title": "FlexWelder användarvillkor",
+        "subtitle": "Regler för användning av plattformen och appen"
+      },
+      {
+        "slug": "regulamin-aws-cwi",
+        "title": "AWS CWI deltagarvillkor",
+        "subtitle": "Villkor för deltagande i kursen"
+      },
+      {
+        "slug": "regulamin-uslug-szkoleniowych",
+        "title": "Villkor för utbildningstjänster",
+        "subtitle": "Allmänna utbildningsvillkor"
+      }
+    ]
+  },
+  "cwiBanner": {
+    "segments": [
+      "AWS CWI",
+      "Certifierad svetsinspektör",
+      "Juni 2026",
+      "Utbildning + officiellt prov"
+    ],
+    "cta": "Ansök"
+  }
+}

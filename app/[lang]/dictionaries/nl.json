@@ -1,0 +1,418 @@
+{
+  "common": {
+    "downloadCta": "Download de app",
+    "learnMore": "Meer informatie",
+    "appStoreLabel": "Download in de",
+    "appStoreName": "App Store",
+    "appStoreAria": "Download in de App Store",
+    "googlePlayName": "Google Play",
+    "googlePlayAria": "Verkrijgbaar via Google Play",
+    "rating": "5 van 5",
+    "comingSoon": "Pagina in voorbereiding",
+    "polishVersionNotice": "Dit document is alleen in het Pools beschikbaar — de Poolse versie is de juridisch bindende versie.",
+    "comingSoonInline": "De inhoud wordt binnenkort gepubliceerd."
+  },
+  "metadata": {
+    "siteTitle": "FlexWelder Passport — Digitaal lasserspaspoort",
+    "siteTitleTemplate": "%s | FlexWelder Passport",
+    "siteDescription": "Het eerste digitale lasserspaspoort van Europa. Beheer je certificaten, bouw je portfolio op en deel je kwalificaties met één klik.",
+    "aboutTitle": "Over de app",
+    "downloadTitle": "Download de app",
+    "faqTitle": "Veelgestelde vragen (FAQ)",
+    "eventsTitle": "Evenementen",
+    "aboutCompanyTitle": "Over ons",
+    "companyDataTitle": "Bedrijfsgegevens",
+    "documentsTitle": "Documenten",
+    "privacyDocTitle": "Privacybeleid",
+    "serviceTermsTitle": "FlexWelder algemene voorwaarden",
+    "cwiTermsTitle": "AWS CWI deelnamevoorwaarden",
+    "trainingTermsTitle": "Voorwaarden voor opleidingsdiensten"
+  },
+  "nav": {
+    "logoAria": "FlexWelder",
+    "menuAria": "Menu openen",
+    "about": "Over de app",
+    "events": "Evenementen",
+    "faq": "FAQ",
+    "languageAria": "Taal kiezen"
+  },
+  "footer": {
+    "tagline": "Het eerste digitale lasserspaspoort van Europa. Al je kwalificaties in één app.",
+    "navTitle": "Navigatie",
+    "downloadTitle": "Download de app",
+    "home": "Home",
+    "about": "Over de app",
+    "download": "Downloaden",
+    "faq": "FAQ",
+    "events": "Evenementen",
+    "rights": "Alle rechten voorbehouden.",
+    "companyTitle": "Bedrijf",
+    "aboutCompany": "Over ons",
+    "companyData": "Bedrijfsgegevens",
+    "documents": "Documenten"
+  },
+  "home": {
+    "kicker": "Digitaal lasserspaspoort",
+    "h1Line1": "Het eerste",
+    "h1Line2": "digitale",
+    "h1Line3": "lasserspaspoort van Europa",
+    "intro": "Beheer je certificaten, bouw een professioneel portfolio op en deel je kwalificaties met één klik. Alles in één gratis mobiele app.",
+    "featuresHeading": "Modern beheer van je kwalificaties als lasser",
+    "featuresIntro": "FlexWelder Passport is een gratis mobiele app die je certificaten, ervaring en portfolio op één plek bundelt. Met je digitale profiel heb je je kwalificaties altijd bij de hand en kun je ze in seconden delen met een werkgever.",
+    "features": [
+      {
+        "n": "01",
+        "title": "Pak de regie over je kwalificaties",
+        "body": "Leg je certificaten en ervaring vast op één plek. Je digitale profiel is het bewijs van je vakmanschap, altijd binnen handbereik."
+      },
+      {
+        "n": "02",
+        "title": "Altijd actuele certificaten",
+        "body": "Je mist nooit meer een verloopdatum. FlexWelder Passport laat het je automatisch weten wanneer een certificaat bijna afloopt."
+      },
+      {
+        "n": "03",
+        "title": "Sneller naar een nieuwe opdracht",
+        "body": "Met een geverifieerd profiel in FlexWelder Passport zien recruiters je kwalificaties meteen — geen papierwerk, geen wachten."
+      }
+    ],
+    "valueHeading1": "Jouw carrière.",
+    "valueHeading2": "Eén tool.",
+    "valueP1": "De FlexWelder-app fungeert als digitaal beroepspaspoort waarin je laserscertificaten, je lasser-CV en een fotoportfolio van uitgevoerd werk kunt opslaan en beheren — alles op één geordende plek.",
+    "valueP2": "FlexWelder gebruikt AI om foto's van lassen automatisch te analyseren en om door gebruikers geüploade documenten te verwerken en te categoriseren. Het systeem ondersteunt een eerste beoordeling van de laskwaliteit en versnelt de documentcontrole.",
+    "testimonialsKicker": "Ervaringen",
+    "testimonialsHeading": "Wat gebruikers zeggen",
+    "testimonialsIntro": "Ontdek hoe lassers FlexWelder Passport beoordelen en hoe de app hen ondersteunt in hun dagelijks werk en bij sollicitaties.",
+    "testimonials": [
+      {
+        "text": "Eindelijk heb ik al mijn certificaten op één plek en hoef ik ze niet meer apart te versturen. Ik deel de link naar mijn profiel en de werkgever ziet meteen mijn kwalificaties.",
+        "author": "Michał K.",
+        "role": "TIG-lasser (rvs)"
+      },
+      {
+        "text": "Vooral de herinneringen aan aflopende bevoegdheden vind ik belangrijk. Dankzij de app heb ik de verlenging van mijn certificaat niet gemist en kon ik zonder onderbreking aan het project doorwerken.",
+        "author": "Tomasz W.",
+        "role": "Lasser staalconstructies"
+      },
+      {
+        "text": "Het portfolio in de app is een groot pluspunt. Ik kan mijn werk en de kwaliteit van mijn lassen laten zien in plaats van alleen over ervaring te schrijven in een CV.",
+        "author": "Kamil R.",
+        "role": "MIG/MAG-lasser"
+      }
+    ],
+    "ctaHeading": "Bouw je digitale lasserspaspoort",
+    "ctaSub": "De app is volledig gratis. Beschikbaar voor iOS en Android."
+  },
+  "about": {
+    "kicker": "Een digitale revolutie in de lasbranche",
+    "h1Line1": "Het eerste",
+    "h1Line2": "digitale",
+    "h1Line3": "lasserspaspoort van Europa",
+    "intro": "Beheer je certificaten, bouw een professioneel portfolio op en laat de kwaliteit van je werk op één plek zien.",
+    "techHeading": "Technologie die orde brengt in de lasbranche",
+    "techIntro": "FlexWelder Passport automatiseert het verifiëren van kwalificaties, vereenvoudigt werving en versterkt het professionele imago van lassers.",
+    "features": [
+      {
+        "n": "01",
+        "title": "Digitaal lasserspaspoort",
+        "body": "Een modern beroepsprofiel dat automatisch een verzorgd CV genereert in online-versie en als PDF. Alle gegevens — ervaring, certificaten, projecten en beschikbaarheid — op één plek."
+      },
+      {
+        "n": "02",
+        "title": "Certificaatbeheer",
+        "body": "Automatische bewaking van vervaldata en meldingen wanneer een verlenging nodig is. Snelle documentcontrole en lager risico op het inhuren van iemand met verlopen kwalificaties."
+      },
+      {
+        "n": "03",
+        "title": "Professioneel portfolio",
+        "body": "Ruimte voor foto's van uitgevoerde lassen en lopende projecten. De werkgever ziet de werkelijke kwaliteit van het werk, niet alleen een lijst competenties in een CV."
+      },
+      {
+        "n": "04",
+        "title": "AI-ondersteunde lasanalyse",
+        "body": "Het systeem ondersteunt de beoordeling van laskwaliteit op basis van foto's, conform de geldende normen. Het vermindert subjectiviteit bij visuele inspectie en versnelt het verificatieproces."
+      },
+      {
+        "n": "05",
+        "title": "Slim koppelen aan vacatures",
+        "body": "Een geplande module zal vacatures automatisch koppelen aan certificaten, ervaring en locatie van de lasser. Doel: kortere werving en kandidaten beter aan de juiste projecten verbinden."
+      },
+      {
+        "n": "06",
+        "title": "Loopbaanontwikkeling en markttrends",
+        "body": "Een geplande module presenteert actuele markttrends, vraag naar specifieke kwalificaties en aanbevelingen voor loopbaanontwikkeling. Hiermee kunnen lassers hun volgende certificeringen bewust plannen."
+      }
+    ],
+    "stats": [
+      {
+        "value": "2 mln+",
+        "label": "Productiebedrijven in de EU"
+      },
+      {
+        "value": "200+",
+        "label": "Geregistreerde lassers"
+      },
+      {
+        "value": "100+",
+        "label": "Certificerende instellingen in de EU"
+      },
+      {
+        "value": "1,5 mln",
+        "label": "Lassers in Europa"
+      }
+    ],
+    "portfolioHeading": "Jouw portfolio",
+    "portfolioIntro": "Jouw portfolio in de FlexWelder-app is een digitale etalage van je beste laswerk — foto's en video's die de kwaliteit van je lassen en projecten laten zien. Een praktische aanvulling op het Welder Passport waarmee werkgevers de echte resultaten van je werk zien in plaats van er alleen over te lezen in een CV.",
+    "portfolioImageAlt": "Portfolio",
+    "certsHeading": "Jouw certificaten",
+    "certsIntro": "Jouw certificaten in FlexWelder Passport worden op één veilige plek bewaard en zijn altijd online beschikbaar. Het systeem volgt de vervaldata en herinnert je wanneer een verlenging nodig is — zo weten jij en je werkgever zeker dat je kwalificaties actueel en geverifieerd zijn.",
+    "certImageAlt": "Certificaat",
+    "stepsHeading": "Jouw digitale paspoort in 3 simpele stappen",
+    "stepsIntro": "Een professioneel lasser-CV maken was nog nooit zo eenvoudig. In FlexWelder Passport vul je je gegevens slechts één keer in en het systeem maakt automatisch een digitaal CV dat klaar is om online te delen of als PDF te downloaden.",
+    "stepImageAlt": "Stap",
+    "steps": [
+      {
+        "n": "01",
+        "title": "Vul je ervaring aan en voeg certificaten toe"
+      },
+      {
+        "n": "02",
+        "title": "Voeg foto's toe aan je portfolio"
+      },
+      {
+        "n": "03",
+        "title": "Genereer een online CV en stuur de link in seconden naar je werkgever"
+      }
+    ]
+  },
+  "download": {
+    "h1": "Download de gratis FlexWelder Passport-app",
+    "p1": "Bouw je digitale lasserspaspoort op en houd al je kwalificaties altijd binnen handbereik. De app is volledig gratis en beschikbaar voor iOS- en Android-apparaten.",
+    "p2": "Met de app maak je in enkele minuten een professioneel CV, deel je het met één klik met een werkgever en houd je de geldigheid van je bevoegdheden in de gaten. Geen documenten meer per e-mail in meerdere versies versturen.",
+    "screenAlts": {
+      "portfolio": "Portfolio-scherm in de FlexWelder-app",
+      "cert": "Certificaten-scherm in de FlexWelder-app",
+      "profile": "Profielscherm in de FlexWelder-app"
+    },
+    "testimonialsHeading": "Wat zeggen gebruikers van de app?",
+    "testimonialsIntro": "Lassers waarderen vooral de eenvoud, overzichtelijkheid en echte ondersteuning in het dagelijks werk. Voor velen is FlexWelder Passport de eerste tool die certificaten, ervaring en portfolio op één plek bundelt.",
+    "testimonials": [
+      {
+        "text": "Eindelijk heb ik al mijn certificaten op één plek. Ik hoef geen documenten meer in m'n telefoon te zoeken of meerdere versies van mijn CV te versturen. Ik deel een link en klaar.",
+        "author": "Michał",
+        "role": "TIG-lasser (Duitsland)"
+      },
+      {
+        "text": "Wat ik het fijnst vind is de herinnering aan het einde van de geldigheid van bevoegdheden. Daardoor heb ik de verlenging van mijn certificaat niet gemist en geen opdracht verloren.",
+        "author": "Tomasz",
+        "role": "Lasser staalconstructies"
+      },
+      {
+        "text": "Het portfolio is een gamechanger. Ik kan mijn lassen en projecten laten zien in plaats van alleen over ervaring te schrijven. Werkgevers zien de kwaliteit meteen.",
+        "author": "Kamil",
+        "role": "Monteur / MIG-MAG-lasser"
+      },
+      {
+        "text": "De app is simpel en intuïtief. Ik had mijn profiel binnen twintig minuten ingericht en meteen een professioneel PDF-CV.",
+        "author": "Adrian",
+        "role": "Operator van een lasrobot"
+      },
+      {
+        "text": "Bij sollicitaties in het buitenland is het een enorme hulp. Ik heb alles in het Engels, kan de link delen en hoef niet alles apart te vertalen.",
+        "author": "Łukasz",
+        "role": "Industrieel lasser (Nederland)"
+      },
+      {
+        "text": "Eindelijk iets wat speciaal voor lassers is gemaakt en niet weer een algemeen vacatureportaal. Je merkt dat de app de realiteit van ons vak begrijpt.",
+        "author": "Paweł",
+        "role": "Lasser van hogedrukleidingen"
+      }
+    ]
+  },
+  "events": {
+    "kicker": "Evenementen",
+    "h1": "Laten we elkaar in het echt ontmoeten",
+    "intro": "Vakevenementen waaraan we deelnemen of die we organiseren. Bekijk de details en doe mee.",
+    "ctaLearnMore": "Meer informatie",
+    "items": [
+      {
+        "title": "HeatUp #2",
+        "subtitle": "Bijeenkomst voor de lasbranche",
+        "description": "De tweede editie van de HeatUp-conferentie — een ontmoetingsplek voor lassers, certificerende instellingen en productiebedrijven om kennis uit te wisselen. Lezingen, paneldiscussies en networking.",
+        "url": "https://www.heatup.pro/",
+        "tag": "Bijeenkomst"
+      },
+      {
+        "title": "AWS CWI",
+        "subtitle": "Eerste lichting in Polen — 8–13 juni 2026, Żory",
+        "description": "Training en het officiële AWS CWI-examen in één sessie. Voor houders van een IIW-diploma (IWE/IWT/IWS/IWI).",
+        "url": "https://www.cwi.flexwelder.com",
+        "tag": "Training"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "FAQ",
+    "h1": "Veelgestelde vragen",
+    "intro": "Alles wat je over FlexWelder Passport moet weten. Geen antwoord gevonden? Neem contact met ons op via het formulier in de app.",
+    "groups": [
+      {
+        "category": "Algemeen",
+        "items": [
+          {
+            "q": "Wat is de FlexWelder-app?",
+            "a": "FlexWelder is een app die een <strong>digitaal beroepspaspoort voor lassers</strong> aanmaakt — hier bewaar je certificaten, ervaring, je CV en een portfolio van je werk op één plek."
+          },
+          {
+            "q": "Voor wie is de FlexWelder-app?",
+            "a": "Voor lassers, monteurs, werkgevers, uitzendbureaus en certificerende instellingen."
+          },
+          {
+            "q": "Vervangt FlexWelder een CV?",
+            "a": "Ja. FlexWelder <strong>vervangt het traditionele CV in PDF</strong> met een uniform, digitaal formaat van het beroepsprofiel."
+          }
+        ]
+      },
+      {
+        "category": "Account en registratie",
+        "items": [
+          {
+            "q": "Hoe maak ik een account in de app aan?",
+            "a": "Een account maak je rechtstreeks in de mobiele app door basisgegevens in te vullen en een accounttype te kiezen."
+          },
+          {
+            "q": "Mag ik meer dan één account hebben?",
+            "a": "Nee. Eén gebruiker = één e-mailaccount, gekoppeld aan één rol."
+          },
+          {
+            "q": "Kan ik mijn account verwijderen?",
+            "a": "Ja. Je kunt verwijdering van je account aanvragen in lijn met het privacybeleid."
+          }
+        ]
+      },
+      {
+        "category": "Certificaten en documenten",
+        "items": [
+          {
+            "q": "Hoe voeg ik een lascertificaat toe?",
+            "a": "Je kunt een certificaat als foto of PDF-bestand rechtstreeks in de app toevoegen."
+          },
+          {
+            "q": "Worden mijn certificaten geverifieerd?",
+            "a": "Documenten kunnen <strong>automatisch door AI worden gecategoriseerd en geanalyseerd</strong>; verificatie kan worden uitgevoerd door bevoegde instellingen."
+          },
+          {
+            "q": "Kan ik certificaten uit verschillende landen toevoegen?",
+            "a": "Ja. De app beperkt het land van herkomst van een certificaat niet."
+          }
+        ]
+      },
+      {
+        "category": "Portfolio en lasfoto's",
+        "items": [
+          {
+            "q": "Mag ik foto's van mijn werk toevoegen?",
+            "a": "Ja. Je kunt een <strong>portfolio met foto's van uitgevoerde lassen en projecten</strong> opbouwen."
+          },
+          {
+            "q": "Hoe werkt de AI-analyse van lasfoto's?",
+            "a": "Het systeem ondersteunt een <strong>eerste beoordeling van de laskwaliteit</strong> op basis van foto's. Let op: AI-analyse vervangt geen beoordeling door een examinator (verplichte mededeling)."
+          }
+        ]
+      },
+      {
+        "category": "Profiel delen",
+        "items": [
+          {
+            "q": "Hoe deel ik mijn profiel met een werkgever?",
+            "a": "Je kunt je profiel als link delen of toegang verlenen aan een werkgever of bureau."
+          },
+          {
+            "q": "Ziet de werkgever al mijn gegevens?",
+            "a": "Alleen wat jij wilt delen. Jij bepaalt wat zichtbaar is."
+          }
+        ]
+      },
+      {
+        "category": "Veiligheid en data",
+        "items": [
+          {
+            "q": "Zijn mijn gegevens veilig?",
+            "a": "Ja. Gegevens worden bewaard en verwerkt in lijn met de AVG en geldende regelgeving."
+          },
+          {
+            "q": "Van wie zijn mijn gegevens?",
+            "a": "Van jou. FlexWelder fungeert als hulpmiddel voor het beheer van gegevens en claimt er geen rechten op."
+          }
+        ]
+      },
+      {
+        "category": "Technisch",
+        "items": [
+          {
+            "q": "Is de app gratis?",
+            "a": "De basisfunctionaliteit is gratis; sommige functies kunnen tegen betaling beschikbaar zijn (afhankelijk van de versie)."
+          },
+          {
+            "q": "Op welke apparaten werkt de app?",
+            "a": "De app werkt op smartphones met Android (Google Play) en iOS (App Store)."
+          },
+          {
+            "q": "Mag ik de app in het buitenland gebruiken?",
+            "a": "Ja. De app is internationaal beschikbaar."
+          }
+        ]
+      },
+      {
+        "category": "Ondersteuning",
+        "items": [
+          {
+            "q": "Wat doe ik bij een probleem met de app?",
+            "a": "Neem contact met ons op via het contactformulier of het e-mailadres dat in de app staat."
+          },
+          {
+            "q": "Biedt FlexWelder technische ondersteuning?",
+            "a": "Ja. We bieden technische ondersteuning aan alle gebruikers van de app."
+          }
+        ]
+      }
+    ]
+  },
+  "documents": {
+    "kicker": "Documenten",
+    "h1": "Documenten en voorwaarden",
+    "intro": "Volledige versies van de documenten die het gebruik van het FlexWelder-platform en ons opleidingsaanbod regelen.",
+    "cta": "Document lezen",
+    "items": [
+      {
+        "slug": "polityka-prywatnosci",
+        "title": "Privacybeleid",
+        "subtitle": "Hoe we persoonsgegevens verwerken"
+      },
+      {
+        "slug": "regulamin-serwisu",
+        "title": "FlexWelder algemene voorwaarden",
+        "subtitle": "Regels voor het gebruik van platform en app"
+      },
+      {
+        "slug": "regulamin-aws-cwi",
+        "title": "AWS CWI deelnamevoorwaarden",
+        "subtitle": "Voorwaarden voor deelname aan de cursus"
+      },
+      {
+        "slug": "regulamin-uslug-szkoleniowych",
+        "title": "Voorwaarden voor opleidingsdiensten",
+        "subtitle": "Algemene opleidingsvoorwaarden"
+      }
+    ]
+  },
+  "cwiBanner": {
+    "segments": [
+      "AWS CWI",
+      "Gecertificeerd lasinspecteur",
+      "Juni 2026",
+      "Training + officieel examen"
+    ],
+    "cta": "Aanmelden"
+  }
+}

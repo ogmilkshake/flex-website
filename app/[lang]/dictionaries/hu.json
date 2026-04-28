@@ -1,0 +1,418 @@
+{
+  "common": {
+    "downloadCta": "Alkalmazás letöltése",
+    "learnMore": "Tudj meg többet",
+    "appStoreLabel": "Letöltés az",
+    "appStoreName": "App Store",
+    "appStoreAria": "Letöltés az App Store-ban",
+    "googlePlayName": "Google Play",
+    "googlePlayAria": "Letöltés a Google Playen",
+    "rating": "5/5",
+    "comingSoon": "Az oldal készül",
+    "polishVersionNotice": "Ez a dokumentum csak lengyel nyelven érhető el — a lengyel változat jogilag kötelező érvényű.",
+    "comingSoonInline": "A tartalom hamarosan közzétételre kerül."
+  },
+  "metadata": {
+    "siteTitle": "FlexWelder Passport — Digitális hegesztői útlevél",
+    "siteTitleTemplate": "%s | FlexWelder Passport",
+    "siteDescription": "Európa első digitális hegesztői útlevele. Kezeld a tanúsítványaidat, építs portfóliót és oszd meg képesítéseidet egyetlen kattintással.",
+    "aboutTitle": "Az alkalmazásról",
+    "downloadTitle": "Alkalmazás letöltése",
+    "faqTitle": "Gyakori kérdések (GYIK)",
+    "eventsTitle": "Események",
+    "aboutCompanyTitle": "Rólunk",
+    "companyDataTitle": "Cégadatok",
+    "documentsTitle": "Dokumentumok",
+    "privacyDocTitle": "Adatvédelmi nyilatkozat",
+    "serviceTermsTitle": "FlexWelder általános szerződési feltételek",
+    "cwiTermsTitle": "AWS CWI részvételi feltételek",
+    "trainingTermsTitle": "Képzési szolgáltatások feltételei"
+  },
+  "nav": {
+    "logoAria": "FlexWelder",
+    "menuAria": "Menü megnyitása",
+    "about": "Az alkalmazásról",
+    "events": "Események",
+    "faq": "GYIK",
+    "languageAria": "Nyelv kiválasztása"
+  },
+  "footer": {
+    "tagline": "Európa első digitális hegesztői útlevele. Minden képesítés egy alkalmazásban.",
+    "navTitle": "Navigáció",
+    "downloadTitle": "Alkalmazás letöltése",
+    "home": "Főoldal",
+    "about": "Az alkalmazásról",
+    "download": "Letöltés",
+    "faq": "GYIK",
+    "events": "Események",
+    "rights": "Minden jog fenntartva.",
+    "companyTitle": "Vállalat",
+    "aboutCompany": "Rólunk",
+    "companyData": "Cégadatok",
+    "documents": "Dokumentumok"
+  },
+  "home": {
+    "kicker": "Digitális hegesztői útlevél",
+    "h1Line1": "Európa első",
+    "h1Line2": "digitális",
+    "h1Line3": "hegesztői útlevele",
+    "intro": "Kezeld a tanúsítványaidat, építs profi portfóliót és oszd meg képesítéseidet egyetlen kattintással. Minden egyetlen ingyenes mobilalkalmazásban.",
+    "featuresHeading": "Modern hegesztői képesítéskezelés",
+    "featuresIntro": "A FlexWelder Passport egy ingyenes mobilalkalmazás, amely egy helyen tartja rendben a tanúsítványaidat, tapasztalataidat és portfóliódat. A digitális profilodnak köszönhetően mindig kéznél vannak a képesítéseid, és pillanatok alatt megoszthatod őket egy munkáltatóval.",
+    "features": [
+      {
+        "n": "01",
+        "title": "Vedd kézbe a képesítéseidet",
+        "body": "Rögzítsd egy helyen a tanúsítványaidat és tapasztalatodat. A digitális profilod a tudásod bizonyítéka — mindig kéznél van."
+      },
+      {
+        "n": "02",
+        "title": "Mindig naprakész tanúsítványok",
+        "body": "Soha többé nem maradsz le egy megújítási határidőről. A FlexWelder Passport automatikusan figyelmeztet, ha egy tanúsítvány közelít a lejárathoz."
+      },
+      {
+        "n": "03",
+        "title": "Gyorsabb út az új munkához",
+        "body": "Hitelesített FlexWelder Passport profillal a toborzók azonnal látják a képesítéseidet — papírmunka és várakozás nélkül."
+      }
+    ],
+    "valueHeading1": "A te karriered.",
+    "valueHeading2": "Egyetlen eszköz.",
+    "valueP1": "A FlexWelder alkalmazás digitális szakmai útlevélként működik: tárolhatod és kezelheted hegesztési tanúsítványaidat, hegesztői önéletrajzodat és az elvégzett munkák fotós portfólióját — mindezt egy átlátható helyen.",
+    "valueP2": "A FlexWelder mesterséges intelligenciát használ a varratfotók automatikus elemzéséhez, valamint a felhasználók által feltöltött dokumentumok feldolgozásához és kategorizálásához. A rendszer támogatja a varratminőség előzetes értékelését és felgyorsítja a dokumentumellenőrzést.",
+    "testimonialsKicker": "Vélemények",
+    "testimonialsHeading": "Mit mondanak a felhasználók",
+    "testimonialsIntro": "Nézd meg, hogyan értékelik a hegesztők a FlexWelder Passportot, és hogyan segíti őket a mindennapi munkában és a toborzási folyamatban.",
+    "testimonials": [
+      {
+        "text": "Végre minden tanúsítvány egy helyen van, és nem kell mindegyiket külön elküldenem. Megosztom a profilom linkjét, és a munkáltató rögtön látja a képesítéseimet.",
+        "author": "Michał K.",
+        "role": "TIG-hegesztő (rozsdamentes acél)"
+      },
+      {
+        "text": "Leginkább a lejáró jogosultságokról szóló emlékeztetőket értékelem. Az alkalmazásnak köszönhetően nem maradtam le a tanúsítvány megújításáról, és megszakítás nélkül tudtam dolgozni a projekten.",
+        "author": "Tomasz W.",
+        "role": "Acélszerkezet-hegesztő"
+      },
+      {
+        "text": "A portfólió az alkalmazásban hatalmas plusz. Megmutathatom a munkáimat és a varrataim minőségét, ahelyett, hogy csak az önéletrajzban írnék a tapasztalatomról.",
+        "author": "Kamil R.",
+        "role": "MIG/MAG-hegesztő"
+      }
+    ],
+    "ctaHeading": "Építsd fel a digitális hegesztői útleveledet",
+    "ctaSub": "Az alkalmazás teljesen ingyenes. Elérhető iOS-en és Androidon."
+  },
+  "about": {
+    "kicker": "Digitális forradalom a hegesztőiparban",
+    "h1Line1": "Európa első",
+    "h1Line2": "digitális",
+    "h1Line3": "hegesztői útlevele",
+    "intro": "Kezeld a tanúsítványaidat, építs profi portfóliót és mutasd meg munkád minőségét egyetlen helyen.",
+    "techHeading": "Technológia, ami rendet tesz a hegesztőiparban",
+    "techIntro": "A FlexWelder Passport automatizálja a képesítések ellenőrzését, leegyszerűsíti a toborzást és erősíti a hegesztők szakmai imázsát.",
+    "features": [
+      {
+        "n": "01",
+        "title": "Digitális hegesztői útlevél",
+        "body": "Korszerű szakmai profil, amely automatikusan profi önéletrajzot generál online és PDF formátumban. Minden adat — tapasztalat, tanúsítványok, projektek, elérhetőség — egy helyen."
+      },
+      {
+        "n": "02",
+        "title": "Tanúsítványkezelés",
+        "body": "A jogosultságok lejárati dátumainak automatikus figyelése és értesítések a megújítás előtt. Gyors dokumentumellenőrzés és kisebb kockázat lejárt képesítésű munkavállaló felvételénél."
+      },
+      {
+        "n": "03",
+        "title": "Profi portfólió",
+        "body": "Hely az elkészült varratok és futó projektek fotóinak. A munkáltató a munka valódi minőségét látja, nem csak egy kompetencialistát az önéletrajzban."
+      },
+      {
+        "n": "04",
+        "title": "Varratelemzés mesterséges intelligenciával",
+        "body": "A rendszer a hatályos szabványoknak megfelelően támogatja a varratminőség értékelését fotók alapján. Csökkenti a vizuális ellenőrzés szubjektivitását és felgyorsítja az ellenőrzést."
+      },
+      {
+        "n": "05",
+        "title": "Intelligens állásajánlat-illesztés",
+        "body": "A tervezett modul automatikusan illeszti az állásajánlatokat a hegesztő tanúsítványaival, tapasztalatával és helyével. Cél: rövidebb toborzás és pontosabb illeszkedés a projektekhez."
+      },
+      {
+        "n": "06",
+        "title": "Szakmai fejlődés és piaci trendek",
+        "body": "A tervezett modul bemutatja az aktuális piaci trendeket, az adott képesítések iránti keresletet és karrierfejlesztési ajánlásokat. Segíti a hegesztőket abban, hogy tudatosan tervezzék következő tanúsítványaikat."
+      }
+    ],
+    "stats": [
+      {
+        "value": "2 millió+",
+        "label": "Gyártóvállalat az EU-ban"
+      },
+      {
+        "value": "200+",
+        "label": "Regisztrált hegesztő"
+      },
+      {
+        "value": "100+",
+        "label": "Tanúsító intézmény az EU-ban"
+      },
+      {
+        "value": "1,5 millió",
+        "label": "Hegesztő Európában"
+      }
+    ],
+    "portfolioHeading": "A te portfóliód",
+    "portfolioIntro": "A te portfóliód a FlexWelder alkalmazásban a legjobb hegesztési munkáid digitális kirakata — fotók és videók, amelyek bemutatják varrataid és projektjeid minőségét. Praktikus kiegészítés a Welder Passporthoz, amely lehetővé teszi, hogy a munkáltatók a munkád valódi eredményeit lássák, ne csak az önéletrajzban olvassanak róluk.",
+    "portfolioImageAlt": "Portfólió",
+    "certsHeading": "A te tanúsítványaid",
+    "certsIntro": "A tanúsítványaid a FlexWelder Passportban biztonságos helyen vannak, és bármikor elérhetők online. A rendszer figyeli az érvényességi dátumokat és figyelmeztet, ha eljött a megújítás ideje — így te és a munkáltatód biztosak lehettek abban, hogy a képesítéseid naprakészek és hitelesítettek.",
+    "certImageAlt": "Tanúsítvány",
+    "stepsHeading": "A digitális útleveled 3 egyszerű lépésben",
+    "stepsIntro": "Profi hegesztői önéletrajzot készíteni még sosem volt ilyen egyszerű. A FlexWelder Passportban egyszer kell megadnod az adataidat, és a rendszer automatikusan elkészíti a digitális önéletrajzot, amely készen áll online megosztásra vagy PDF-ben letöltésre.",
+    "stepImageAlt": "Lépés",
+    "steps": [
+      {
+        "n": "01",
+        "title": "Egészítsd ki a tapasztalatodat és add hozzá a tanúsítványokat"
+      },
+      {
+        "n": "02",
+        "title": "Tölts fel fotókat a portfóliódba"
+      },
+      {
+        "n": "03",
+        "title": "Készíts online önéletrajzot és küldd el a linket a munkáltatónak pillanatok alatt"
+      }
+    ]
+  },
+  "download": {
+    "h1": "Töltsd le ingyen a FlexWelder Passport alkalmazást",
+    "p1": "Építsd fel a digitális hegesztői útleveledet, és tartsd kéznél minden képesítésedet. Az alkalmazás teljesen ingyenes és iOS-en, valamint Androidon érhető el.",
+    "p2": "Az alkalmazással percek alatt elkészítesz egy profi önéletrajzot, egyetlen kattintással megosztod a munkáltatóval és figyelemmel követheted a jogosultságaid érvényességét. Vége az e-mailben több verzióban küldött dokumentumoknak.",
+    "screenAlts": {
+      "portfolio": "Portfólió-képernyő a FlexWelder alkalmazásban",
+      "cert": "Tanúsítványok-képernyő a FlexWelder alkalmazásban",
+      "profile": "Profil-képernyő a FlexWelder alkalmazásban"
+    },
+    "testimonialsHeading": "Mit mondanak az alkalmazás felhasználói?",
+    "testimonialsIntro": "A hegesztők leginkább az egyszerűséget, az átláthatóságot és a mindennapi munka során nyújtott valódi támogatást értékelik. Sokuk számára a FlexWelder Passport az első eszköz, amely egy helyre rendezi a tanúsítványokat, a tapasztalatot és a portfóliót.",
+    "testimonials": [
+      {
+        "text": "Végre minden tanúsítvány egy helyen van. Nem kell többé dokumentumokat keresgélnem a telefonomon, sem több verziót küldözgetnem az önéletrajzból. Megosztok egy linket és kész.",
+        "author": "Michał",
+        "role": "TIG-hegesztő (Németország)"
+      },
+      {
+        "text": "Legjobban a jogosultságok lejáratáról szóló emlékeztetőket szeretem. Ennek köszönhetően nem maradtam le a tanúsítvány megújításáról, és nem vesztettem el a megbízást.",
+        "author": "Tomasz",
+        "role": "Acélszerkezet-hegesztő"
+      },
+      {
+        "text": "A portfólió igazi mérföldkő. Megmutathatom a varrataimat és a munkáimat, ahelyett, hogy csak a tapasztalatról írnék. A munkáltatók azonnal látják a minőséget.",
+        "author": "Kamil",
+        "role": "Szerelő / MIG-MAG-hegesztő"
+      },
+      {
+        "text": "Az alkalmazás egyszerű és intuitív. Negyedóra alatt létrehoztam a profilom, és rögtön volt egy profi PDF-önéletrajzom.",
+        "author": "Adrian",
+        "role": "Hegesztőrobot-kezelő"
+      },
+      {
+        "text": "Külföldi pályázatoknál hatalmas segítség. Mindent angolul tartok, megosztom a linket és nem kell mindent külön lefordítanom.",
+        "author": "Łukasz",
+        "role": "Ipari hegesztő (Hollandia)"
+      },
+      {
+        "text": "Végre valami, amit kifejezetten hegesztőknek készítettek, és nem egy újabb általános állásportál. Látszik, hogy az alkalmazás érti az iparágunk valóságát.",
+        "author": "Paweł",
+        "role": "Nagynyomású csővezeték-hegesztő"
+      }
+    ]
+  },
+  "events": {
+    "kicker": "Események",
+    "h1": "Találkozzunk személyesen",
+    "intro": "Iparági események, amelyeken részt veszünk vagy amelyeket szervezünk. Nézd meg a részleteket és csatlakozz.",
+    "ctaLearnMore": "Tudj meg többet",
+    "items": [
+      {
+        "title": "HeatUp #2",
+        "subtitle": "A hegesztőipar találkozója",
+        "description": "A HeatUp konferencia második kiadása — tér a tapasztalatcserének hegesztők, tanúsító intézmények és gyártóvállalatok számára. Előadások, panelbeszélgetések és networking.",
+        "url": "https://www.heatup.pro/",
+        "tag": "Találkozó"
+      },
+      {
+        "title": "AWS CWI",
+        "subtitle": "Első csoport Lengyelországban — 2026. június 8–13., Żory",
+        "description": "Képzés és hivatalos AWS CWI vizsga egy időpontban. IIW diplomával (IWE/IWT/IWS/IWI) rendelkezőknek.",
+        "url": "https://www.cwi.flexwelder.com",
+        "tag": "Képzés"
+      }
+    ]
+  },
+  "faq": {
+    "kicker": "GYIK",
+    "h1": "Gyakori kérdések",
+    "intro": "Minden, amit tudnod kell a FlexWelder Passportról. Nem találtad meg a választ? Írj nekünk az alkalmazásban található űrlapon keresztül.",
+    "groups": [
+      {
+        "category": "Általános",
+        "items": [
+          {
+            "q": "Mi az a FlexWelder alkalmazás?",
+            "a": "A FlexWelder egy alkalmazás, amely <strong>digitális hegesztői szakmai útlevelet</strong> hoz létre, ahol egy helyen tárolod a tanúsítványaidat, tapasztalataidat, önéletrajzodat és munkáid portfólióját."
+          },
+          {
+            "q": "Kinek készült a FlexWelder alkalmazás?",
+            "a": "Hegesztőknek, szerelőknek, munkáltatóknak, munkaerő-közvetítőknek és tanúsító intézményeknek."
+          },
+          {
+            "q": "A FlexWelder kiváltja az önéletrajzot?",
+            "a": "Igen. A FlexWelder <strong>helyettesíti a hagyományos PDF-es önéletrajzot</strong> egy egységes, digitális szakmai profilformátummal."
+          }
+        ]
+      },
+      {
+        "category": "Fiók és regisztráció",
+        "items": [
+          {
+            "q": "Hogyan hozok létre fiókot az alkalmazásban?",
+            "a": "A fiókot közvetlenül a mobilalkalmazásban hozod létre az alapadatok megadásával és a fióktípus kiválasztásával."
+          },
+          {
+            "q": "Lehet egynél több fiókom?",
+            "a": "Nem. Egy felhasználó = egy e-mail-fiók, egyetlen szerepkörhöz rendelve."
+          },
+          {
+            "q": "Törölhetem a fiókomat?",
+            "a": "Igen. A fiók törlését az adatvédelmi szabályzatnak megfelelően kérheted."
+          }
+        ]
+      },
+      {
+        "category": "Tanúsítványok és dokumentumok",
+        "items": [
+          {
+            "q": "Hogyan adok hozzá hegesztési tanúsítványt?",
+            "a": "A tanúsítványt fotóként vagy PDF-fájlként közvetlenül az alkalmazásban tudod hozzáadni."
+          },
+          {
+            "q": "Hitelesítik a tanúsítványaimat?",
+            "a": "A dokumentumok <strong>automatikusan kategorizálhatók és AI által elemezhetők</strong>; a hitelesítést jogosult intézmények végezhetik."
+          },
+          {
+            "q": "Hozzáadhatok más országokból származó tanúsítványokat?",
+            "a": "Igen. Az alkalmazás nem korlátozza a tanúsítvány származási országát."
+          }
+        ]
+      },
+      {
+        "category": "Portfólió és varratfotók",
+        "items": [
+          {
+            "q": "Hozzáadhatom a munkáim fotóit?",
+            "a": "Igen. <strong>Portfóliót építhetsz az elkészült varratok és projektek fotóiból</strong>."
+          },
+          {
+            "q": "Hogyan működik a varratfotók AI-elemzése?",
+            "a": "A rendszer <strong>előzetes varratminőség-értékelést</strong> támogat fotók alapján. Megjegyzés: az AI-elemzés nem helyettesíti a vizsgáztató értékelését (kötelező tájékoztatás)."
+          }
+        ]
+      },
+      {
+        "category": "Profil megosztása",
+        "items": [
+          {
+            "q": "Hogyan oszthatom meg a profilom egy munkáltatóval?",
+            "a": "A profilodat link formájában vagy munkáltatónak/ügynökségnek adott hozzáféréssel oszthatod meg."
+          },
+          {
+            "q": "Látja a munkáltató minden adatomat?",
+            "a": "Csak azt, amit te megosztasz. Te szabályozod, mi látható."
+          }
+        ]
+      },
+      {
+        "category": "Biztonság és adatok",
+        "items": [
+          {
+            "q": "Biztonságban vannak az adataim?",
+            "a": "Igen. Az adatokat a GDPR-rel és a hatályos jogszabályokkal összhangban tároljuk és kezeljük."
+          },
+          {
+            "q": "Kié az adataim?",
+            "a": "A tiéd. A FlexWelder az adatok kezelésére szolgáló eszközként működik, és nem szerez rajtuk jogokat."
+          }
+        ]
+      },
+      {
+        "category": "Műszaki",
+        "items": [
+          {
+            "q": "Ingyenes az alkalmazás?",
+            "a": "Az alapfunkciók ingyenesek; bizonyos funkciók fizetős modellben is elérhetők lehetnek (a verziótól függően)."
+          },
+          {
+            "q": "Milyen eszközökön működik az alkalmazás?",
+            "a": "Az alkalmazás Android (Google Play) és iOS (App Store) okostelefonokon működik."
+          },
+          {
+            "q": "Használhatom az alkalmazást külföldön?",
+            "a": "Igen. Az alkalmazás nemzetközileg elérhető."
+          }
+        ]
+      },
+      {
+        "category": "Támogatás",
+        "items": [
+          {
+            "q": "Mit tegyek, ha problémám van az alkalmazással?",
+            "a": "Vedd fel velünk a kapcsolatot a kapcsolatfelvételi űrlapon vagy az alkalmazásban megadott e-mail-címen keresztül."
+          },
+          {
+            "q": "Nyújt a FlexWelder műszaki támogatást?",
+            "a": "Igen. Az alkalmazás minden felhasználójának műszaki támogatást biztosítunk."
+          }
+        ]
+      }
+    ]
+  },
+  "documents": {
+    "kicker": "Dokumentumok",
+    "h1": "Dokumentumok és feltételek",
+    "intro": "A FlexWelder platform és képzési kínálatunk használatát szabályozó dokumentumok teljes verziói.",
+    "cta": "Dokumentum olvasása",
+    "items": [
+      {
+        "slug": "polityka-prywatnosci",
+        "title": "Adatvédelmi nyilatkozat",
+        "subtitle": "Hogyan kezeljük a személyes adatokat"
+      },
+      {
+        "slug": "regulamin-serwisu",
+        "title": "FlexWelder általános szerződési feltételek",
+        "subtitle": "A platform és az alkalmazás használati szabályai"
+      },
+      {
+        "slug": "regulamin-aws-cwi",
+        "title": "AWS CWI részvételi feltételek",
+        "subtitle": "A kurzuson való részvétel feltételei"
+      },
+      {
+        "slug": "regulamin-uslug-szkoleniowych",
+        "title": "Képzési szolgáltatások feltételei",
+        "subtitle": "Általános képzési feltételek"
+      }
+    ]
+  },
+  "cwiBanner": {
+    "segments": [
+      "AWS CWI",
+      "Tanúsított hegesztési ellenőr",
+      "2026. június",
+      "Képzés + hivatalos vizsga"
+    ],
+    "cta": "Jelentkezés"
+  }
+}
