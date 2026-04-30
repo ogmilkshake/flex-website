@@ -9,8 +9,9 @@ import { locales, rtlLocales, type Locale } from "./i18n-config";
 
 const inter = Inter({
   variable: "--font-inter",
-  subsets: ["latin", "latin-ext"],
+  subsets: ["latin", "latin-ext", "cyrillic", "cyrillic-ext"],
   display: "swap",
+  weight: ["400", "500", "600", "700", "800"],
 });
 
 export async function generateStaticParams() {

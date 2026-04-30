@@ -25,7 +25,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
 
       {/* HERO */}
       <section className="relative">
-        <div className="mx-auto max-w-7xl px-6 pt-12 pb-24 md:pt-20 md:pb-40 grid gap-12 md:grid-cols-[1.4fr_1fr] items-center">
+        <div className="mx-auto max-w-7xl px-6 pt-8 pb-20 md:pt-14 md:pb-32 grid gap-12 lg:grid-cols-[1.8fr_1fr] items-center">
           <div>
             <Reveal>
               <p className="text-xs uppercase tracking-[0.2em] text-[#4b4b4b] mb-6">
@@ -33,7 +33,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
               </p>
             </Reveal>
             <Reveal delay={0.05}>
-              <h1 className="text-[44px] md:text-[80px] leading-[0.95] font-bold tracking-tight">
+              <h1 className="text-[40px] md:text-[64px] lg:text-[72px] leading-[0.95] font-bold tracking-tight">
                 {t.h1Line1}<br />
                 {t.h1Line2}<br />
                 {t.h1Line3}
@@ -61,7 +61,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
               </div>
             </Reveal>
           </div>
-          <div className="hidden md:block">
+          <div className="hidden lg:block">
             <HeroPhone alt={t.kicker} />
           </div>
         </div>

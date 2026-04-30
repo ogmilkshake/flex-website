@@ -20,8 +20,8 @@ export default async function RegulaminSerwisu({
   if (!hasLocale(lang)) notFound();
   const dict = await getDictionary(lang);
   const item = dict.documents.items.find((d) => d.slug === "regulamin-serwisu");
-  const content = serviceContent[lang] ?? serviceContent.pl ?? [];
-  const isFallback = !serviceContent[lang] && lang !== "pl";
+  const content = serviceContent[lang] ?? serviceContent.en ?? [];
+  const isFallback = !serviceContent[lang];
   const notice = isFallback ? dict.common.polishVersionNotice : undefined;
 
   return (

@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import DocumentLayout from "@/components/DocumentLayout";
 import { getDictionary, hasLocale } from "../../dictionaries";
+import { cwiContent } from "../_data/cwi";
 
 export async function generateMetadata({
   params,
@@ -19,6 +20,9 @@ export default async function RegulaminAwsCwi({
   if (!hasLocale(lang)) notFound();
   const dict = await getDictionary(lang);
   const item = dict.documents.items.find((d) => d.slug === "regulamin-aws-cwi");
+  const content = cwiContent[lang] ?? cwiContent.en ?? [];
+  const isFallback = !cwiContent[lang];
+  const notice = isFallback ? dict.common.polishVersionNotice : undefined;
 
   return (
     <DocumentLayout
@@ -26,8 +30,14 @@ export default async function RegulaminAwsCwi({
       kicker={dict.documents.kicker}
       title={item?.title ?? ""}
       backLabel={dict.documents.h1}
+      notice={notice}
     >
-      <p>{dict.common.comingSoonInline}</p>
+      {content.map((section, i) => (
+        <section key={i}>
+          {section.heading && <h2>{section.heading}</h2>}
+          <div dangerouslySetInnerHTML={{ __html: section.html }} />
+        </section>
+      ))}
     </DocumentLayout>
   );
 }

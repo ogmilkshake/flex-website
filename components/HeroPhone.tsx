@@ -25,7 +25,7 @@ export default function HeroPhone({ alt }: { alt: string }) {
       initial={reduce ? false : { opacity: 0, y: 32 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.8, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
-      className="relative mx-auto w-[260px] md:w-[320px] aspect-[472/1024]"
+      className="relative mx-auto w-[220px] md:w-[260px] aspect-[472/1024]"
     >
       <motion.div
         animate={reduce ? undefined : { y: [0, -10, 0] }}

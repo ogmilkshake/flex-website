@@ -23,14 +23,14 @@ export default async function Dokumenty({
 
   return (
     <section>
-      <div className="mx-auto max-w-5xl px-6 pt-20 pb-24 md:pt-32 md:pb-32">
+      <div className="mx-auto max-w-7xl px-6 pt-20 pb-24 md:pt-32 md:pb-32">
         <Reveal>
           <p className="text-xs uppercase tracking-[0.2em] text-[#4b4b4b] mb-6">
             {t.kicker}
           </p>
         </Reveal>
         <Reveal delay={0.05}>
-          <h1 className="text-[40px] md:text-[72px] leading-[0.95] font-bold tracking-tight">
+          <h1 className="text-[40px] md:text-[64px] leading-[0.95] font-bold tracking-tight">
             {t.h1}
           </h1>
         </Reveal>
@@ -42,7 +42,7 @@ export default async function Dokumenty({
 
         <div className="mt-16 grid gap-6 md:grid-cols-2">
           {t.items.map((doc, i) => (
-            <Reveal key={doc.slug} delay={i * 0.08}>
+            <Reveal key={doc.slug} delay={i * 0.08} className="h-full">
               <Link
                 href={`/${lang}/dokumenty/${doc.slug}`}
                 className="group h-full bg-white border border-black/10 rounded-3xl p-8 flex flex-col hover:border-black/30 transition-colors"

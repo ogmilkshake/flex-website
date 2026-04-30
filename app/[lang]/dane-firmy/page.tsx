@@ -82,14 +82,14 @@ export default async function DaneFirmy({ params }: PageProps<"/[lang]/dane-firm
 
   return (
     <section>
-      <div className="mx-auto max-w-5xl px-6 pt-20 pb-24 md:pt-28 md:pb-32">
+      <div className="mx-auto max-w-7xl px-6 pt-20 pb-24 md:pt-28 md:pb-32">
         <Reveal>
           <p className="text-xs uppercase tracking-[0.2em] text-[#4b4b4b] mb-6">
             {dict.footer.companyTitle}
           </p>
         </Reveal>
         <Reveal delay={0.05}>
-          <h1 className="text-[36px] md:text-[64px] leading-[0.95] font-bold tracking-tight">
+          <h1 className="text-[40px] md:text-[64px] leading-[0.95] font-bold tracking-tight">
             {dict.footer.companyData}
           </h1>
         </Reveal>

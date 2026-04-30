@@ -39,7 +39,7 @@ export default async function OAplikacji({
             </p>
           </Reveal>
           <Reveal delay={0.05}>
-            <h1 className="text-[44px] md:text-[80px] leading-[0.95] font-bold tracking-tight max-w-5xl">
+            <h1 className="text-[40px] md:text-[64px] leading-[0.95] font-bold tracking-tight max-w-5xl">
               {t.h1Line1}<br />
               {t.h1Line2}<br />
               {t.h1Line3}
@@ -123,18 +123,18 @@ export default async function OAplikacji({
             </p>
           </Reveal>
           <Reveal delay={0.1}>
-            <div className="mt-12 grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+            <div className="mt-12 grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-5 max-w-3xl">
               {portfolioImages.map((src, i) => (
                 <div
                   key={src}
-                  className="relative aspect-[472/1024] rounded-3xl overflow-hidden bg-[#efefef] shadow-subtle"
-                  style={{ transform: `translateY(${i % 2 === 1 ? "1.5rem" : "0"})` }}
+                  className="relative aspect-[9/19] rounded-2xl overflow-hidden bg-[#efefef] shadow-subtle"
+                  style={{ transform: `translateY(${i % 2 === 1 ? "1rem" : "0"})` }}
                 >
                   <Image
                     src={`/screens/${src}.png`}
                     alt={`${t.portfolioImageAlt} ${i + 1}`}
                     fill
-                    sizes="(max-width: 768px) 50vw, 25vw"
+                    sizes="(max-width: 768px) 40vw, 160px"
                     className="object-cover"
                   />
                 </div>
@@ -158,18 +158,18 @@ export default async function OAplikacji({
             </p>
           </Reveal>
           <Reveal delay={0.1}>
-            <div className="mt-12 grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+            <div className="mt-12 grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-5 max-w-3xl">
               {certImages.map((src, i) => (
                 <div
                   key={src}
-                  className="relative aspect-[472/1024] rounded-3xl overflow-hidden bg-white shadow-subtle"
-                  style={{ transform: `translateY(${i % 2 === 1 ? "1.5rem" : "0"})` }}
+                  className="relative aspect-[9/19] rounded-2xl overflow-hidden bg-white shadow-subtle"
+                  style={{ transform: `translateY(${i % 2 === 1 ? "1rem" : "0"})` }}
                 >
                   <Image
                     src={`/screens/${src}.png`}
                     alt={`${t.certImageAlt} ${i + 1}`}
                     fill
-                    sizes="(max-width: 768px) 50vw, 25vw"
+                    sizes="(max-width: 768px) 40vw, 160px"
                     className="object-cover"
                   />
                 </div>
@@ -203,7 +203,7 @@ export default async function OAplikacji({
                   <p className="mt-6 text-lg font-semibold leading-snug">
                     {s.title}
                   </p>
-                  <div className="mt-6 relative aspect-[472/1024] rounded-2xl overflow-hidden bg-white shadow-subtle">
+                  <div className="mt-6 relative aspect-[9/19] rounded-2xl overflow-hidden bg-white shadow-subtle">
                     <Image
                       src={stepImages[i]}
                       alt={`${t.stepImageAlt} ${s.n}`}

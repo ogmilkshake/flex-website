@@ -71,11 +71,6 @@ export default function AwsCwiBanner({ lang, segments, cta }: Props) {
           const isBrand = idx === 0;
           return (
             <span key={i} className="flex items-center">
-              {isBrand && (
-                <span className="me-3 inline-flex">
-                  <Logo />
-                </span>
-              )}
               <span
                 className={
                   isCta

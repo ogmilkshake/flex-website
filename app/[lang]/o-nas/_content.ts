@@ -22,6 +22,8 @@ export type AboutContent = {
   activitiesNote: string;
   collabTitle: string;
   collabBody: string;
+  mapTitle?: string;
+  mapLead?: string;
   summaryTitle: string;
   summaryBody: string;
 };
@@ -86,6 +88,9 @@ const pl: AboutContent = {
   ],
   activitiesNote:
     "Działania te są częścią budowy spójnego systemu wspierającego rozwój kompetencji w branży technicznej. Projekt rozwijany jest etapowo — od wdrożeń pilotażowych po skalowanie na poziomie krajowym i europejskim.",
+  mapTitle: "Nasz zasięg",
+  mapLead:
+    "Siedziba w Gliwicach — z dostępem do kluczowych ośrodków i połączeń lotniczych w Europie Środkowej.",
   collabTitle: "Współpraca",
   collabBody:
     "Współpracujemy z partnerami branżowymi, instytucjami oraz organizacjami odpowiedzialnymi za rozwój standardów jakości i kompetencji.",
@@ -154,6 +159,9 @@ const en: AboutContent = {
   ],
   activitiesNote:
     "These activities are part of building a coherent system that supports the development of skills in the technical industry. The project is rolled out in stages — from pilot deployments to national and European scaling.",
+  mapTitle: "Our reach",
+  mapLead:
+    "Headquartered in Gliwice — with access to key hubs and air connections across Central Europe.",
   collabTitle: "Collaboration",
   collabBody:
     "We work with industry partners, institutions and organisations responsible for developing quality and competency standards.",

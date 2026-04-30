@@ -31,7 +31,7 @@ export default async function PobierzApp({
           <div className="grid gap-12 lg:grid-cols-2 items-center">
             <div>
               <Reveal>
-                <h1 className="text-[40px] md:text-[64px] leading-[1.0] font-bold tracking-tight">
+                <h1 className="text-[40px] md:text-[64px] leading-[0.95] font-bold tracking-tight">
                   {t.h1}
                 </h1>
               </Reveal>
@@ -53,13 +53,13 @@ export default async function PobierzApp({
             </div>
 
             <Reveal delay={0.2}>
-              <div className="relative grid grid-cols-3 gap-3 md:gap-5">
+              <div className="relative grid grid-cols-2 gap-4 md:gap-6 max-w-md mx-auto lg:mx-0">
                 <div className="relative aspect-[472/1024] rounded-[2rem] overflow-hidden shadow-medium translate-y-6">
                   <Image
                     src="/screens/portfolio-1.png"
                     alt={t.screenAlts.portfolio}
                     fill
-                    sizes="(max-width: 768px) 33vw, 200px"
+                    sizes="(max-width: 768px) 45vw, 220px"
                     className="object-cover"
                   />
                 </div>
@@ -68,18 +68,9 @@ export default async function PobierzApp({
                     src="/screens/cert-1.png"
                     alt={t.screenAlts.cert}
                     fill
-                    sizes="(max-width: 768px) 33vw, 200px"
+                    sizes="(max-width: 768px) 45vw, 220px"
                     className="object-cover"
                     priority
-                  />
-                </div>
-                <div className="relative aspect-[472/1024] rounded-[2rem] overflow-hidden shadow-medium translate-y-6">
-                  <Image
-                    src="/screens/step-1.png"
-                    alt={t.screenAlts.profile}
-                    fill
-                    sizes="(max-width: 768px) 33vw, 200px"
-                    className="object-cover"
                   />
                 </div>
               </div>

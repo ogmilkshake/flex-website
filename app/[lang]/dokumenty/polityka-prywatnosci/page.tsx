@@ -20,8 +20,8 @@ export default async function Polityka({
   if (!hasLocale(lang)) notFound();
   const dict = await getDictionary(lang);
   const item = dict.documents.items.find((d) => d.slug === "polityka-prywatnosci");
-  const content = privacyContent[lang] ?? privacyContent.pl ?? [];
-  const isFallback = !privacyContent[lang] && lang !== "pl";
+  const content = privacyContent[lang] ?? privacyContent.en ?? [];
+  const isFallback = !privacyContent[lang];
   const notice = isFallback ? dict.common.polishVersionNotice : undefined;
 
   return (

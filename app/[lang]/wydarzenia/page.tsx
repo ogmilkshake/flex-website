@@ -22,14 +22,14 @@ export default async function Wydarzenia({
 
   return (
     <section>
-      <div className="mx-auto max-w-5xl px-6 pt-20 pb-24 md:pt-32 md:pb-32">
+      <div className="mx-auto max-w-7xl px-6 pt-20 pb-12 md:pt-32 md:pb-16">
         <Reveal>
           <p className="text-xs uppercase tracking-[0.2em] text-[#4b4b4b] mb-6">
             {t.kicker}
           </p>
         </Reveal>
         <Reveal delay={0.05}>
-          <h1 className="text-[40px] md:text-[72px] leading-[0.95] font-bold tracking-tight">
+          <h1 className="text-[40px] md:text-[64px] leading-[0.95] font-bold tracking-tight">
             {t.h1}
           </h1>
         </Reveal>
