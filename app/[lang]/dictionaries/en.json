@@ -143,24 +143,6 @@
         "body": "A planned module will present current market trends, demand for specific qualifications and career development recommendations — helping welders plan their next certifications with confidence."
       }
     ],
-    "stats": [
-      {
-        "value": "2M+",
-        "label": "Manufacturing companies in the EU"
-      },
-      {
-        "value": "200+",
-        "label": "Registered welders"
-      },
-      {
-        "value": "100+",
-        "label": "Certifying institutions in the EU"
-      },
-      {
-        "value": "1.5M",
-        "label": "Welders in Europe"
-      }
-    ],
     "portfolioHeading": "Your portfolio",
     "portfolioIntro": "Your portfolio in the FlexWelder app is a digital showcase of your best welding work — photos and videos that demonstrate the quality of your welds and projects. It's a practical complement to the Welder Passport, letting employers see real results of your work rather than just reading about them in a CV.",
     "portfolioImageAlt": "Portfolio",

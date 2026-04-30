@@ -143,24 +143,6 @@
         "body": "Ipapakita ng nakaplanong module ang kasalukuyang trend ng merkado, demand para sa partikular na mga kwalipikasyon at mga rekomendasyon sa pag-unlad ng karera. Tutulong sa mga welder na sadyang planuhin ang susunod nilang mga sertipikasyon."
       }
     ],
-    "stats": [
-      {
-        "value": "2M+",
-        "label": "Mga kumpanya ng manufacturing sa EU"
-      },
-      {
-        "value": "200+",
-        "label": "Mga rehistradong welder"
-      },
-      {
-        "value": "100+",
-        "label": "Mga certifying institution sa EU"
-      },
-      {
-        "value": "1.5M",
-        "label": "Mga welder sa Europa"
-      }
-    ],
     "portfolioHeading": "Ang iyong portfolio",
     "portfolioIntro": "Ang iyong portfolio sa FlexWelder app ay digital na display ng iyong pinakamahusay na mga welding work — mga larawan at video na nagpapakita ng kalidad ng iyong mga weld at proyekto. Praktikal na karagdagan sa Welder Passport na nagbibigay-daan sa mga employer na makita ang totoong resulta ng iyong trabaho, hindi lang basahin ito sa CV.",
     "portfolioImageAlt": "Portfolio",

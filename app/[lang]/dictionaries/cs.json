@@ -143,24 +143,6 @@
         "body": "Plánovaný modul představí aktuální tržní trendy, poptávku po konkrétních kvalifikacích a doporučení pro kariéru. Pomůže svářečům uvědoměle plánovat další certifikace."
       }
     ],
-    "stats": [
-      {
-        "value": "2 mil.+",
-        "label": "Výrobních firem v EU"
-      },
-      {
-        "value": "200+",
-        "label": "Registrovaných svářečů"
-      },
-      {
-        "value": "100+",
-        "label": "Certifikačních institucí v EU"
-      },
-      {
-        "value": "1,5 mil.",
-        "label": "Svářečů v Evropě"
-      }
-    ],
     "portfolioHeading": "Tvoje portfolio",
     "portfolioIntro": "Tvoje portfolio v aplikaci FlexWelder je digitální výkladní skříň tvých nejlepších svářečských prací — fotografií a videí, které ukazují kvalitu tvých svárů a projektů. Praktický doplněk k Welder Passport, díky němuž zaměstnavatelé vidí skutečné výsledky tvé práce, místo aby o nich jen četli v životopisu.",
     "portfolioImageAlt": "Portfolio",

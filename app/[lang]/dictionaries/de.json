@@ -143,24 +143,6 @@
         "body": "Ein geplantes Modul präsentiert aktuelle Markttrends, den Bedarf an bestimmten Qualifikationen und Empfehlungen zur Karriereentwicklung. Es hilft Schweißern, ihre nächsten Zertifizierungen bewusst zu planen."
       }
     ],
-    "stats": [
-      {
-        "value": "2 Mio.+",
-        "label": "Produktionsbetriebe in der EU"
-      },
-      {
-        "value": "200+",
-        "label": "Registrierte Schweißer"
-      },
-      {
-        "value": "100+",
-        "label": "Zertifizierungsstellen in der EU"
-      },
-      {
-        "value": "1,5 Mio.",
-        "label": "Schweißer in Europa"
-      }
-    ],
     "portfolioHeading": "Dein Portfolio",
     "portfolioIntro": "Dein Portfolio in der FlexWelder-App ist eine digitale Präsentation deiner besten Schweißarbeiten — Fotos und Videos, die die Qualität deiner Schweißnähte und Projekte zeigen. Eine praktische Ergänzung zum Welder Passport, die Arbeitgebern echte Arbeitsergebnisse zeigt — statt nur darüber im Lebenslauf zu lesen.",
     "portfolioImageAlt": "Portfolio",

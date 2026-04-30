@@ -143,24 +143,6 @@
         "body": "Načrtovani modul bo predstavil aktualne tržne trende, povpraševanje po določenih kvalifikacijah in priporočila za razvoj kariere. Pomagal bo varilcem zavestno načrtovati naslednje certifikate."
       }
     ],
-    "stats": [
-      {
-        "value": "2 mio.+",
-        "label": "Proizvodnih podjetij v EU"
-      },
-      {
-        "value": "200+",
-        "label": "Registriranih varilcev"
-      },
-      {
-        "value": "100+",
-        "label": "Certifikacijskih ustanov v EU"
-      },
-      {
-        "value": "1,5 mio.",
-        "label": "Varilcev v Evropi"
-      }
-    ],
     "portfolioHeading": "Tvoj portfelj",
     "portfolioIntro": "Tvoj portfelj v aplikaciji FlexWelder je digitalna predstavitev tvojih najboljših varilskih del — fotografij in videov, ki prikazujejo kakovost tvojih zvarov in projektov. Praktično dopolnilo Welder Passporta, ki delodajalcem omogoča, da vidijo dejanske rezultate tvojega dela, namesto da bi o njih le brali v življenjepisu.",
     "portfolioImageAlt": "Portfelj",

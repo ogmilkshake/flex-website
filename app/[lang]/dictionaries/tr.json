@@ -143,24 +143,6 @@
         "body": "Planlanan modül, güncel pazar trendlerini, belirli niteliklere olan talebi ve kariyer gelişimi önerilerini sunacak. Kaynakçıların bir sonraki sertifikasyonlarını bilinçli planlamasına yardımcı olacak."
       }
     ],
-    "stats": [
-      {
-        "value": "2 milyon+",
-        "label": "AB'deki üretim şirketi"
-      },
-      {
-        "value": "200+",
-        "label": "Kayıtlı kaynakçı"
-      },
-      {
-        "value": "100+",
-        "label": "AB'deki sertifikasyon kuruluşu"
-      },
-      {
-        "value": "1,5 milyon",
-        "label": "Avrupa'daki kaynakçı"
-      }
-    ],
     "portfolioHeading": "Senin portföyün",
     "portfolioIntro": "FlexWelder uygulamasındaki portföyün, en iyi kaynak işlerinin dijital vitrini — kaynaklarının ve projelerinin kalitesini gösteren fotoğraf ve videolar. Welder Passport'a pratik bir tamamlayıcıdır; işverenlerin işinin gerçek sonuçlarını görmesini sağlar, sadece CV'de okumasını değil.",
     "portfolioImageAlt": "Portföy",

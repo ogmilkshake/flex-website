@@ -143,24 +143,6 @@
         "body": "Um módulo previsto apresentará tendências de mercado atuais, a procura por qualificações específicas e recomendações de carreira. Ajudará os soldadores a planear as próximas certificações com critério."
       }
     ],
-    "stats": [
-      {
-        "value": "2 M+",
-        "label": "Empresas industriais na UE"
-      },
-      {
-        "value": "200+",
-        "label": "Soldadores registados"
-      },
-      {
-        "value": "100+",
-        "label": "Entidades certificadoras na UE"
-      },
-      {
-        "value": "1,5 M",
-        "label": "Soldadores na Europa"
-      }
-    ],
     "portfolioHeading": "O teu portfólio",
     "portfolioIntro": "O teu portfólio na aplicação FlexWelder é uma montra digital dos teus melhores trabalhos de soldadura — fotografias e vídeos que mostram a qualidade das tuas soldaduras e projetos. Um complemento prático ao Welder Passport, que permite aos empregadores ver os resultados reais do teu trabalho em vez de apenas lerem sobre eles num CV.",
     "portfolioImageAlt": "Portfólio",

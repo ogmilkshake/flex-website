@@ -89,26 +89,6 @@ export default async function OAplikacji({
         </div>
       </section>
 
-      {/* STATS */}
-      <section className="bg-black text-white">
-        <div className="mx-auto max-w-7xl px-6 py-24 md:py-32">
-          <div className="grid gap-12 md:grid-cols-4">
-            {t.stats.map((s, i) => (
-              <Reveal key={s.label} delay={i * 0.06}>
-                <div>
-                  <div className="text-5xl md:text-6xl font-bold tracking-tight">
-                    {s.value}
-                  </div>
-                  <div className="mt-3 text-white/60 text-base md:text-lg">
-                    {s.label}
-                  </div>
-                </div>
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* PORTFOLIO */}
       <section>
         <div className="mx-auto max-w-7xl px-6 py-24 md:py-32">

@@ -143,24 +143,6 @@
         "body": "En planerad modul presenterar aktuella marknadstrender, efterfrågan på specifika kvalifikationer och rekommendationer för karriärutveckling. Den hjälper svetsare att medvetet planera nästa certifieringar."
       }
     ],
-    "stats": [
-      {
-        "value": "2 mn+",
-        "label": "Tillverkningsföretag i EU"
-      },
-      {
-        "value": "200+",
-        "label": "Registrerade svetsare"
-      },
-      {
-        "value": "100+",
-        "label": "Certifieringsorgan i EU"
-      },
-      {
-        "value": "1,5 mn",
-        "label": "Svetsare i Europa"
-      }
-    ],
     "portfolioHeading": "Din portfölj",
     "portfolioIntro": "Din portfölj i FlexWelder-appen är en digital visning av dina bästa svetsarbeten — bilder och videor som visar kvaliteten på dina svetsar och projekt. Ett praktiskt komplement till Welder Passport som låter arbetsgivare se de verkliga resultaten av ditt arbete i stället för att bara läsa om dem i ett CV.",
     "portfolioImageAlt": "Portfölj",

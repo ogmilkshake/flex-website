@@ -143,24 +143,6 @@
         "body": "W planach moduł prezentujący aktualne trendy rynkowe, zapotrzebowanie na konkretne kwalifikacje oraz rekomendacje rozwoju kariery. System pomoże spawaczom świadomie planować kolejne certyfikacje."
       }
     ],
-    "stats": [
-      {
-        "value": "2 mln+",
-        "label": "Firm produkcyjnych w UE"
-      },
-      {
-        "value": "200+",
-        "label": "Zarejestrowanych spawaczy"
-      },
-      {
-        "value": "100+",
-        "label": "Instytucji certyfikujących w UE"
-      },
-      {
-        "value": "1,5 mln",
-        "label": "Spawaczy w Europie"
-      }
-    ],
     "portfolioHeading": "Twoje portfolio",
     "portfolioIntro": "Twoje portfolio w aplikacji FlexWelder to cyfrowa prezentacja Twoich najlepszych realizacji spawalniczych — zdjęć i filmów pokazujących jakość wykonanych spoin oraz projektów. To praktyczne uzupełnienie Welder Passport, które pozwala pracodawcom zobaczyć realne efekty pracy, a nie tylko przeczytać o nich w CV.",
     "portfolioImageAlt": "Portfolio",

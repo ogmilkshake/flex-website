@@ -143,24 +143,6 @@
         "body": "Un modulo previsto presenterà le tendenze di mercato attuali, la domanda di qualifiche specifiche e raccomandazioni di carriera. Aiuterà i saldatori a pianificare le prossime certificazioni con consapevolezza."
       }
     ],
-    "stats": [
-      {
-        "value": "2 mln+",
-        "label": "Aziende manifatturiere nell'UE"
-      },
-      {
-        "value": "200+",
-        "label": "Saldatori registrati"
-      },
-      {
-        "value": "100+",
-        "label": "Enti certificatori nell'UE"
-      },
-      {
-        "value": "1,5 mln",
-        "label": "Saldatori in Europa"
-      }
-    ],
     "portfolioHeading": "Il tuo portfolio",
     "portfolioIntro": "Il tuo portfolio nell'app FlexWelder è una vetrina digitale dei tuoi migliori lavori di saldatura — foto e video che mostrano la qualità delle tue saldature e dei progetti. Un complemento pratico al Welder Passport, che permette ai datori di lavoro di vedere i risultati reali del tuo lavoro invece di leggerne soltanto nel CV.",
     "portfolioImageAlt": "Portfolio",

@@ -143,24 +143,6 @@
         "body": "Un module à venir présentera les tendances actuelles du marché, la demande pour des qualifications spécifiques et des recommandations de carrière. Il aidera les soudeurs à planifier sereinement leurs prochaines certifications."
       }
     ],
-    "stats": [
-      {
-        "value": "2 M+",
-        "label": "Entreprises de production dans l'UE"
-      },
-      {
-        "value": "200+",
-        "label": "Soudeurs inscrits"
-      },
-      {
-        "value": "100+",
-        "label": "Organismes certificateurs dans l'UE"
-      },
-      {
-        "value": "1,5 M",
-        "label": "Soudeurs en Europe"
-      }
-    ],
     "portfolioHeading": "Ton portfolio",
     "portfolioIntro": "Ton portfolio dans l'application FlexWelder est une vitrine numérique de tes meilleures réalisations en soudage — photos et vidéos qui montrent la qualité de tes soudures et de tes projets. Un complément pratique au Welder Passport, qui permet aux employeurs de voir les vrais résultats de ton travail au lieu d'en lire seulement la description dans un CV.",
     "portfolioImageAlt": "Portfolio",

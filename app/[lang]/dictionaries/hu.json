@@ -143,24 +143,6 @@
         "body": "A tervezett modul bemutatja az aktuális piaci trendeket, az adott képesítések iránti keresletet és karrierfejlesztési ajánlásokat. Segíti a hegesztőket abban, hogy tudatosan tervezzék következő tanúsítványaikat."
       }
     ],
-    "stats": [
-      {
-        "value": "2 millió+",
-        "label": "Gyártóvállalat az EU-ban"
-      },
-      {
-        "value": "200+",
-        "label": "Regisztrált hegesztő"
-      },
-      {
-        "value": "100+",
-        "label": "Tanúsító intézmény az EU-ban"
-      },
-      {
-        "value": "1,5 millió",
-        "label": "Hegesztő Európában"
-      }
-    ],
     "portfolioHeading": "A te portfóliód",
     "portfolioIntro": "A te portfóliód a FlexWelder alkalmazásban a legjobb hegesztési munkáid digitális kirakata — fotók és videók, amelyek bemutatják varrataid és projektjeid minőségét. Praktikus kiegészítés a Welder Passporthoz, amely lehetővé teszi, hogy a munkáltatók a munkád valódi eredményeit lássák, ne csak az önéletrajzban olvassanak róluk.",
     "portfolioImageAlt": "Portfólió",

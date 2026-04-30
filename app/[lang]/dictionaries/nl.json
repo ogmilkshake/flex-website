@@ -143,24 +143,6 @@
         "body": "Een geplande module presenteert actuele markttrends, vraag naar specifieke kwalificaties en aanbevelingen voor loopbaanontwikkeling. Hiermee kunnen lassers hun volgende certificeringen bewust plannen."
       }
     ],
-    "stats": [
-      {
-        "value": "2 mln+",
-        "label": "Productiebedrijven in de EU"
-      },
-      {
-        "value": "200+",
-        "label": "Geregistreerde lassers"
-      },
-      {
-        "value": "100+",
-        "label": "Certificerende instellingen in de EU"
-      },
-      {
-        "value": "1,5 mln",
-        "label": "Lassers in Europa"
-      }
-    ],
     "portfolioHeading": "Jouw portfolio",
     "portfolioIntro": "Jouw portfolio in de FlexWelder-app is een digitale etalage van je beste laswerk — foto's en video's die de kwaliteit van je lassen en projecten laten zien. Een praktische aanvulling op het Welder Passport waarmee werkgevers de echte resultaten van je werk zien in plaats van er alleen over te lezen in een CV.",
     "portfolioImageAlt": "Portfolio",
