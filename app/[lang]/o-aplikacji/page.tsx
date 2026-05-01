@@ -5,6 +5,7 @@ import type { Metadata } from "next";
 import Reveal from "@/components/Reveal";
 import BlueprintCard from "@/components/BlueprintCard";
 import { getDictionary, hasLocale } from "../dictionaries";
+import { screenSrc } from "@/lib/screens-locale";
 
 export async function generateMetadata({
   params,
@@ -15,9 +16,14 @@ export async function generateMetadata({
   return { title: dict.metadata.aboutTitle };
 }
 
-const portfolioImages = ["portfolio-1", "portfolio-2", "portfolio-3", "portfolio-4"];
-const certImages = ["cert-1", "cert-2", "cert-3", "cert-4"];
-const stepImages = ["/screens/step-1.png", "/screens/step-2.png", "/screens/step-3.jpeg"];
+const portfolioImages = [
+  "portfolio-1.png",
+  "portfolio-2.png",
+  "portfolio-3.png",
+  "portfolio-4.png",
+];
+const certImages = ["cert-1.png", "cert-2.png", "cert-3.png", "cert-4.png"];
+const stepImages = ["step-1.png", "step-2.png", "step-3.jpeg"];
 
 export default async function OAplikacji({
   params,
@@ -111,7 +117,7 @@ export default async function OAplikacji({
                   style={{ transform: `translateY(${i % 2 === 1 ? "1rem" : "0"})` }}
                 >
                   <Image
-                    src={`/screens/${src}.png`}
+                    src={screenSrc(lang, src)}
                     alt={`${t.portfolioImageAlt} ${i + 1}`}
                     fill
                     sizes="(max-width: 768px) 40vw, 160px"
@@ -146,7 +152,7 @@ export default async function OAplikacji({
                   style={{ transform: `translateY(${i % 2 === 1 ? "1rem" : "0"})` }}
                 >
                   <Image
-                    src={`/screens/${src}.png`}
+                    src={screenSrc(lang, src)}
                     alt={`${t.certImageAlt} ${i + 1}`}
                     fill
                     sizes="(max-width: 768px) 40vw, 160px"
@@ -185,7 +191,7 @@ export default async function OAplikacji({
                   </p>
                   <div className="mt-6 relative aspect-[9/19] rounded-2xl overflow-hidden bg-white shadow-subtle">
                     <Image
-                      src={stepImages[i]}
+                      src={screenSrc(lang, stepImages[i] ?? stepImages[0]!)}
                       alt={`${t.stepImageAlt} ${s.n}`}
                       fill
                       sizes="(max-width: 768px) 100vw, 33vw"

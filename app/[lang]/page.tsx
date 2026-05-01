@@ -62,7 +62,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
             </Reveal>
           </div>
           <div className="hidden lg:block">
-            <HeroPhone alt={t.kicker} />
+            <HeroPhone alt={t.kicker} lang={lang} />
           </div>
         </div>
       </section>

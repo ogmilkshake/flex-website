@@ -2,15 +2,17 @@
 
 import Image from "next/image";
 import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
+import type { Locale } from "@/app/[lang]/i18n-config";
+import { screenSrc } from "@/lib/screens-locale";
 
-const SCREENS = [
-  "/screens/portfolio-1.png",
-  "/screens/cert-1.png",
-  "/screens/step-1.png",
-];
+const HERO_FILES = ["portfolio-1.png", "cert-1.png", "step-1.png"];
 
-export default function HeroPhone({ alt }: { alt: string }) {
+export default function HeroPhone({ alt, lang }: { alt: string; lang: Locale }) {
+  const SCREENS = useMemo(
+    () => HERO_FILES.map((f) => screenSrc(lang, f)),
+    [lang]
+  );
   const reduce = useReducedMotion();
   const [i, setI] = useState(0);
 

@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import AppStoreButtons from "@/components/AppStoreButtons";
 import Reveal from "@/components/Reveal";
 import { getDictionary, hasLocale } from "../dictionaries";
+import { screenSrc } from "@/lib/screens-locale";
 
 export async function generateMetadata({
   params,
@@ -56,7 +57,7 @@ export default async function PobierzApp({
               <div className="relative grid grid-cols-2 gap-4 md:gap-6 max-w-md mx-auto lg:mx-0">
                 <div className="relative aspect-[472/1024] rounded-[2rem] overflow-hidden shadow-medium translate-y-6">
                   <Image
-                    src="/screens/portfolio-1.png"
+                    src={screenSrc(lang, "portfolio-1.png")}
                     alt={t.screenAlts.portfolio}
                     fill
                     sizes="(max-width: 768px) 45vw, 220px"
@@ -65,7 +66,7 @@ export default async function PobierzApp({
                 </div>
                 <div className="relative aspect-[472/1024] rounded-[2rem] overflow-hidden shadow-medium">
                   <Image
-                    src="/screens/cert-1.png"
+                    src={screenSrc(lang, "cert-1.png")}
                     alt={t.screenAlts.cert}
                     fill
                     sizes="(max-width: 768px) 45vw, 220px"
