@@ -199,7 +199,7 @@ export default async function ONas({ params }: PageProps<"/[lang]/o-nas">) {
           <Reveal delay={0.06}>
             <p className="mt-6 text-lg text-[#2a2a2a] max-w-3xl leading-relaxed">
               {t.mapLead ??
-                "Siedziba w Gliwicach — z dostępem do kluczowych ośrodków i połączeń lotniczych w Europie Środkowej."}
+                "Siedziba w Żorach — z dostępem do kluczowych ośrodków i połączeń lotniczych w Europie Środkowej."}
             </p>
           </Reveal>
           <Reveal delay={0.12}>

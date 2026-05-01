@@ -441,7 +441,7 @@ export default function CentralEuropeMap({
           }
         </Geographies>
 
-        {/* Arcs from Gliwice (client-only to avoid hydration mismatch).
+        {/* Arcs from Żory (client-only to avoid hydration mismatch).
             Skip KTW/KRK — pinezki lotnisk są zbyt blisko HQ, łuki nachodziłyby na etykiety. */}
         {mounted &&
           LOCS.filter(

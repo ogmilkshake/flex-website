@@ -90,7 +90,7 @@ const pl: AboutContent = {
     "Działania te są częścią budowy spójnego systemu wspierającego rozwój kompetencji w branży technicznej. Projekt rozwijany jest etapowo — od wdrożeń pilotażowych po skalowanie na poziomie krajowym i europejskim.",
   mapTitle: "Nasz zasięg",
   mapLead:
-    "Siedziba w Gliwicach — z dostępem do kluczowych ośrodków i połączeń lotniczych w Europie Środkowej.",
+    "Siedziba w Żorach — z dostępem do kluczowych ośrodków i połączeń lotniczych w Europie Środkowej.",
   collabTitle: "Współpraca",
   collabBody:
     "Współpracujemy z partnerami branżowymi, instytucjami oraz organizacjami odpowiedzialnymi za rozwój standardów jakości i kompetencji.",
@@ -161,7 +161,7 @@ const en: AboutContent = {
     "These activities are part of building a coherent system that supports the development of skills in the technical industry. The project is rolled out in stages — from pilot deployments to national and European scaling.",
   mapTitle: "Our reach",
   mapLead:
-    "Headquartered in Gliwice — with access to key hubs and air connections across Central Europe.",
+    "Headquartered in Żory — with access to key hubs and air connections across Central Europe.",
   collabTitle: "Collaboration",
   collabBody:
     "We work with industry partners, institutions and organisations responsible for developing quality and competency standards.",
@@ -230,6 +230,9 @@ const de: AboutContent = {
   ],
   activitiesNote:
     "Diese Aktivitäten sind Teil des Aufbaus eines kohärenten Systems zur Förderung der Kompetenzentwicklung in der technischen Branche. Das Projekt wird stufenweise umgesetzt — von Pilotprojekten bis zur Skalierung auf nationaler und europäischer Ebene.",
+  mapTitle: "Unsere Reichweite",
+  mapLead:
+    "Hauptsitz in Żory — mit Zugang zu wichtigen Drehkreuzen und Flugverbindungen in Mitteleuropa.",
   collabTitle: "Zusammenarbeit",
   collabBody:
     "Wir arbeiten mit Branchen­partnern, Institutionen und Organisationen zusammen, die für die Entwicklung von Qualitäts- und Kompetenzstandards verantwortlich sind.",
@@ -298,6 +301,9 @@ const fr: AboutContent = {
   ],
   activitiesNote:
     "Ces actions s'inscrivent dans la construction d'un système cohérent soutenant le développement des compétences techniques. Le projet est déployé par étapes — du pilote à l'échelle nationale et européenne.",
+  mapTitle: "Notre rayonnement",
+  mapLead:
+    "Siège à Żory — avec accès aux principaux pôles et liaisons aériennes en Europe centrale.",
   collabTitle: "Coopération",
   collabBody:
     "Nous coopérons avec des partenaires du secteur, des institutions et des organisations chargées de l'évolution des standards de qualité et de compétences.",
@@ -366,6 +372,9 @@ const es: AboutContent = {
   ],
   activitiesNote:
     "Estas acciones forman parte de la construcción de un sistema coherente que apoye el desarrollo de competencias técnicas. El proyecto se despliega por fases — desde pilotos hasta el escalado nacional y europeo.",
+  mapTitle: "Nuestro alcance",
+  mapLead:
+    "Sede en Żory — con acceso a los principales centros y conexiones aéreas en Europa Central.",
   collabTitle: "Cooperación",
   collabBody:
     "Cooperamos con socios del sector, instituciones y organizaciones responsables del desarrollo de los estándares de calidad y competencias.",
@@ -434,6 +443,9 @@ const it: AboutContent = {
   ],
   activitiesNote:
     "Queste attività fanno parte della costruzione di un sistema coerente per lo sviluppo delle competenze tecniche. Il progetto procede per fasi — dai pilota allo scaling nazionale ed europeo.",
+  mapTitle: "La nostra portata",
+  mapLead:
+    "Sede a Żory — con accesso ai principali hub e collegamenti aerei nell'Europa centrale.",
   collabTitle: "Collaborazione",
   collabBody:
     "Collaboriamo con partner di settore, istituzioni e organizzazioni che lavorano sullo sviluppo degli standard di qualità e delle competenze.",
@@ -502,6 +514,9 @@ const nl: AboutContent = {
   ],
   activitiesNote:
     "Deze activiteiten maken deel uit van een samenhangend systeem voor de ontwikkeling van technische vaardigheden. Het project wordt gefaseerd uitgerold — van pilots tot nationale en Europese opschaling.",
+  mapTitle: "Ons bereik",
+  mapLead:
+    "Hoofdkantoor in Żory — met toegang tot belangrijke knooppunten en luchtverbindingen in Centraal-Europa.",
   collabTitle: "Samenwerking",
   collabBody:
     "We werken samen met branche­partners, instellingen en organisaties die zich richten op de ontwikkeling van kwaliteits- en competentiestandaarden.",
@@ -570,6 +585,9 @@ const uk: AboutContent = {
   ],
   activitiesNote:
     "Ці активності — частина побудови цілісної системи для розвитку технічних компетенцій. Проєкт розгортається поетапно — від пілотних впроваджень до національного й європейського масштабу.",
+  mapTitle: "Наша зона охоплення",
+  mapLead:
+    "Головний офіс у Жорах — з доступом до ключових хабів і авіаційних сполучень у Центральній Європі.",
   collabTitle: "Співпраця",
   collabBody:
     "Співпрацюємо з галузевими партнерами, інституціями та організаціями, що відповідають за розвиток стандартів якості та компетенцій.",
@@ -638,6 +656,9 @@ const ru: AboutContent = {
   ],
   activitiesNote:
     "Эти активности — часть построения целостной системы развития технических компетенций. Проект развёртывается поэтапно — от пилотов до национального и европейского масштаба.",
+  mapTitle: "Наша география",
+  mapLead:
+    "Головной офис в Жорах — с доступом к ключевым хабам и авиасообщению в Центральной Европе.",
   collabTitle: "Сотрудничество",
   collabBody:
     "Сотрудничаем с отраслевыми партнёрами, институциями и организациями, отвечающими за развитие стандартов качества и компетенций.",
