@@ -32,7 +32,7 @@ export default async function PobierzApp({
           <div className="grid gap-12 lg:grid-cols-2 items-center">
             <div>
               <Reveal>
-                <h1 className="text-[40px] md:text-[64px] leading-[0.95] font-bold tracking-tight">
+                <h1 className="text-[36px] md:text-[44px] lg:text-[52px] leading-[1.05] font-bold tracking-tight text-balance">
                   {t.h1}
                 </h1>
               </Reveal>
