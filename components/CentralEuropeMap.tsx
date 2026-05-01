@@ -376,15 +376,17 @@ export default function CentralEuropeMap({
   useEffect(() => setMounted(true), []);
 
   const hovLoc = LOCS.find((l) => l.id === hovered);
+  const isHqHovered = hovered === "hq";
 
   const tipPos = useMemo(() => {
-    if (!hovLoc) return { left: "0%", top: "0%" };
-    const [px, py] = xy(hovLoc.coords);
+    const coords = isHqHovered ? HQ : hovLoc?.coords;
+    if (!coords) return { left: "0%", top: "0%" };
+    const [px, py] = xy(coords);
     return {
       left: `${(px / W) * 100}%`,
       top: `${(py / H) * 100}%`,
     };
-  }, [hovLoc]);
+  }, [hovLoc, isHqHovered]);
 
   return (
     <div
@@ -442,7 +444,9 @@ export default function CentralEuropeMap({
         {/* Arcs from Gliwice (client-only to avoid hydration mismatch).
             Skip KTW/KRK — pinezki lotnisk są zbyt blisko HQ, łuki nachodziłyby na etykiety. */}
         {mounted &&
-          LOCS.filter((l) => l.id !== "ktw" && l.id !== "krk").map((loc, i) => (
+          LOCS.filter(
+            (l) => l.id !== "ktw" && l.id !== "krk" && l.id !== "warszawa"
+          ).map((loc, i) => (
             <PulseLine
               key={loc.id}
               d={arc(HQ, loc.coords, loc.curve)}
@@ -452,8 +456,20 @@ export default function CentralEuropeMap({
             />
           ))}
 
-        {/* HQ marker — Gliwice */}
-        <Marker coordinates={HQ}>
+        {/* HQ marker — Żory */}
+        <Marker
+          coordinates={HQ}
+          onMouseEnter={() => setHovered("hq")}
+          onMouseLeave={() => setHovered(null)}
+          onClick={() =>
+            setHovered((prev) => (prev === "hq" ? null : "hq"))
+          }
+          style={{
+            default: { cursor: "pointer" },
+            hover: { cursor: "pointer" },
+            pressed: {},
+          }}
+        >
           {!reduce && (
             <motion.circle
               r={4}
@@ -469,47 +485,23 @@ export default function CentralEuropeMap({
               }}
             />
           )}
+          <circle r={16} fill="transparent" />
           <circle r={5} fill="#000" />
           <circle r={1.8} fill="#fff" />
-          <line
-            x1={0}
-            y1={6}
-            x2={-2}
-            y2={36}
-            stroke="#000"
-            strokeWidth={0.6}
-            opacity={0.5}
-          />
           <text
-            x={-2}
-            y={44}
+            x={0}
+            y={14}
             fontFamily="inherit"
-            fontSize={8}
+            fontSize={7}
             fontWeight={800}
             fill="#000"
             textAnchor="middle"
             paintOrder="stroke"
             stroke="#fff"
-            strokeWidth={5}
+            strokeWidth={4}
             strokeLinejoin="round"
           >
             {t.hq}
-          </text>
-          <text
-            x={-2}
-            y={54}
-            fontFamily="inherit"
-            fontSize={5.5}
-            fontWeight={600}
-            fill="#4b4b4b"
-            textAnchor="middle"
-            letterSpacing="0.12em"
-            paintOrder="stroke"
-            stroke="#fff"
-            strokeWidth={5}
-            strokeLinejoin="round"
-          >
-            {t.hqKicker.toUpperCase()}
           </text>
         </Marker>
 
@@ -561,6 +553,22 @@ export default function CentralEuropeMap({
 
       {/* Tooltip on hover */}
       <AnimatePresence>
+        {isHqHovered && (
+          <motion.div
+            key="hq"
+            initial={{ opacity: 0, y: 6 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: 6 }}
+            transition={{ duration: 0.15 }}
+            className="pointer-events-none absolute z-10 -translate-x-1/2 -translate-y-full"
+            style={{ ...tipPos, marginTop: "-22px" }}
+          >
+            <div className="bg-black text-white rounded-xl px-4 py-3 shadow-floating whitespace-nowrap">
+              <p className="font-bold text-[13px]">{t.hq}</p>
+              <p className="text-white/70 text-[12px] mt-1">{t.hqKicker}</p>
+            </div>
+          </motion.div>
+        )}
         {hovLoc && (
           <motion.div
             key={hovLoc.id}
