@@ -39,11 +39,9 @@ export default function DocumentLayout({ lang, kicker, title, backLabel, notice,
             </p>
           </Reveal>
         )}
-        <Reveal delay={0.1}>
-          <div className="mt-12 prose-doc text-[15px] leading-relaxed text-[#1a1a1a]">
-            {children}
-          </div>
-        </Reveal>
+        <div className="mt-12 prose-doc text-[15px] leading-relaxed text-[#1a1a1a]">
+          {children}
+        </div>
       </div>
     </section>
   );
