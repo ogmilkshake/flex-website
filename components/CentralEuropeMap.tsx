@@ -471,24 +471,24 @@ export default function CentralEuropeMap({
           <circle r={5} fill="#000" />
           <circle r={1.8} fill="#fff" />
           <text
-            x={-12}
-            y={-10}
+            x={9}
+            y={-3}
             fontFamily="inherit"
-            fontSize={13}
+            fontSize={11}
             fontWeight={800}
             fill="#000"
-            textAnchor="end"
+            textAnchor="start"
           >
             {t.hq}
           </text>
           <text
-            x={-12}
-            y={-22}
+            x={9}
+            y={-14}
             fontFamily="inherit"
             fontSize={7}
             fontWeight={600}
             fill="#4b4b4b"
-            textAnchor="end"
+            textAnchor="start"
             letterSpacing="0.12em"
           >
             {t.hqKicker.toUpperCase()}
