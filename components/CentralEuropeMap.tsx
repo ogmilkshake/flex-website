@@ -23,7 +23,8 @@ const SCALE = 1800;
 const MAIN = new Set(["616", "276", "203", "703"]);
 
 /* ─── Locations ─── */
-const HQ: [number, number] = [18.6714, 50.2945];
+/* HQ: Training Center, Żory */
+const HQ: [number, number] = [18.7036, 49.987];
 
 interface Loc {
   id: string;
@@ -42,8 +43,8 @@ const LOCS: Loc[] = [
     id: "berlin",
     coords: [13.405, 52.52],
     type: "city",
-    dist: "520 km",
-    time: "~5 h",
+    dist: "595 km",
+    time: "~6 h",
     labelDx: -12,
     labelDy: -12,
     anchor: "end",
@@ -53,30 +54,19 @@ const LOCS: Loc[] = [
     id: "warszawa",
     coords: [21.0122, 52.2297],
     type: "city",
-    dist: "300 km",
-    time: "~3 h",
+    dist: "370 km",
+    time: "~3.5 h",
     labelDx: 12,
     labelDy: -12,
     anchor: "start",
     curve: 1,
   },
   {
-    id: "wroclaw",
-    coords: [17.0385, 51.1079],
-    type: "city",
-    dist: "200 km",
-    time: "~2 h",
-    labelDx: -12,
-    labelDy: -12,
-    anchor: "end",
-    curve: -0.8,
-  },
-  {
     id: "ktw",
     coords: [19.08, 50.4743],
     type: "airport",
-    dist: "30 km",
-    time: "~30 min",
+    dist: "55 km",
+    time: "~45 min",
     labelDx: 10,
     labelDy: 4,
     anchor: "start",
@@ -86,8 +76,8 @@ const LOCS: Loc[] = [
     id: "krk",
     coords: [19.7848, 50.0777],
     type: "airport",
-    dist: "100 km",
-    time: "~45 min",
+    dist: "90 km",
+    time: "~1 h",
     labelDx: 12,
     labelDy: 4,
     anchor: "start",
@@ -104,11 +94,23 @@ const LOCS: Loc[] = [
     anchor: "end",
     curve: -1,
   },
+  {
+    id: "bratyslawa",
+    coords: [17.1077, 48.1486],
+    type: "city",
+    dist: "290 km",
+    time: "~3 h",
+    labelDx: -12,
+    labelDy: 4,
+    anchor: "end",
+    curve: -0.8,
+  },
 ];
 
 /* ─── i18n ─── */
 type MapI18n = {
   hq: string;
+  hqKicker: string;
   names: Record<string, string>;
   subs: Record<string, string>;
   airport: string;
@@ -119,147 +121,156 @@ type MapI18n = {
 
 const i18n: Record<string, MapI18n> = {
   pl: {
-    hq: "GLIWICE",
+    hq: "ŻORY",
+    hqKicker: "Centrum szkoleń",
     names: {
       berlin: "Berlin",
       warszawa: "Warszawa",
-      wroclaw: "Wrocław",
       ktw: "Lotnisko Katowice",
       krk: "Lotnisko Kraków",
       praha: "Praga",
+      bratyslawa: "Bratysława",
     },
     subs: { ktw: "Pyrzowice", krk: "Balice" },
     airport: "Port lotniczy",
     city: "Miasto",
-    from: "od Gliwic",
+    from: "od Żor",
     travel: "Dojazd",
   },
   en: {
-    hq: "GLIWICE",
+    hq: "ŻORY",
+    hqKicker: "Training center",
     names: {
       berlin: "Berlin",
       warszawa: "Warsaw",
-      wroclaw: "Wrocław",
       ktw: "Katowice Airport",
       krk: "Kraków Airport",
       praha: "Prague",
+      bratyslawa: "Bratislava",
     },
     subs: { ktw: "Pyrzowice", krk: "Balice" },
     airport: "Airport",
     city: "City",
-    from: "from Gliwice",
+    from: "from Żory",
     travel: "Travel time",
   },
   de: {
-    hq: "GLIWICE",
+    hq: "ŻORY",
+    hqKicker: "Schulungszentrum",
     names: {
       berlin: "Berlin",
       warszawa: "Warschau",
-      wroclaw: "Breslau",
       ktw: "Flughafen Katowice",
       krk: "Flughafen Kraków",
       praha: "Prag",
+      bratyslawa: "Bratislava",
     },
     subs: { ktw: "Pyrzowice", krk: "Balice" },
     airport: "Flughafen",
     city: "Stadt",
-    from: "ab Gliwice",
+    from: "ab Żory",
     travel: "Fahrzeit",
   },
   uk: {
-    hq: "ҐЛІВІЦЕ",
+    hq: "ЖОРИ",
+    hqKicker: "Навчальний центр",
     names: {
       berlin: "Берлін",
       warszawa: "Варшава",
-      wroclaw: "Вроцлав",
       ktw: "Аеропорт Катовіце",
       krk: "Аеропорт Краків",
       praha: "Прага",
+      bratyslawa: "Братислава",
     },
     subs: { ktw: "Пижовіце", krk: "Баліце" },
     airport: "Аеропорт",
     city: "Місто",
-    from: "від Ґлівіце",
+    from: "від Жор",
     travel: "Час у дорозі",
   },
   fr: {
-    hq: "GLIWICE",
+    hq: "ŻORY",
+    hqKicker: "Centre de formation",
     names: {
       berlin: "Berlin",
       warszawa: "Varsovie",
-      wroclaw: "Wrocław",
       ktw: "Aéroport de Katowice",
       krk: "Aéroport de Cracovie",
       praha: "Prague",
+      bratyslawa: "Bratislava",
     },
     subs: { ktw: "Pyrzowice", krk: "Balice" },
     airport: "Aéroport",
     city: "Ville",
-    from: "de Gliwice",
+    from: "de Żory",
     travel: "Trajet",
   },
   es: {
-    hq: "GLIWICE",
+    hq: "ŻORY",
+    hqKicker: "Centro de formación",
     names: {
       berlin: "Berlín",
       warszawa: "Varsovia",
-      wroclaw: "Wrocław",
       ktw: "Aeropuerto Katowice",
       krk: "Aeropuerto Cracovia",
       praha: "Praga",
+      bratyslawa: "Bratislava",
     },
     subs: { ktw: "Pyrzowice", krk: "Balice" },
     airport: "Aeropuerto",
     city: "Ciudad",
-    from: "desde Gliwice",
+    from: "desde Żory",
     travel: "Trayecto",
   },
   it: {
-    hq: "GLIWICE",
+    hq: "ŻORY",
+    hqKicker: "Centro di formazione",
     names: {
       berlin: "Berlino",
       warszawa: "Varsavia",
-      wroclaw: "Wrocław",
       ktw: "Aeroporto Katowice",
       krk: "Aeroporto Cracovia",
       praha: "Praga",
+      bratyslawa: "Bratislava",
     },
     subs: { ktw: "Pyrzowice", krk: "Balice" },
     airport: "Aeroporto",
     city: "Città",
-    from: "da Gliwice",
+    from: "da Żory",
     travel: "Viaggio",
   },
   nl: {
-    hq: "GLIWICE",
+    hq: "ŻORY",
+    hqKicker: "Trainingscentrum",
     names: {
       berlin: "Berlijn",
       warszawa: "Warschau",
-      wroclaw: "Wrocław",
       ktw: "Luchthaven Katowice",
       krk: "Luchthaven Krakau",
       praha: "Praag",
+      bratyslawa: "Bratislava",
     },
     subs: { ktw: "Pyrzowice", krk: "Balice" },
     airport: "Luchthaven",
     city: "Stad",
-    from: "vanaf Gliwice",
+    from: "vanaf Żory",
     travel: "Reistijd",
   },
   ru: {
-    hq: "ГЛИВИЦЕ",
+    hq: "ЖОРЫ",
+    hqKicker: "Учебный центр",
     names: {
       berlin: "Берлин",
       warszawa: "Варшава",
-      wroclaw: "Вроцлав",
       ktw: "Аэропорт Катовице",
       krk: "Аэропорт Краков",
       praha: "Прага",
+      bratyslawa: "Братислава",
     },
     subs: { ktw: "Пыжовице", krk: "Балице" },
     airport: "Аэропорт",
     city: "Город",
-    from: "от Гливице",
+    from: "от Жор",
     travel: "Время в пути",
   },
 };
@@ -480,7 +491,7 @@ export default function CentralEuropeMap({
             textAnchor="end"
             letterSpacing="0.12em"
           >
-            HQ
+            {t.hqKicker.toUpperCase()}
           </text>
         </Marker>
 
