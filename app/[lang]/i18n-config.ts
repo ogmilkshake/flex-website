@@ -23,7 +23,7 @@ export const locales = [
 
 export type Locale = (typeof locales)[number];
 
-export const defaultLocale: Locale = "pl";
+export const defaultLocale: Locale = "en";
 
 export const localeLabels: Record<Locale, string> = {
   pl: "Polski",
