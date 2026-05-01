@@ -471,25 +471,33 @@ export default function CentralEuropeMap({
           <circle r={5} fill="#000" />
           <circle r={1.8} fill="#fff" />
           <text
-            x={9}
-            y={-3}
+            x={0}
+            y={-12}
             fontFamily="inherit"
             fontSize={11}
             fontWeight={800}
             fill="#000"
-            textAnchor="start"
+            textAnchor="middle"
+            paintOrder="stroke"
+            stroke="#fff"
+            strokeWidth={3}
+            strokeLinejoin="round"
           >
             {t.hq}
           </text>
           <text
-            x={9}
-            y={-14}
+            x={0}
+            y={-24}
             fontFamily="inherit"
             fontSize={7}
             fontWeight={600}
             fill="#4b4b4b"
-            textAnchor="start"
+            textAnchor="middle"
             letterSpacing="0.12em"
+            paintOrder="stroke"
+            stroke="#fff"
+            strokeWidth={3}
+            strokeLinejoin="round"
           >
             {t.hqKicker.toUpperCase()}
           </text>
