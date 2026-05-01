@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import Reveal from "@/components/Reveal";
-import PolandMap from "@/components/PolandMap";
+import CentralEuropeMap from "@/components/CentralEuropeMap";
 import { getDictionary, hasLocale } from "../dictionaries";
 import type { Locale } from "../i18n-config";
 
@@ -112,7 +112,7 @@ export default async function DaneFirmy({ params }: PageProps<"/[lang]/dane-firm
               </ul>
             </div>
             <div className="bg-[#f7f7f7] border border-black/10 rounded-3xl p-6 md:p-8 flex items-center justify-center">
-              <PolandMap className="w-full" />
+              <CentralEuropeMap className="w-full" lang={lang} />
             </div>
           </div>
         </Reveal>

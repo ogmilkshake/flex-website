@@ -67,10 +67,10 @@ const LOCS: Loc[] = [
     type: "airport",
     dist: "55 km",
     time: "~45 min",
-    labelDx: 10,
-    labelDy: 4,
+    labelDx: 8,
+    labelDy: -10,
     anchor: "start",
-    curve: 1.2,
+    curve: 0.5,
   },
   {
     id: "krk",
@@ -78,10 +78,10 @@ const LOCS: Loc[] = [
     type: "airport",
     dist: "90 km",
     time: "~1 h",
-    labelDx: 12,
-    labelDy: 4,
+    labelDx: 8,
+    labelDy: -10,
     anchor: "start",
-    curve: 1.2,
+    curve: 0.5,
   },
   {
     id: "praha",
@@ -348,11 +348,11 @@ function PulseLine({
           initial={{ strokeDashoffset: len + seg }}
           animate={{ strokeDashoffset: -seg }}
           transition={{
-            duration: 2.8,
+            duration: 3.2,
             repeat: Infinity,
             ease: "linear",
             delay,
-            repeatDelay: 0.8,
+            repeatDelay: 6,
           }}
         />
       )}
@@ -439,13 +439,14 @@ export default function CentralEuropeMap({
           }
         </Geographies>
 
-        {/* Arcs from Gliwice (client-only to avoid hydration mismatch) */}
+        {/* Arcs from Gliwice (client-only to avoid hydration mismatch).
+            Skip KTW/KRK — pinezki lotnisk są zbyt blisko HQ, łuki nachodziłyby na etykiety. */}
         {mounted &&
-          LOCS.map((loc, i) => (
+          LOCS.filter((l) => l.id !== "ktw" && l.id !== "krk").map((loc, i) => (
             <PulseLine
               key={loc.id}
               d={arc(HQ, loc.coords, loc.curve)}
-              delay={i * 0.6}
+              delay={i * 1.5}
               active={hovered === loc.id}
               reduce={reduce}
             />
@@ -472,31 +473,31 @@ export default function CentralEuropeMap({
           <circle r={1.8} fill="#fff" />
           <text
             x={0}
-            y={-12}
+            y={14}
             fontFamily="inherit"
-            fontSize={11}
+            fontSize={6.5}
             fontWeight={800}
             fill="#000"
             textAnchor="middle"
             paintOrder="stroke"
             stroke="#fff"
-            strokeWidth={3}
+            strokeWidth={5}
             strokeLinejoin="round"
           >
             {t.hq}
           </text>
           <text
             x={0}
-            y={-24}
+            y={22}
             fontFamily="inherit"
-            fontSize={7}
+            fontSize={4.5}
             fontWeight={600}
             fill="#4b4b4b"
             textAnchor="middle"
             letterSpacing="0.12em"
             paintOrder="stroke"
             stroke="#fff"
-            strokeWidth={3}
+            strokeWidth={5}
             strokeLinejoin="round"
           >
             {t.hqKicker.toUpperCase()}
@@ -533,10 +534,14 @@ export default function CentralEuropeMap({
                 dx={loc.labelDx}
                 dy={loc.labelDy}
                 fontFamily="inherit"
-                fontSize={10}
+                fontSize={6.5}
                 fontWeight={600}
                 fill="#000"
                 textAnchor={loc.anchor}
+                paintOrder="stroke"
+                stroke="#fff"
+                strokeWidth={5}
+                strokeLinejoin="round"
               >
                 {loc.type === "airport" ? `✈  ${name}` : name}
               </text>
