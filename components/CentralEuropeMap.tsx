@@ -59,7 +59,7 @@ const LOCS: Loc[] = [
     labelDx: 12,
     labelDy: -12,
     anchor: "start",
-    curve: 1,
+    curve: -1.2,
   },
   {
     id: "ktw",
@@ -105,6 +105,17 @@ const LOCS: Loc[] = [
     anchor: "end",
     curve: -0.8,
   },
+  {
+    id: "lwow",
+    coords: [24.0297, 49.8397],
+    type: "city",
+    dist: "580 km",
+    time: "~7 h",
+    labelDx: 12,
+    labelDy: 4,
+    anchor: "start",
+    curve: 1,
+  },
 ];
 
 /* ─── i18n ─── */
@@ -130,6 +141,7 @@ const i18n: Record<string, MapI18n> = {
       krk: "Lotnisko Kraków",
       praha: "Praga",
       bratyslawa: "Bratysława",
+      lwow: "Lwów",
     },
     subs: { ktw: "Pyrzowice", krk: "Balice" },
     airport: "Port lotniczy",
@@ -147,6 +159,7 @@ const i18n: Record<string, MapI18n> = {
       krk: "Kraków Airport",
       praha: "Prague",
       bratyslawa: "Bratislava",
+      lwow: "Lviv",
     },
     subs: { ktw: "Pyrzowice", krk: "Balice" },
     airport: "Airport",
@@ -164,6 +177,7 @@ const i18n: Record<string, MapI18n> = {
       krk: "Flughafen Kraków",
       praha: "Prag",
       bratyslawa: "Bratislava",
+      lwow: "Lwiw",
     },
     subs: { ktw: "Pyrzowice", krk: "Balice" },
     airport: "Flughafen",
@@ -181,6 +195,7 @@ const i18n: Record<string, MapI18n> = {
       krk: "Аеропорт Краків",
       praha: "Прага",
       bratyslawa: "Братислава",
+      lwow: "Львів",
     },
     subs: { ktw: "Пижовіце", krk: "Баліце" },
     airport: "Аеропорт",
@@ -198,6 +213,7 @@ const i18n: Record<string, MapI18n> = {
       krk: "Aéroport de Cracovie",
       praha: "Prague",
       bratyslawa: "Bratislava",
+      lwow: "Lviv",
     },
     subs: { ktw: "Pyrzowice", krk: "Balice" },
     airport: "Aéroport",
@@ -215,6 +231,7 @@ const i18n: Record<string, MapI18n> = {
       krk: "Aeropuerto Cracovia",
       praha: "Praga",
       bratyslawa: "Bratislava",
+      lwow: "Leópolis",
     },
     subs: { ktw: "Pyrzowice", krk: "Balice" },
     airport: "Aeropuerto",
@@ -232,6 +249,7 @@ const i18n: Record<string, MapI18n> = {
       krk: "Aeroporto Cracovia",
       praha: "Praga",
       bratyslawa: "Bratislava",
+      lwow: "Leopoli",
     },
     subs: { ktw: "Pyrzowice", krk: "Balice" },
     airport: "Aeroporto",
@@ -249,6 +267,7 @@ const i18n: Record<string, MapI18n> = {
       krk: "Luchthaven Krakau",
       praha: "Praag",
       bratyslawa: "Bratislava",
+      lwow: "Lviv",
     },
     subs: { ktw: "Pyrzowice", krk: "Balice" },
     airport: "Luchthaven",
@@ -266,6 +285,7 @@ const i18n: Record<string, MapI18n> = {
       krk: "Аэропорт Краков",
       praha: "Прага",
       bratyslawa: "Братислава",
+      lwow: "Львов",
     },
     subs: { ktw: "Пыжовице", krk: "Балице" },
     airport: "Аэропорт",
@@ -444,9 +464,8 @@ export default function CentralEuropeMap({
         {/* Arcs from Żory (client-only to avoid hydration mismatch).
             Skip KTW/KRK — pinezki lotnisk są zbyt blisko HQ, łuki nachodziłyby na etykiety. */}
         {mounted &&
-          LOCS.filter(
-            (l) => l.id !== "ktw" && l.id !== "krk" && l.id !== "warszawa"
-          ).map((loc, i) => (
+          LOCS.filter((l) => l.id !== "ktw" && l.id !== "krk").map(
+            (loc, i) => (
             <PulseLine
               key={loc.id}
               d={arc(HQ, loc.coords, loc.curve)}
