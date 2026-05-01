@@ -15,7 +15,7 @@
   "metadata": {
     "siteTitle": "FlexWelder Passport — Dijital Kaynakçı Pasaportu",
     "siteTitleTemplate": "%s | FlexWelder Passport",
-    "siteDescription": "Avrupa'nın ilk dijital kaynakçı pasaportu. Sertifikalarını yönet, portföyünü oluştur ve niteliklerini tek tıkla paylaş.",
+    "siteDescription": "Dünyanın ilk dijital kaynakçı pasaportu. Sertifikalarını yönet, portföyünü oluştur ve niteliklerini tek tıkla paylaş.",
     "aboutTitle": "Uygulama hakkında",
     "downloadTitle": "Uygulamayı indir",
     "faqTitle": "Sıkça sorulan sorular (SSS)",
@@ -37,7 +37,7 @@
     "languageAria": "Dil seç"
   },
   "footer": {
-    "tagline": "Avrupa'nın ilk dijital kaynakçı pasaportu. Tüm niteliklerin tek bir uygulamada.",
+    "tagline": "Dünyanın ilk dijital kaynakçı pasaportu. Tüm niteliklerin tek bir uygulamada.",
     "navTitle": "Gezinme",
     "downloadTitle": "Uygulamayı indir",
     "home": "Ana sayfa",
@@ -53,7 +53,7 @@
   },
   "home": {
     "kicker": "Dijital kaynakçı pasaportu",
-    "h1Line1": "Avrupa'nın ilk",
+    "h1Line1": "Dünyanın ilk",
     "h1Line2": "dijital",
     "h1Line3": "kaynakçı pasaportu",
     "intro": "Sertifikalarını yönet, profesyonel bir portföy oluştur ve niteliklerini tek tıkla paylaş. Her şey tek bir ücretsiz mobil uygulamada.",
@@ -105,7 +105,7 @@
   },
   "about": {
     "kicker": "Kaynak sektöründe dijital devrim",
-    "h1Line1": "Avrupa'nın ilk",
+    "h1Line1": "Dünyanın ilk",
     "h1Line2": "dijital",
     "h1Line3": "kaynakçı pasaportu",
     "intro": "Sertifikalarını yönet, profesyonel bir portföy oluştur ve işinin kalitesini tek bir yerde göster.",

@@ -15,7 +15,7 @@
   "metadata": {
     "siteTitle": "FlexWelder Passport — Pasaporte digital del soldador",
     "siteTitleTemplate": "%s | FlexWelder Passport",
-    "siteDescription": "El primer pasaporte digital del soldador en Europa. Gestiona tus certificados, construye tu portfolio y comparte tus cualificaciones con un solo clic.",
+    "siteDescription": "El primer pasaporte digital del soldador del mundo. Gestiona tus certificados, construye tu portfolio y comparte tus cualificaciones con un solo clic.",
     "aboutTitle": "Sobre la app",
     "downloadTitle": "Descargar la aplicación",
     "faqTitle": "Preguntas frecuentes (FAQ)",
@@ -37,7 +37,7 @@
     "languageAria": "Elegir idioma"
   },
   "footer": {
-    "tagline": "El primer pasaporte digital del soldador en Europa. Todas tus cualificaciones en una sola aplicación.",
+    "tagline": "El primer pasaporte digital del soldador del mundo. Todas tus cualificaciones en una sola aplicación.",
     "navTitle": "Navegación",
     "downloadTitle": "Descargar la aplicación",
     "home": "Inicio",
@@ -55,7 +55,7 @@
     "kicker": "Pasaporte digital del soldador",
     "h1Line1": "El primer",
     "h1Line2": "pasaporte digital",
-    "h1Line3": "del soldador en Europa",
+    "h1Line3": "del soldador del mundo",
     "intro": "Gestiona tus certificados, construye un portfolio profesional y comparte tus cualificaciones con un solo clic. Todo en una aplicación móvil gratuita.",
     "featuresHeading": "Gestión moderna de las cualificaciones del soldador",
     "featuresIntro": "FlexWelder Passport es una aplicación móvil gratuita que organiza tus certificados, experiencia y portfolio en un único lugar. Con tu perfil digital tienes tus cualificaciones siempre a mano y puedes compartirlas con un empleador en segundos.",
@@ -107,7 +107,7 @@
     "kicker": "Una revolución digital en la soldadura",
     "h1Line1": "El primer",
     "h1Line2": "pasaporte digital",
-    "h1Line3": "del soldador en Europa",
+    "h1Line3": "del soldador del mundo",
     "intro": "Gestiona tus certificados, construye un portfolio profesional y muestra la calidad de tu trabajo en un solo lugar.",
     "techHeading": "Tecnología que pone orden en el sector de la soldadura",
     "techIntro": "FlexWelder Passport automatiza la verificación de cualificaciones, agiliza la selección de personal y refuerza la imagen profesional de los soldadores.",

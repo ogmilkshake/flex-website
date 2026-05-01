@@ -15,7 +15,7 @@
   "metadata": {
     "siteTitle": "FlexWelder Passport — Digital Welder Passport",
     "siteTitleTemplate": "%s | FlexWelder Passport",
-    "siteDescription": "Europe's first digital welder passport. Manage your certificates, build your portfolio and share your qualifications with a single click.",
+    "siteDescription": "World's first digital welder passport. Manage your certificates, build your portfolio and share your qualifications with a single click.",
     "aboutTitle": "About the app",
     "downloadTitle": "Download the app",
     "faqTitle": "Frequently asked questions (FAQ)",
@@ -37,7 +37,7 @@
     "languageAria": "Choose language"
   },
   "footer": {
-    "tagline": "Europe's first digital welder passport. All your qualifications in a single app.",
+    "tagline": "World's first digital welder passport. All your qualifications in a single app.",
     "navTitle": "Navigation",
     "downloadTitle": "Download the app",
     "home": "Home",
@@ -53,7 +53,7 @@
   },
   "home": {
     "kicker": "Digital welder passport",
-    "h1Line1": "Europe's First",
+    "h1Line1": "World's First",
     "h1Line2": "Digital Welder",
     "h1Line3": "Passport",
     "intro": "Manage your certificates, build a professional portfolio and share your qualifications with a single click. All in one free mobile app.",
@@ -105,7 +105,7 @@
   },
   "about": {
     "kicker": "A digital revolution in the welding industry",
-    "h1Line1": "Europe's First",
+    "h1Line1": "World's First",
     "h1Line2": "Digital Welder",
     "h1Line3": "Passport",
     "intro": "Manage your certificates, build a professional portfolio and showcase the quality of your work in one place.",

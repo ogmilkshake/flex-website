@@ -15,7 +15,7 @@
   "metadata": {
     "siteTitle": "FlexWelder Passport — Digitális hegesztői útlevél",
     "siteTitleTemplate": "%s | FlexWelder Passport",
-    "siteDescription": "Európa első digitális hegesztői útlevele. Kezeld a tanúsítványaidat, építs portfóliót és oszd meg képesítéseidet egyetlen kattintással.",
+    "siteDescription": "A világ első digitális hegesztői útlevele. Kezeld a tanúsítványaidat, építs portfóliót és oszd meg képesítéseidet egyetlen kattintással.",
     "aboutTitle": "Az alkalmazásról",
     "downloadTitle": "Alkalmazás letöltése",
     "faqTitle": "Gyakori kérdések (GYIK)",
@@ -37,7 +37,7 @@
     "languageAria": "Nyelv kiválasztása"
   },
   "footer": {
-    "tagline": "Európa első digitális hegesztői útlevele. Minden képesítés egy alkalmazásban.",
+    "tagline": "A világ első digitális hegesztői útlevele. Minden képesítés egy alkalmazásban.",
     "navTitle": "Navigáció",
     "downloadTitle": "Alkalmazás letöltése",
     "home": "Főoldal",
@@ -53,7 +53,7 @@
   },
   "home": {
     "kicker": "Digitális hegesztői útlevél",
-    "h1Line1": "Európa első",
+    "h1Line1": "A világ első",
     "h1Line2": "digitális",
     "h1Line3": "hegesztői útlevele",
     "intro": "Kezeld a tanúsítványaidat, építs profi portfóliót és oszd meg képesítéseidet egyetlen kattintással. Minden egyetlen ingyenes mobilalkalmazásban.",
@@ -105,7 +105,7 @@
   },
   "about": {
     "kicker": "Digitális forradalom a hegesztőiparban",
-    "h1Line1": "Európa első",
+    "h1Line1": "A világ első",
     "h1Line2": "digitális",
     "h1Line3": "hegesztői útlevele",
     "intro": "Kezeld a tanúsítványaidat, építs profi portfóliót és mutasd meg munkád minőségét egyetlen helyen.",

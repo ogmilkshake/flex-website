@@ -15,7 +15,7 @@
   "metadata": {
     "siteTitle": "FlexWelder Passport — Cyfrowy Paszport Spawacza",
     "siteTitleTemplate": "%s | FlexWelder Passport",
-    "siteDescription": "Pierwszy w Europie cyfrowy paszport spawacza. Zarządzaj certyfikatami, buduj portfolio i udostępniaj kwalifikacje jednym kliknięciem.",
+    "siteDescription": "Pierwszy na świecie cyfrowy paszport spawacza. Zarządzaj certyfikatami, buduj portfolio i udostępniaj kwalifikacje jednym kliknięciem.",
     "aboutTitle": "O aplikacji",
     "downloadTitle": "Pobierz aplikację",
     "faqTitle": "Najczęstsze pytania (FAQ)",
@@ -37,7 +37,7 @@
     "languageAria": "Wybierz język"
   },
   "footer": {
-    "tagline": "Pierwszy w Europie cyfrowy paszport spawacza. Wszystkie kwalifikacje w jednej aplikacji.",
+    "tagline": "Pierwszy na świecie cyfrowy paszport spawacza. Wszystkie kwalifikacje w jednej aplikacji.",
     "navTitle": "Nawigacja",
     "downloadTitle": "Pobierz aplikację",
     "home": "Strona główna",
@@ -53,7 +53,7 @@
   },
   "home": {
     "kicker": "Cyfrowy paszport spawacza",
-    "h1Line1": "Pierwszy w Europie",
+    "h1Line1": "Pierwszy na świecie",
     "h1Line2": "Cyfrowy Paszport",
     "h1Line3": "Spawacza",
     "intro": "Zarządzaj certyfikatami, buduj profesjonalne portfolio i udostępniaj swoje kwalifikacje jednym kliknięciem. Wszystko w jednej bezpłatnej aplikacji mobilnej.",
@@ -105,7 +105,7 @@
   },
   "about": {
     "kicker": "Cyfrowa rewolucja w branży spawalniczej",
-    "h1Line1": "Pierwszy w Europie",
+    "h1Line1": "Pierwszy na świecie",
     "h1Line2": "Cyfrowy Paszport",
     "h1Line3": "Spawacza",
     "intro": "Zarządzaj certyfikatami, buduj profesjonalne portfolio i pokaż jakość swojej pracy w jednym miejscu.",

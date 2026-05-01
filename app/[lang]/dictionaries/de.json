@@ -15,7 +15,7 @@
   "metadata": {
     "siteTitle": "FlexWelder Passport — Digitaler Schweißerpass",
     "siteTitleTemplate": "%s | FlexWelder Passport",
-    "siteDescription": "Europas erster digitaler Schweißerpass. Verwalte deine Zertifikate, baue dein Portfolio auf und teile deine Qualifikationen mit einem Klick.",
+    "siteDescription": "Weltweit erster digitaler Schweißerpass. Verwalte deine Zertifikate, baue dein Portfolio auf und teile deine Qualifikationen mit einem Klick.",
     "aboutTitle": "Über die App",
     "downloadTitle": "App herunterladen",
     "faqTitle": "Häufig gestellte Fragen (FAQ)",
@@ -37,7 +37,7 @@
     "languageAria": "Sprache wählen"
   },
   "footer": {
-    "tagline": "Europas erster digitaler Schweißerpass. Alle Qualifikationen in einer App.",
+    "tagline": "Weltweit erster digitaler Schweißerpass. Alle Qualifikationen in einer App.",
     "navTitle": "Navigation",
     "downloadTitle": "App herunterladen",
     "home": "Startseite",
@@ -53,7 +53,7 @@
   },
   "home": {
     "kicker": "Digitaler Schweißerpass",
-    "h1Line1": "Europas erster",
+    "h1Line1": "Weltweit erster",
     "h1Line2": "digitaler",
     "h1Line3": "Schweißerpass",
     "intro": "Verwalte deine Zertifikate, baue ein professionelles Portfolio auf und teile deine Qualifikationen mit einem Klick. Alles in einer kostenlosen mobilen App.",
@@ -105,7 +105,7 @@
   },
   "about": {
     "kicker": "Eine digitale Revolution in der Schweißbranche",
-    "h1Line1": "Europas erster",
+    "h1Line1": "Weltweit erster",
     "h1Line2": "digitaler",
     "h1Line3": "Schweißerpass",
     "intro": "Verwalte deine Zertifikate, baue ein professionelles Portfolio auf und zeige die Qualität deiner Arbeit an einem Ort.",

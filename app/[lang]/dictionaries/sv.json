@@ -15,7 +15,7 @@
   "metadata": {
     "siteTitle": "FlexWelder Passport — Digitalt svetsarpass",
     "siteTitleTemplate": "%s | FlexWelder Passport",
-    "siteDescription": "Europas första digitala svetsarpass. Hantera dina certifikat, bygg en portfölj och dela dina kvalifikationer med ett klick.",
+    "siteDescription": "Världens första digitala svetsarpass. Hantera dina certifikat, bygg en portfölj och dela dina kvalifikationer med ett klick.",
     "aboutTitle": "Om appen",
     "downloadTitle": "Ladda ner appen",
     "faqTitle": "Vanliga frågor (FAQ)",
@@ -37,7 +37,7 @@
     "languageAria": "Välj språk"
   },
   "footer": {
-    "tagline": "Europas första digitala svetsarpass. Alla kvalifikationer i en app.",
+    "tagline": "Världens första digitala svetsarpass. Alla kvalifikationer i en app.",
     "navTitle": "Navigering",
     "downloadTitle": "Ladda ner appen",
     "home": "Hem",
@@ -53,7 +53,7 @@
   },
   "home": {
     "kicker": "Digitalt svetsarpass",
-    "h1Line1": "Europas första",
+    "h1Line1": "Världens första",
     "h1Line2": "digitala",
     "h1Line3": "svetsarpass",
     "intro": "Hantera dina certifikat, bygg en professionell portfölj och dela dina kvalifikationer med ett klick. Allt i en gratis mobilapp.",
@@ -105,7 +105,7 @@
   },
   "about": {
     "kicker": "En digital revolution inom svetsbranschen",
-    "h1Line1": "Europas första",
+    "h1Line1": "Världens första",
     "h1Line2": "digitala",
     "h1Line3": "svetsarpass",
     "intro": "Hantera dina certifikat, bygg en professionell portfölj och visa kvaliteten på ditt arbete på ett ställe.",

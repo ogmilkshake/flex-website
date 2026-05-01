@@ -15,7 +15,7 @@
   "metadata": {
     "siteTitle": "FlexWelder Passport — 数字焊工护照",
     "siteTitleTemplate": "%s | FlexWelder Passport",
-    "siteDescription": "欧洲首个数字焊工护照。一键管理证书、构建作品集并分享你的资格。",
+    "siteDescription": "全球首个数字焊工护照。一键管理证书、构建作品集并分享你的资格。",
     "aboutTitle": "关于应用",
     "downloadTitle": "下载应用",
     "faqTitle": "常见问题（FAQ）",
@@ -37,7 +37,7 @@
     "languageAria": "选择语言"
   },
   "footer": {
-    "tagline": "欧洲首个数字焊工护照。把所有资格集中到一个应用中。",
+    "tagline": "全球首个数字焊工护照。把所有资格集中到一个应用中。",
     "navTitle": "导航",
     "downloadTitle": "下载应用",
     "home": "首页",
@@ -53,7 +53,7 @@
   },
   "home": {
     "kicker": "数字焊工护照",
-    "h1Line1": "欧洲首个",
+    "h1Line1": "全球首个",
     "h1Line2": "数字焊工",
     "h1Line3": "护照",
     "intro": "管理证书、打造专业作品集，并一键分享资格。一切都在一款免费的移动应用中。",
@@ -105,7 +105,7 @@
   },
   "about": {
     "kicker": "焊接行业的数字革命",
-    "h1Line1": "欧洲首个",
+    "h1Line1": "全球首个",
     "h1Line2": "数字焊工",
     "h1Line3": "护照",
     "intro": "管理证书、打造专业作品集，并在同一个地方展示你的工作质量。",
