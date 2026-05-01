@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 import AppStoreButtons from "@/components/AppStoreButtons";
 import Reveal from "@/components/Reveal";
 import { getDictionary, hasLocale } from "../dictionaries";
-import { screenSrc } from "@/lib/screens-locale";
+import { screenSrc, screensGroup } from "@/lib/screens-locale";
 
 export async function generateMetadata({
   params,
@@ -54,27 +54,41 @@ export default async function PobierzApp({
             </div>
 
             <Reveal delay={0.2}>
-              <div className="relative grid grid-cols-2 gap-4 md:gap-6 max-w-md mx-auto lg:mx-0">
-                <div className="relative aspect-[472/1024] rounded-[2rem] overflow-hidden shadow-medium translate-y-6">
-                  <Image
-                    src={screenSrc(lang, "portfolio-1.png")}
-                    alt={t.screenAlts.portfolio}
-                    fill
-                    sizes="(max-width: 768px) 45vw, 220px"
-                    className="object-cover"
-                  />
+              {screensGroup(lang) === "pl" ? (
+                <div className="relative grid grid-cols-2 gap-4 md:gap-6 max-w-md mx-auto lg:mx-0">
+                  <div className="relative aspect-[472/1024] rounded-[2rem] overflow-hidden shadow-medium translate-y-6">
+                    <Image
+                      src={screenSrc(lang, "portfolio-1.png")}
+                      alt={t.screenAlts.portfolio}
+                      fill
+                      sizes="(max-width: 768px) 45vw, 220px"
+                      className="object-cover"
+                    />
+                  </div>
+                  <div className="relative aspect-[472/1024] rounded-[2rem] overflow-hidden shadow-medium">
+                    <Image
+                      src={screenSrc(lang, "cert-1.png")}
+                      alt={t.screenAlts.cert}
+                      fill
+                      sizes="(max-width: 768px) 45vw, 220px"
+                      className="object-cover"
+                      priority
+                    />
+                  </div>
                 </div>
-                <div className="relative aspect-[472/1024] rounded-[2rem] overflow-hidden shadow-medium">
+              ) : (
+                <div className="relative max-w-md mx-auto lg:mx-0">
                   <Image
-                    src={screenSrc(lang, "cert-1.png")}
-                    alt={t.screenAlts.cert}
-                    fill
-                    sizes="(max-width: 768px) 45vw, 220px"
-                    className="object-cover"
+                    src={screenSrc(lang, "download-hero.png")}
+                    alt={`${t.screenAlts.portfolio} / ${t.screenAlts.cert}`}
+                    width={1200}
+                    height={1000}
+                    sizes="(max-width: 768px) 90vw, 480px"
+                    className="w-full h-auto"
                     priority
                   />
                 </div>
-              </div>
+              )}
             </Reveal>
           </div>
         </div>
