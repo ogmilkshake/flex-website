@@ -471,11 +471,20 @@ export default function CentralEuropeMap({
           )}
           <circle r={5} fill="#000" />
           <circle r={1.8} fill="#fff" />
+          <line
+            x1={0}
+            y1={6}
+            x2={-2}
+            y2={36}
+            stroke="#000"
+            strokeWidth={0.6}
+            opacity={0.5}
+          />
           <text
-            x={0}
-            y={14}
+            x={-2}
+            y={44}
             fontFamily="inherit"
-            fontSize={6.5}
+            fontSize={8}
             fontWeight={800}
             fill="#000"
             textAnchor="middle"
@@ -487,10 +496,10 @@ export default function CentralEuropeMap({
             {t.hq}
           </text>
           <text
-            x={0}
-            y={22}
+            x={-2}
+            y={54}
             fontFamily="inherit"
-            fontSize={4.5}
+            fontSize={5.5}
             fontWeight={600}
             fill="#4b4b4b"
             textAnchor="middle"
