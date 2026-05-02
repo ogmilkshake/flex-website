@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import FaqAccordion from "@/components/FaqAccordion";
 import Reveal from "@/components/Reveal";
 import { getDictionary, hasLocale } from "../dictionaries";
+import type { FaqGroup } from "@/components/FaqAccordion";
 
 export async function generateMetadata({
   params,
@@ -13,6 +14,30 @@ export async function generateMetadata({
   return { title: dict.metadata.faqTitle };
 }
 
+function stripHtml(s: string): string {
+  return s.replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
+}
+
+function FaqJsonLd({ groups }: { groups: FaqGroup[] }) {
+  const data = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: groups.flatMap((g) =>
+      g.items.map((it) => ({
+        "@type": "Question",
+        name: it.q,
+        acceptedAnswer: { "@type": "Answer", text: stripHtml(it.a) },
+      })),
+    ),
+  };
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }}
+    />
+  );
+}
+
 export default async function Faq({ params }: PageProps<"/[lang]/faq">) {
   const { lang } = await params;
   if (!hasLocale(lang)) notFound();
@@ -21,6 +46,7 @@ export default async function Faq({ params }: PageProps<"/[lang]/faq">) {
 
   return (
     <section>
+      <FaqJsonLd groups={t.groups} />
       <div className="mx-auto max-w-7xl px-6 pt-20 pb-24 md:pt-32 md:pb-32">
         <Reveal>
           <p className="text-xs uppercase tracking-[0.2em] text-[#4b4b4b] mb-6">
