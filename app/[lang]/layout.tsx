@@ -5,7 +5,9 @@ import "../globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { getDictionary, hasLocale } from "./dictionaries";
-import { locales, rtlLocales, type Locale } from "./i18n-config";
+import { locales, defaultLocale, rtlLocales, type Locale } from "./i18n-config";
+
+const SITE_URL = "https://flexwelder.com";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -24,14 +26,100 @@ export async function generateMetadata({
   const { lang } = await params;
   if (!hasLocale(lang)) return {};
   const dict = await getDictionary(lang as Locale);
+
+  const languages = Object.fromEntries(
+    locales.map((l) => [l, `/${l}`]),
+  );
+  languages["x-default"] = `/${defaultLocale}`;
+
   return {
     title: {
       default: dict.metadata.siteTitle,
       template: dict.metadata.siteTitleTemplate,
     },
     description: dict.metadata.siteDescription,
-    metadataBase: new URL("https://flexwelder.com"),
+    metadataBase: new URL(SITE_URL),
+    alternates: {
+      canonical: `/${lang}`,
+      languages,
+    },
+    openGraph: {
+      type: "website",
+      siteName: "FlexWelder Passport",
+      title: dict.metadata.siteTitle,
+      description: dict.metadata.siteDescription,
+      url: `${SITE_URL}/${lang}`,
+      locale: lang.replace("-", "_"),
+      images: [
+        {
+          url: "/opengraph-image",
+          width: 1200,
+          height: 630,
+          alt: "FlexWelder Passport",
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: dict.metadata.siteTitle,
+      description: dict.metadata.siteDescription,
+      images: ["/opengraph-image"],
+    },
+    icons: {
+      icon: "/favicon.ico",
+    },
   };
+}
+
+function OrganizationJsonLd({ lang }: { lang: Locale }) {
+  const data = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": `${SITE_URL}/#organization`,
+        name: "FlexWelder Hub Sp. z o.o.",
+        alternateName: "FlexWelder",
+        url: SITE_URL,
+        logo: `${SITE_URL}/logo/flexwelder.avif`,
+        sameAs: ["https://heatup.pro", "https://cwi.flexwelder.com"],
+      },
+      {
+        "@type": "LocalBusiness",
+        "@id": `${SITE_URL}/#localbusiness`,
+        name: "FlexWelder Hub Sp. z o.o.",
+        url: SITE_URL,
+        image: `${SITE_URL}/logo/flexwelder.avif`,
+        address: {
+          "@type": "PostalAddress",
+          streetAddress: "ul. Bojkowska 35A",
+          postalCode: "44-100",
+          addressLocality: "Gliwice",
+          addressCountry: "PL",
+        },
+        geo: {
+          "@type": "GeoCoordinates",
+          latitude: 50.2945,
+          longitude: 18.6714,
+        },
+        areaServed: ["PL", "DE", "CZ", "SK", "UA", "EU"],
+      },
+      {
+        "@type": "WebSite",
+        "@id": `${SITE_URL}/#website`,
+        url: SITE_URL,
+        name: "FlexWelder Passport",
+        inLanguage: lang,
+        publisher: { "@id": `${SITE_URL}/#organization` },
+      },
+    ],
+  };
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }}
+    />
+  );
 }
 
 export default async function LangLayout({
@@ -50,6 +138,7 @@ export default async function LangLayout({
       className={`${inter.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col font-sans">
+        <OrganizationJsonLd lang={lang} />
         <Navbar lang={lang} dict={dict} />
         <main className="flex-1">{children}</main>
         <Footer lang={lang} dict={dict} />
