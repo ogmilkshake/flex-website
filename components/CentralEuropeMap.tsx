@@ -428,7 +428,7 @@ export default function CentralEuropeMap({
               <Geography
                 key={geo.rsmKey}
                 geography={geo}
-                fill={MAIN.has(geo.id) ? "#ffffff" : "#f7f7f7"}
+                fill="#ffffff"
                 stroke="none"
                 style={{
                   default: { outline: "none" },
@@ -448,8 +448,8 @@ export default function CentralEuropeMap({
                 key={`b-${geo.rsmKey}`}
                 geography={geo}
                 fill="none"
-                stroke={MAIN.has(geo.id) ? "#000000" : "#aaaaaa"}
-                strokeWidth={MAIN.has(geo.id) ? 0.8 : 0.4}
+                stroke="#000000"
+                strokeWidth={MAIN.has(geo.id) ? 0.8 : 0.5}
                 strokeLinejoin="round"
                 style={{
                   default: { outline: "none" },
