@@ -90,7 +90,7 @@ const pl: AboutContent = {
     "Działania te są częścią budowy spójnego systemu wspierającego rozwój kompetencji w branży technicznej. Projekt rozwijany jest etapowo — od wdrożeń pilotażowych po skalowanie na poziomie krajowym i europejskim.",
   mapTitle: "Nasz zasięg",
   mapLead:
-    "Siedziba w Gliwicach — z dostępem do kluczowych ośrodków i połączeń lotniczych w Europie Środkowej.",
+    "Nasze Centrum Szkoleniowe w Żorach — z dostępem do kluczowych ośrodków i połączeń lotniczych w Europie Środkowej.",
   collabTitle: "Współpraca",
   collabBody:
     "Współpracujemy z partnerami branżowymi, instytucjami oraz organizacjami odpowiedzialnymi za rozwój standardów jakości i kompetencji.",
@@ -161,7 +161,7 @@ const en: AboutContent = {
     "These activities are part of building a coherent system that supports the development of skills in the technical industry. The project is rolled out in stages — from pilot deployments to national and European scaling.",
   mapTitle: "Our reach",
   mapLead:
-    "Headquartered in Gliwice — with access to key hubs and air connections across Central Europe.",
+    "Our Training Center in Żory — with access to key hubs and air connections across Central Europe.",
   collabTitle: "Collaboration",
   collabBody:
     "We work with industry partners, institutions and organisations responsible for developing quality and competency standards.",
@@ -232,7 +232,7 @@ const de: AboutContent = {
     "Diese Aktivitäten sind Teil des Aufbaus eines kohärenten Systems zur Förderung der Kompetenzentwicklung in der technischen Branche. Das Projekt wird stufenweise umgesetzt — von Pilotprojekten bis zur Skalierung auf nationaler und europäischer Ebene.",
   mapTitle: "Unsere Reichweite",
   mapLead:
-    "Hauptsitz in Gliwice — mit Zugang zu wichtigen Drehkreuzen und Flugverbindungen in Mitteleuropa.",
+    "Unser Schulungszentrum in Żory — mit Zugang zu wichtigen Drehkreuzen und Flugverbindungen in Mitteleuropa.",
   collabTitle: "Zusammenarbeit",
   collabBody:
     "Wir arbeiten mit Branchen­partnern, Institutionen und Organisationen zusammen, die für die Entwicklung von Qualitäts- und Kompetenzstandards verantwortlich sind.",
@@ -303,7 +303,7 @@ const fr: AboutContent = {
     "Ces actions s'inscrivent dans la construction d'un système cohérent soutenant le développement des compétences techniques. Le projet est déployé par étapes — du pilote à l'échelle nationale et européenne.",
   mapTitle: "Notre rayonnement",
   mapLead:
-    "Siège à Gliwice — avec accès aux principaux pôles et liaisons aériennes en Europe centrale.",
+    "Notre centre de formation à Żory — avec accès aux principaux pôles et liaisons aériennes en Europe centrale.",
   collabTitle: "Coopération",
   collabBody:
     "Nous coopérons avec des partenaires du secteur, des institutions et des organisations chargées de l'évolution des standards de qualité et de compétences.",
@@ -374,7 +374,7 @@ const es: AboutContent = {
     "Estas acciones forman parte de la construcción de un sistema coherente que apoye el desarrollo de competencias técnicas. El proyecto se despliega por fases — desde pilotos hasta el escalado nacional y europeo.",
   mapTitle: "Nuestro alcance",
   mapLead:
-    "Sede en Gliwice — con acceso a los principales centros y conexiones aéreas en Europa Central.",
+    "Nuestro centro de formación en Żory — con acceso a los principales centros y conexiones aéreas en Europa Central.",
   collabTitle: "Cooperación",
   collabBody:
     "Cooperamos con socios del sector, instituciones y organizaciones responsables del desarrollo de los estándares de calidad y competencias.",
@@ -445,7 +445,7 @@ const it: AboutContent = {
     "Queste attività fanno parte della costruzione di un sistema coerente per lo sviluppo delle competenze tecniche. Il progetto procede per fasi — dai pilota allo scaling nazionale ed europeo.",
   mapTitle: "La nostra portata",
   mapLead:
-    "Sede a Gliwice — con accesso ai principali hub e collegamenti aerei nell'Europa centrale.",
+    "Il nostro centro di formazione a Żory — con accesso ai principali hub e collegamenti aerei nell'Europa centrale.",
   collabTitle: "Collaborazione",
   collabBody:
     "Collaboriamo con partner di settore, istituzioni e organizzazioni che lavorano sullo sviluppo degli standard di qualità e delle competenze.",
@@ -516,7 +516,7 @@ const nl: AboutContent = {
     "Deze activiteiten maken deel uit van een samenhangend systeem voor de ontwikkeling van technische vaardigheden. Het project wordt gefaseerd uitgerold — van pilots tot nationale en Europese opschaling.",
   mapTitle: "Ons bereik",
   mapLead:
-    "Hoofdkantoor in Gliwice — met toegang tot belangrijke knooppunten en luchtverbindingen in Centraal-Europa.",
+    "Ons opleidingscentrum in Żory — met toegang tot belangrijke knooppunten en luchtverbindingen in Centraal-Europa.",
   collabTitle: "Samenwerking",
   collabBody:
     "We werken samen met branche­partners, instellingen en organisaties die zich richten op de ontwikkeling van kwaliteits- en competentiestandaarden.",
@@ -587,7 +587,7 @@ const uk: AboutContent = {
     "Ці активності — частина побудови цілісної системи для розвитку технічних компетенцій. Проєкт розгортається поетапно — від пілотних впроваджень до національного й європейського масштабу.",
   mapTitle: "Наша зона охоплення",
   mapLead:
-    "Головний офіс у Глівіце — з доступом до ключових хабів і авіаційних сполучень у Центральній Європі.",
+    "Наш навчальний центр у Жорах — з доступом до ключових хабів і авіаційних сполучень у Центральній Європі.",
   collabTitle: "Співпраця",
   collabBody:
     "Співпрацюємо з галузевими партнерами, інституціями та організаціями, що відповідають за розвиток стандартів якості та компетенцій.",
@@ -658,7 +658,7 @@ const ru: AboutContent = {
     "Эти активности — часть построения целостной системы развития технических компетенций. Проект развёртывается поэтапно — от пилотов до национального и европейского масштаба.",
   mapTitle: "Наша география",
   mapLead:
-    "Головной офис в Гливице — с доступом к ключевым хабам и авиасообщению в Центральной Европе.",
+    "Наш учебный центр в Жорах — с доступом к ключевым хабам и авиасообщению в Центральной Европе.",
   collabTitle: "Сотрудничество",
   collabBody:
     "Сотрудничаем с отраслевыми партнёрами, институциями и организациями, отвечающими за развитие стандартов качества и компетенций.",
@@ -729,7 +729,7 @@ const pt: AboutContent = {
     "Estas atividades fazem parte da construção de um sistema coerente que apoia o desenvolvimento de competências no setor técnico. O projeto avança por fases — desde implementações-piloto até à escala nacional e europeia.",
   mapTitle: "O nosso alcance",
   mapLead:
-    "Sede em Gliwice — com acesso aos principais polos e ligações aéreas na Europa Central.",
+    "O nosso centro de formação em Żory — com acesso aos principais polos e ligações aéreas na Europa Central.",
   collabTitle: "Colaboração",
   collabBody:
     "Trabalhamos com parceiros do setor, instituições e organizações responsáveis pelo desenvolvimento de normas de qualidade e competências.",
@@ -800,7 +800,7 @@ const sv: AboutContent = {
     "Dessa aktiviteter är en del av byggandet av ett sammanhållet system som stöder utvecklingen av kompetenser inom den tekniska branschen. Projektet rullas ut i etapper — från pilotinstallationer till nationell och europeisk skala.",
   mapTitle: "Vår räckvidd",
   mapLead:
-    "Huvudkontor i Gliwice — med tillgång till viktiga knutpunkter och flygförbindelser i Centraleuropa.",
+    "Vårt utbildningscenter i Żory — med tillgång till viktiga knutpunkter och flygförbindelser i Centraleuropa.",
   collabTitle: "Samarbete",
   collabBody:
     "Vi samarbetar med branschpartners, institutioner och organisationer som ansvarar för utvecklingen av kvalitets- och kompetensstandarder.",
@@ -871,7 +871,7 @@ const cs: AboutContent = {
     "Tyto aktivity jsou součástí budování uceleného systému podporujícího rozvoj kompetencí v technickém oboru. Projekt je rozvíjen postupně — od pilotních nasazení až po škálování na národní a evropské úrovni.",
   mapTitle: "Náš dosah",
   mapLead:
-    "Sídlo v Gliwicích — s přístupem ke klíčovým uzlům a leteckým spojením ve střední Evropě.",
+    "Naše školicí středisko v Żorách — s přístupem ke klíčovým uzlům a leteckým spojením ve střední Evropě.",
   collabTitle: "Spolupráce",
   collabBody:
     "Spolupracujeme s oborovými partnery, institucemi a organizacemi odpovědnými za rozvoj standardů kvality a kompetencí.",
@@ -942,7 +942,7 @@ const hu: AboutContent = {
     "Ezek a tevékenységek egy egységes rendszer kiépítésének részei, amely támogatja a kompetenciák fejlődését a műszaki ágazatban. A projekt szakaszosan fejlődik — a pilot bevezetésektől az országos és európai szintű skálázásig.",
   mapTitle: "Hatókörünk",
   mapLead:
-    "Központ Gliwicében — hozzáféréssel Közép-Európa kulcsfontosságú csomópontjaihoz és légi összeköttetéseihez.",
+    "Képzési központunk Żoryban — hozzáféréssel Közép-Európa kulcsfontosságú csomópontjaihoz és légi összeköttetéseihez.",
   collabTitle: "Együttműködés",
   collabBody:
     "Iparági partnerekkel, intézményekkel és a minőségi és kompetenciaszabványok fejlesztéséért felelős szervezetekkel működünk együtt.",
@@ -1013,7 +1013,7 @@ const tr: AboutContent = {
     "Bu faaliyetler, teknik sektörde yetkinliklerin gelişimini destekleyen bütünleşik bir sistem kurmanın bir parçasıdır. Proje aşamalı olarak yürütülmektedir — pilot uygulamalardan ulusal ve Avrupa ölçeğine kadar.",
   mapTitle: "Erişim alanımız",
   mapLead:
-    "Merkez Gliwice'de — Orta Avrupa'daki kilit merkezlere ve hava bağlantılarına erişimle.",
+    "Żory'deki eğitim merkezimiz — Orta Avrupa'daki kilit merkezlere ve hava bağlantılarına erişimle.",
   collabTitle: "İş birliği",
   collabBody:
     "Sektör ortakları, kurumlar ve kalite ile yetkinlik standartlarının geliştirilmesinden sorumlu kuruluşlarla iş birliği yapıyoruz.",
@@ -1084,7 +1084,7 @@ const ar: AboutContent = {
     "هذه الأنشطة جزء من بناء نظام متكامل يدعم تطوير الكفاءات في القطاع التقني. يُطوَّر المشروع على مراحل — من عمليات التجريب إلى التوسع على المستويين الوطني والأوروبي.",
   mapTitle: "نطاقنا",
   mapLead:
-    "المقر في غليفيتسه — مع وصول إلى المحاور الرئيسية والروابط الجوية في وسط أوروبا.",
+    "مركز التدريب لدينا في جوري — مع وصول إلى المحاور الرئيسية والروابط الجوية في وسط أوروبا.",
   collabTitle: "التعاون",
   collabBody:
     "نتعاون مع شركاء القطاع والمؤسسات والمنظمات المسؤولة عن تطوير معايير الجودة والكفاءات.",
@@ -1155,7 +1155,7 @@ const zh: AboutContent = {
     "这些活动是构建支持技术行业能力发展的连贯系统的一部分。项目分阶段推进——从试点部署到国家及欧洲范围的扩展。",
   mapTitle: "我们的覆盖",
   mapLead:
-    "总部位于格利维采（Gliwice）——可便捷连接中欧关键枢纽与航空网络。",
+    "我们位于热雷（Żory）的培训中心——可便捷连接中欧关键枢纽与航空网络。",
   collabTitle: "合作",
   collabBody:
     "我们与行业伙伴、机构以及负责制定质量与能力标准的组织合作。",
@@ -1226,7 +1226,7 @@ const hi: AboutContent = {
     "ये गतिविधियाँ तकनीकी उद्योग में कौशलों के विकास का समर्थन करने वाली एक सुसंगत प्रणाली के निर्माण का हिस्सा हैं। परियोजना चरणों में आगे बढ़ती है — पायलट कार्यान्वयन से लेकर राष्ट्रीय और यूरोपीय स्तर तक के विस्तार तक।",
   mapTitle: "हमारी पहुँच",
   mapLead:
-    "मुख्यालय ग्लिविचे (Gliwice) में — मध्य यूरोप के प्रमुख केंद्रों और हवाई संपर्कों तक पहुँच के साथ।",
+    "हमारा प्रशिक्षण केंद्र ज़ोरी (Żory) में — मध्य यूरोप के प्रमुख केंद्रों और हवाई संपर्कों तक पहुँच के साथ।",
   collabTitle: "सहयोग",
   collabBody:
     "हम उद्योग भागीदारों, संस्थानों और गुणवत्ता तथा कौशल मानकों के विकास के लिए ज़िम्मेदार संगठनों के साथ काम करते हैं।",
@@ -1297,7 +1297,7 @@ const ne: AboutContent = {
     "यी गतिविधिहरू प्राविधिक उद्योगमा सीपको विकासलाई सहयोग गर्ने एकीकृत प्रणाली निर्माणको हिस्सा हुन्। परियोजना चरणबद्ध रूपमा अघि बढ्छ — पाइलट कार्यान्वयनदेखि राष्ट्रिय र युरोपेली तहसम्म।",
   mapTitle: "हाम्रो पहुँच",
   mapLead:
-    "मुख्यालय ग्लिवित्से (Gliwice) मा — मध्य युरोपका प्रमुख केन्द्र र हवाई सम्पर्कहरूमा पहुँचसहित।",
+    "हाम्रो प्रशिक्षण केन्द्र ज़ोरी (Żory) मा — मध्य युरोपका प्रमुख केन्द्र र हवाई सम्पर्कहरूमा पहुँचसहित।",
   collabTitle: "सहकार्य",
   collabBody:
     "हामी उद्योग साझेदार, संस्था र गुणस्तर तथा सक्षमताका मापदण्ड विकासका लागि जिम्मेवार संस्थाहरूसँग सहकार्य गर्छौं।",
@@ -1368,7 +1368,7 @@ const fil: AboutContent = {
     "Bahagi ang mga gawaing ito ng pagbuo ng magkakaugnay na sistema na sumusuporta sa pag-unlad ng kakayahan sa teknikal na industriya. Patuloy na isinasagawa ang proyekto sa mga yugto — mula sa mga pilot na implementasyon hanggang sa pambansa at pang-Europa na sukat.",
   mapTitle: "Aming saklaw",
   mapLead:
-    "May punong tanggapan sa Gliwice — na may akses sa mga pangunahing sentro at koneksyong panghimpapawid sa Gitnang Europa.",
+    "Aming sentro ng pagsasanay sa Żory — na may akses sa mga pangunahing sentro at koneksyong panghimpapawid sa Gitnang Europa.",
   collabTitle: "Pakikipagtulungan",
   collabBody:
     "Nakikipagtulungan kami sa mga kasosyo sa industriya, mga institusyon at mga organisasyong responsable sa pagpapaunlad ng mga pamantayan ng kalidad at kakayahan.",
@@ -1439,7 +1439,7 @@ const sl: AboutContent = {
     "Te dejavnosti so del izgradnje enotnega sistema, ki podpira razvoj kompetenc v tehnični panogi. Projekt poteka v fazah — od pilotnih izvedb do nacionalnega in evropskega merila.",
   mapTitle: "Naš doseg",
   mapLead:
-    "Sedež v Gliwicah — z dostopom do ključnih vozlišč in letalskih povezav v Srednji Evropi.",
+    "Naš center za usposabljanje v Żorah — z dostopom do ključnih vozlišč in letalskih povezav v Srednji Evropi.",
   collabTitle: "Sodelovanje",
   collabBody:
     "Sodelujemo s panožnimi partnerji, institucijami in organizacijami, odgovornimi za razvoj standardov kakovosti in kompetenc.",
