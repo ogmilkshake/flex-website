@@ -23,7 +23,7 @@ const portfolioImages = [
   "portfolio-4.png",
 ];
 const certImages = ["cert-1.png", "cert-2.png", "cert-3.png", "cert-4.png"];
-const stepImages = ["step-1.png", "step-2.png", "step-3.jpeg"];
+const stepImages = ["cert-2.png", "step-2.png", "step-3.jpeg"];
 
 export default async function OAplikacji({
   params,
