@@ -11,8 +11,7 @@ import {
 import { geoMercator } from "d3-geo";
 
 /* ─── Map config ─── */
-const GEO_URL =
-  "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json";
+const GEO_URL = "/countries-50m.json";
 
 const W = 800;
 const H = 600;
