@@ -9,7 +9,7 @@ export function proxy(request: NextRequest) {
 
   if (!first || !(locales as readonly string[]).includes(first)) {
     url.pathname = `/${defaultLocale}${url.pathname === "/" ? "" : url.pathname}`;
-    return NextResponse.redirect(url);
+    return NextResponse.redirect(url, 308);
   }
 
   const lang = first as Locale;
@@ -17,7 +17,7 @@ export function proxy(request: NextRequest) {
 
   if (result.kind === "redirect") {
     url.pathname = `/${lang}/${result.segments.join("/")}`;
-    return NextResponse.redirect(url);
+    return NextResponse.redirect(url, 308);
   }
   if (result.kind === "rewrite") {
     url.pathname = `/${lang}/${result.segments.join("/")}`;
