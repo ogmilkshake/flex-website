@@ -145,7 +145,7 @@ const en = [
   },
   {
     heading: "6. Personal data and GDPR",
-    html: `<p>Data processing is governed by the Privacy Policy available at <a href="/en/dokumenty/polityka-prywatnosci">/dokumenty/polityka-prywatnosci</a>.</p>
+    html: `<p>Data processing is governed by the Privacy Policy available at <a href="/en/documents/privacy-policy">/documents/privacy-policy</a>.</p>
 <p><strong>Processed data:</strong></p>
 <ul>
 <li>identification data (first name, last name, national ID),</li>
@@ -220,7 +220,7 @@ const de = [
   { heading: "5. Urheberrechte und Eigentumsschutz", html: `<p>Alle Rechte am Service, am Code, an der Datenbank und an den Materialien stehen ausschließlich dem Dienstleister oder seinen Lizenzgebern zu.</p>
 <p>Das Kopieren, Verteilen, Modifizieren oder Reverse-Engineering des Quellcodes ist untersagt.</p>
 <p>Der Nutzer erhält lediglich ein vorübergehendes Nutzungsrecht. Verstöße können zur sofortigen Vertragskündigung aus Verschulden des Nutzers und zur Benachrichtigung der Strafverfolgungsbehörden führen.</p>` },
-  { heading: "6. Personenbezogene Daten und DSGVO", html: `<p>Die Datenverarbeitung wird durch die Datenschutzerklärung unter <a href="/de/dokumenty/polityka-prywatnosci">/dokumenty/polityka-prywatnosci</a> geregelt.</p>
+  { heading: "6. Personenbezogene Daten und DSGVO", html: `<p>Die Datenverarbeitung wird durch die Datenschutzerklärung unter <a href="/de/dokumente/datenschutzerklaerung">/dokumente/datenschutzerklaerung</a> geregelt.</p>
 <p><strong>Verarbeitete Daten:</strong></p>
 <ul><li>Identifikationsdaten (Vorname, Nachname, nationale Kennnummer),</li><li>Kontaktdaten (E-Mail, Telefon),</li><li>berufliche Daten (Qualifikationen, Zertifikate),</li><li>technische Daten (IP, Logs).</li></ul>
 <p>Daten können in Drittländer (z. B. USA, Indien) unter Verwendung von Standardvertragsklauseln übermittelt werden.</p>
@@ -267,7 +267,7 @@ const fr = [
   { heading: "5. Propriété intellectuelle", html: `<p>Tous les droits sur le service, le code, la base de données et les contenus appartiennent exclusivement au Prestataire ou à ses concédants.</p>
 <p>Toute copie, distribution, modification ou rétro-ingénierie du code source est interdite.</p>
 <p>L’Utilisateur n’obtient qu’un droit d’usage temporaire. Les violations peuvent entraîner la résiliation immédiate du contrat aux torts de l’Utilisateur et la notification aux autorités compétentes.</p>` },
-  { heading: "6. Données personnelles et RGPD", html: `<p>Le traitement des données est régi par la Politique de confidentialité disponible à l’adresse <a href="/fr/dokumenty/polityka-prywatnosci">/dokumenty/polityka-prywatnosci</a>.</p>
+  { heading: "6. Données personnelles et RGPD", html: `<p>Le traitement des données est régi par la Politique de confidentialité disponible à l’adresse <a href="/fr/documents/politique-de-confidentialite">/documents/politique-de-confidentialite</a>.</p>
 <p><strong>Données traitées :</strong></p>
 <ul><li>données d’identification (prénom, nom, numéro national),</li><li>coordonnées (e-mail, téléphone),</li><li>données professionnelles (qualifications, certificats),</li><li>données techniques (IP, logs).</li></ul>
 <p>Les données peuvent être transférées vers des pays tiers (par ex. USA, Inde) au moyen de clauses contractuelles types.</p>
@@ -314,7 +314,7 @@ const es = [
   { heading: "5. Derechos de autor y protección de la propiedad", html: `<p>Todos los derechos sobre el servicio, el código, la base de datos y los materiales pertenecen exclusivamente al Prestador o a sus licenciantes.</p>
 <p>Queda prohibido copiar, distribuir, modificar o realizar ingeniería inversa del código fuente.</p>
 <p>El Usuario obtiene únicamente un derecho temporal de uso. Las infracciones pueden conllevar la resolución inmediata del contrato por culpa del Usuario y la notificación a las autoridades.</p>` },
-  { heading: "6. Datos personales y RGPD", html: `<p>El tratamiento de datos se rige por la Política de privacidad disponible en <a href="/es/dokumenty/polityka-prywatnosci">/dokumenty/polityka-prywatnosci</a>.</p>
+  { heading: "6. Datos personales y RGPD", html: `<p>El tratamiento de datos se rige por la Política de privacidad disponible en <a href="/es/documentos/politica-de-privacidad">/documentos/politica-de-privacidad</a>.</p>
 <p><strong>Datos tratados:</strong></p>
 <ul><li>datos de identificación (nombre, apellidos, DNI/NIE),</li><li>contacto (e-mail, teléfono),</li><li>datos profesionales (cualificaciones, certificados),</li><li>datos técnicos (IP, logs).</li></ul>
 <p>Los datos pueden transferirse a terceros países (p. ej. EE. UU., India) mediante cláusulas contractuales tipo.</p>
@@ -361,7 +361,7 @@ const it = [
   { heading: "5. Diritti d’autore e tutela della proprietà", html: `<p>Tutti i diritti sul servizio, sul codice, sul database e sui materiali appartengono esclusivamente al Fornitore o ai suoi licenzianti.</p>
 <p>È vietato copiare, distribuire, modificare o effettuare il reverse engineering del codice sorgente.</p>
 <p>L’Utente ottiene solo un diritto d’uso temporaneo. Le violazioni possono comportare la risoluzione immediata del contratto per colpa dell’Utente e la segnalazione alle autorità.</p>` },
-  { heading: "6. Dati personali e GDPR", html: `<p>Il trattamento dei dati è disciplinato dalla Privacy Policy disponibile su <a href="/it/dokumenty/polityka-prywatnosci">/dokumenty/polityka-prywatnosci</a>.</p>
+  { heading: "6. Dati personali e GDPR", html: `<p>Il trattamento dei dati è disciplinato dalla Privacy Policy disponibile su <a href="/it/documenti/informativa-privacy">/documenti/informativa-privacy</a>.</p>
 <p><strong>Dati trattati:</strong></p>
 <ul><li>dati identificativi (nome, cognome, codice fiscale),</li><li>recapiti (e-mail, telefono),</li><li>dati professionali (qualifiche, certificati),</li><li>dati tecnici (IP, log).</li></ul>
 <p>I dati possono essere trasferiti a paesi terzi (es. USA, India) mediante clausole contrattuali tipo.</p>
@@ -408,7 +408,7 @@ const nl = [
   { heading: "5. Auteursrecht en eigendomsbescherming", html: `<p>Alle rechten op de service, de code, de database en het materiaal behoren uitsluitend toe aan de Dienstverlener of zijn licentiegevers.</p>
 <p>Het kopiëren, distribueren, wijzigen of reverse-engineeren van de broncode is verboden.</p>
 <p>De Gebruiker verkrijgt slechts een tijdelijk gebruiksrecht. Schendingen kunnen leiden tot directe ontbinding van de overeenkomst en kennisgeving aan de autoriteiten.</p>` },
-  { heading: "6. Persoonsgegevens en AVG", html: `<p>De gegevensverwerking wordt geregeld door het Privacybeleid beschikbaar op <a href="/nl/dokumenty/polityka-prywatnosci">/dokumenty/polityka-prywatnosci</a>.</p>
+  { heading: "6. Persoonsgegevens en AVG", html: `<p>De gegevensverwerking wordt geregeld door het Privacybeleid beschikbaar op <a href="/nl/documenten/privacybeleid">/documenten/privacybeleid</a>.</p>
 <p><strong>Verwerkte gegevens:</strong></p>
 <ul><li>identificatiegegevens (voornaam, achternaam, nationaal ID),</li><li>contactgegevens (e-mail, telefoon),</li><li>professionele gegevens (kwalificaties, certificaten),</li><li>technische gegevens (IP, logs).</li></ul>
 <p>Gegevens kunnen worden doorgegeven naar derde landen (bijv. VS, India) op basis van modelcontractbepalingen.</p>
@@ -455,7 +455,7 @@ const uk = [
   { heading: "5. Авторські права і захист власності", html: `<p>Усі права на сервіс, код, базу даних і матеріали належать виключно Постачальнику послуг або його ліцензіарам.</p>
 <p>Заборонено копіювання, поширення, зміна або зворотне відтворення вихідного коду.</p>
 <p>Користувач отримує лише право тимчасового користування. Порушення можуть призвести до негайного розірвання договору з вини Користувача та повідомлення правоохоронних органів.</p>` },
-  { heading: "6. Персональні дані та GDPR", html: `<p>Обробка даних регулюється Політикою конфіденційності, доступною за адресою <a href="/uk/dokumenty/polityka-prywatnosci">/dokumenty/polityka-prywatnosci</a>.</p>
+  { heading: "6. Персональні дані та GDPR", html: `<p>Обробка даних регулюється Політикою конфіденційності, доступною за адресою <a href="/uk/dokumenty/polityka-konfidentsiynosti">/dokumenty/polityka-konfidentsiynosti</a>.</p>
 <p><strong>Оброблювані дані:</strong></p>
 <ul><li>ідентифікаційні дані (ім’я, прізвище, національний номер),</li><li>контактні дані (e-mail, телефон),</li><li>професійні дані (кваліфікації, сертифікати),</li><li>технічні дані (IP, логи).</li></ul>
 <p>Дані можуть передаватися до третіх країн (наприклад, США, Індія) із застосуванням стандартних договірних положень.</p>
@@ -502,7 +502,7 @@ const ru = [
   { heading: "5. Авторские права и защита собственности", html: `<p>Все права на сервис, код, базу данных и материалы принадлежат исключительно Поставщику услуг или его лицензиарам.</p>
 <p>Запрещено копировать, распространять, изменять или производить обратное проектирование исходного кода.</p>
 <p>Пользователь получает только право временного использования. Нарушения могут привести к немедленному расторжению договора по вине Пользователя и уведомлению правоохранительных органов.</p>` },
-  { heading: "6. Персональные данные и GDPR", html: `<p>Обработка данных регулируется Политикой конфиденциальности, доступной по адресу <a href="/ru/dokumenty/polityka-prywatnosci">/dokumenty/polityka-prywatnosci</a>.</p>
+  { heading: "6. Персональные данные и GDPR", html: `<p>Обработка данных регулируется Политикой конфиденциальности, доступной по адресу <a href="/ru/dokumenty/politika-konfidentsialnosti">/dokumenty/politika-konfidentsialnosti</a>.</p>
 <p><strong>Обрабатываемые данные:</strong></p>
 <ul><li>идентификационные данные (имя, фамилия, национальный номер),</li><li>контактные данные (e-mail, телефон),</li><li>профессиональные данные (квалификации, сертификаты),</li><li>технические данные (IP, логи).</li></ul>
 <p>Данные могут передаваться в третьи страны (например, США, Индию) с применением стандартных договорных оговорок.</p>
