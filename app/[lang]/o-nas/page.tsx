@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Reveal from "@/components/Reveal";
 import CentralEuropeMap from "@/components/CentralEuropeMap";
 import { getDictionary, hasLocale } from "../dictionaries";
+import { buildAlternates } from "../route-map";
 import { aboutContent } from "./_content";
 
 export async function generateMetadata({
@@ -11,7 +12,10 @@ export async function generateMetadata({
   const { lang } = await params;
   if (!hasLocale(lang)) return {};
   const dict = await getDictionary(lang);
-  return { title: dict.metadata.aboutCompanyTitle };
+  return {
+    title: dict.metadata.aboutCompanyTitle,
+    alternates: buildAlternates(lang, { kind: "route", key: "aboutUs" }),
+  };
 }
 
 export default async function ONas({ params }: PageProps<"/[lang]/o-nas">) {

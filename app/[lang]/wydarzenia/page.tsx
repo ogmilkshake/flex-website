@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import Reveal from "@/components/Reveal";
 import { getDictionary, hasLocale } from "../dictionaries";
+import { buildAlternates } from "../route-map";
 
 export async function generateMetadata({
   params,
@@ -9,7 +10,10 @@ export async function generateMetadata({
   const { lang } = await params;
   if (!hasLocale(lang)) return {};
   const dict = await getDictionary(lang);
-  return { title: dict.metadata.eventsTitle };
+  return {
+    title: dict.metadata.eventsTitle,
+    alternates: buildAlternates(lang, { kind: "route", key: "events" }),
+  };
 }
 
 export default async function Wydarzenia({

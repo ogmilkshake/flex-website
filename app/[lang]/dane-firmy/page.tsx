@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Reveal from "@/components/Reveal";
 import CentralEuropeMap from "@/components/CentralEuropeMap";
 import { getDictionary, hasLocale } from "../dictionaries";
+import { buildAlternates } from "../route-map";
 import type { Locale } from "../i18n-config";
 
 export async function generateMetadata({
@@ -11,7 +12,10 @@ export async function generateMetadata({
   const { lang } = await params;
   if (!hasLocale(lang)) return {};
   const dict = await getDictionary(lang);
-  return { title: dict.metadata.companyDataTitle };
+  return {
+    title: dict.metadata.companyDataTitle,
+    alternates: buildAlternates(lang, { kind: "route", key: "companyData" }),
+  };
 }
 
 const addressLabels: Partial<Record<Locale, string>> = {

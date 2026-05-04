@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import DocumentLayout from "@/components/DocumentLayout";
 import { getDictionary, hasLocale } from "../../dictionaries";
+import { buildAlternates } from "../../route-map";
 import { serviceContent } from "../_data/service";
 
 export async function generateMetadata({
@@ -10,7 +11,10 @@ export async function generateMetadata({
   const { lang } = await params;
   if (!hasLocale(lang)) return {};
   const dict = await getDictionary(lang);
-  return { title: dict.metadata.serviceTermsTitle };
+  return {
+    title: dict.metadata.serviceTermsTitle,
+    alternates: buildAlternates(lang, { kind: "doc", key: "terms" }),
+  };
 }
 
 export default async function RegulaminSerwisu({

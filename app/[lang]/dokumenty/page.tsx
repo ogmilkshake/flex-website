@@ -3,7 +3,11 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import Reveal from "@/components/Reveal";
 import { getDictionary, hasLocale } from "../dictionaries";
-import { localizedDocHref, polishDocSlugToDocKey } from "../route-map";
+import {
+  buildAlternates,
+  localizedDocHref,
+  polishDocSlugToDocKey,
+} from "../route-map";
 
 export async function generateMetadata({
   params,
@@ -11,7 +15,10 @@ export async function generateMetadata({
   const { lang } = await params;
   if (!hasLocale(lang)) return {};
   const dict = await getDictionary(lang);
-  return { title: dict.metadata.documentsTitle };
+  return {
+    title: dict.metadata.documentsTitle,
+    alternates: buildAlternates(lang, { kind: "route", key: "documents" }),
+  };
 }
 
 export default async function Dokumenty({

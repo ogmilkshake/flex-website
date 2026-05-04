@@ -6,6 +6,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { getDictionary, hasLocale } from "./dictionaries";
 import { locales, defaultLocale, rtlLocales, type Locale } from "./i18n-config";
+import { buildAlternates } from "./route-map";
 
 const SITE_URL = "https://flexwelder.com";
 
@@ -27,11 +28,6 @@ export async function generateMetadata({
   if (!hasLocale(lang)) return {};
   const dict = await getDictionary(lang as Locale);
 
-  const languages = Object.fromEntries(
-    locales.map((l) => [l, `/${l}`]),
-  );
-  languages["x-default"] = `/${defaultLocale}`;
-
   return {
     title: {
       default: dict.metadata.siteTitle,
@@ -39,10 +35,7 @@ export async function generateMetadata({
     },
     description: dict.metadata.siteDescription,
     metadataBase: new URL(SITE_URL),
-    alternates: {
-      canonical: `/${lang}`,
-      languages,
-    },
+    alternates: buildAlternates(lang, { kind: "home" }),
     openGraph: {
       type: "website",
       siteName: "FlexWelder Passport",

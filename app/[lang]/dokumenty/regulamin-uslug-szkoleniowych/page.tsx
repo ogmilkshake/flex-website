@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import DocumentLayout from "@/components/DocumentLayout";
 import { getDictionary, hasLocale } from "../../dictionaries";
+import { buildAlternates } from "../../route-map";
 import { trainingContent } from "../_data/training";
 
 export async function generateMetadata({
@@ -10,7 +11,10 @@ export async function generateMetadata({
   const { lang } = await params;
   if (!hasLocale(lang)) return {};
   const dict = await getDictionary(lang);
-  return { title: dict.metadata.trainingTermsTitle };
+  return {
+    title: dict.metadata.trainingTermsTitle,
+    alternates: buildAlternates(lang, { kind: "doc", key: "training" }),
+  };
 }
 
 export default async function RegulaminUslugSzkoleniowych({
