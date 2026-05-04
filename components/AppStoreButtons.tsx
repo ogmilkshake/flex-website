@@ -24,7 +24,7 @@ export default function AppStoreButtons({ dict, variant = "light", stack = false
   return (
     <div className={layout}>
       <a
-        href="https://apps.apple.com/pl/app/flexwelder-passport/id6745142245"
+        href="https://apps.apple.com/app/flexwelder-passport/id6745142245"
         target="_blank"
         rel="noopener noreferrer"
         className={`${base} ${styles}`}
@@ -40,7 +40,7 @@ export default function AppStoreButtons({ dict, variant = "light", stack = false
       </a>
 
       <a
-        href="https://play.google.com/store/apps/details?id=com.flexwelder.passport&hl=PL"
+        href="https://play.google.com/store/apps/details?id=com.flexwelder.passport"
         target="_blank"
         rel="noopener noreferrer"
         className={`${base} ${styles}`}
