@@ -4,6 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { useReducedMotion } from "framer-motion";
 import type { Locale } from "@/app/[lang]/i18n-config";
+import { localizedHref } from "@/app/[lang]/route-map";
 
 type Props = {
   lang: Locale;
@@ -35,7 +36,7 @@ export default function AwsCwiBanner({ lang, segments, cta }: Props) {
   if (reduce) {
     return (
       <Link
-        href={`/${lang}/wydarzenia`}
+        href={localizedHref(lang, "events")}
         className="block bg-black text-white py-4 group"
         aria-label={`AWS CWI — ${segments.join(" · ")}`}
       >
@@ -60,7 +61,7 @@ export default function AwsCwiBanner({ lang, segments, cta }: Props) {
 
   return (
     <Link
-      href={`/${lang}/wydarzenia`}
+      href={localizedHref(lang, "events")}
       className="group block bg-black text-white overflow-hidden hover:bg-[#0a0a0a] transition-colors"
       aria-label={`AWS CWI — ${segments.join(" · ")}`}
     >

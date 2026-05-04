@@ -5,6 +5,7 @@ import Image from "next/image";
 import { useState } from "react";
 import LanguageSwitcher from "./LanguageSwitcher";
 import type { Locale } from "@/app/[lang]/i18n-config";
+import { localizedHref } from "@/app/[lang]/route-map";
 
 type NavDict = {
   nav: {
@@ -22,9 +23,9 @@ export default function Navbar({ lang, dict }: { lang: Locale; dict: NavDict }) 
   const [open, setOpen] = useState(false);
   const n = dict.nav;
   const navLinks = [
-    { href: `/${lang}/o-aplikacji`, label: n.about },
-    { href: `/${lang}/wydarzenia`, label: n.events },
-    { href: `/${lang}/faq`, label: n.faq },
+    { href: localizedHref(lang, "aboutApp"), label: n.about },
+    { href: localizedHref(lang, "events"), label: n.events },
+    { href: localizedHref(lang, "faq"), label: n.faq },
   ];
 
   return (
@@ -57,7 +58,7 @@ export default function Navbar({ lang, dict }: { lang: Locale; dict: NavDict }) 
             </Link>
           ))}
           <Link
-            href={`/${lang}/pobierz-app`}
+            href={localizedHref(lang, "download")}
             className="inline-flex items-center px-5 h-10 rounded-full bg-black text-white text-[15px] font-medium hover:bg-black/85 transition-colors"
           >
             {dict.common.downloadCta}
@@ -98,7 +99,7 @@ export default function Navbar({ lang, dict }: { lang: Locale; dict: NavDict }) 
               </Link>
             ))}
             <Link
-              href={`/${lang}/pobierz-app`}
+              href={localizedHref(lang, "download")}
               onClick={() => setOpen(false)}
               className="inline-flex items-center justify-center px-5 h-11 rounded-full bg-black text-white font-medium"
             >

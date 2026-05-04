@@ -5,6 +5,7 @@ import type { Metadata } from "next";
 import Reveal from "@/components/Reveal";
 import BlueprintCard from "@/components/BlueprintCard";
 import { getDictionary, hasLocale } from "../dictionaries";
+import { localizedHref } from "../route-map";
 import { screenSrc } from "@/lib/screens-locale";
 
 export async function generateMetadata({
@@ -58,7 +59,7 @@ export default async function OAplikacji({
           </Reveal>
           <Reveal delay={0.15}>
             <Link
-              href={`/${lang}/pobierz-app`}
+              href={localizedHref(lang, "download")}
               className="mt-10 inline-flex items-center justify-center h-14 px-8 rounded-full bg-black text-white font-semibold hover:bg-black/85 transition-colors"
             >
               {c.downloadCta}

@@ -2,6 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import AppStoreButtons from "./AppStoreButtons";
 import type { Locale } from "@/app/[lang]/i18n-config";
+import { localizedHref } from "@/app/[lang]/route-map";
 
 type FooterDict = {
   footer: {
@@ -55,10 +56,10 @@ export default function Footer({ lang, dict }: { lang: Locale; dict: FooterDict 
           </h3>
           <ul className="space-y-3 text-[15px]">
             <li><Link href={`/${lang}`} className="hover:text-white/70">{f.home}</Link></li>
-            <li><Link href={`/${lang}/o-aplikacji`} className="hover:text-white/70">{f.about}</Link></li>
-            <li><Link href={`/${lang}/pobierz-app`} className="hover:text-white/70">{f.download}</Link></li>
-            <li><Link href={`/${lang}/wydarzenia`} className="hover:text-white/70">{f.events}</Link></li>
-            <li><Link href={`/${lang}/faq`} className="hover:text-white/70">{f.faq}</Link></li>
+            <li><Link href={localizedHref(lang, "aboutApp")} className="hover:text-white/70">{f.about}</Link></li>
+            <li><Link href={localizedHref(lang, "download")} className="hover:text-white/70">{f.download}</Link></li>
+            <li><Link href={localizedHref(lang, "events")} className="hover:text-white/70">{f.events}</Link></li>
+            <li><Link href={localizedHref(lang, "faq")} className="hover:text-white/70">{f.faq}</Link></li>
           </ul>
         </div>
 
@@ -67,9 +68,9 @@ export default function Footer({ lang, dict }: { lang: Locale; dict: FooterDict 
             {f.companyTitle}
           </h3>
           <ul className="space-y-3 text-[15px]">
-            <li><Link href={`/${lang}/o-nas`} className="hover:text-white/70">{f.aboutCompany}</Link></li>
-            <li><Link href={`/${lang}/dane-firmy`} className="hover:text-white/70">{f.companyData}</Link></li>
-            <li><Link href={`/${lang}/dokumenty`} className="hover:text-white/70">{f.documents}</Link></li>
+            <li><Link href={localizedHref(lang, "aboutUs")} className="hover:text-white/70">{f.aboutCompany}</Link></li>
+            <li><Link href={localizedHref(lang, "companyData")} className="hover:text-white/70">{f.companyData}</Link></li>
+            <li><Link href={localizedHref(lang, "documents")} className="hover:text-white/70">{f.documents}</Link></li>
           </ul>
         </div>
 

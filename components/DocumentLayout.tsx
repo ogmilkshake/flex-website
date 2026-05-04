@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Reveal from "@/components/Reveal";
 import type { Locale } from "@/app/[lang]/i18n-config";
+import { localizedHref } from "@/app/[lang]/route-map";
 
 type Props = {
   lang: Locale;
@@ -17,7 +18,7 @@ export default function DocumentLayout({ lang, kicker, title, backLabel, notice,
       <div className="mx-auto max-w-3xl px-6 pt-20 pb-24 md:pt-28 md:pb-32">
         <Reveal>
           <Link
-            href={`/${lang}/dokumenty`}
+            href={localizedHref(lang, "documents")}
             className="inline-flex items-center gap-2 text-sm text-[#4b4b4b] hover:text-black mb-10"
           >
             <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden className="rtl:rotate-180">
