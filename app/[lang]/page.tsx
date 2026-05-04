@@ -6,6 +6,7 @@ import BlueprintCard from "@/components/BlueprintCard";
 import HeroPhone from "@/components/HeroPhone";
 import AwsCwiBanner from "@/components/AwsCwiBanner";
 import { getDictionary, hasLocale } from "./dictionaries";
+import { localizedHref } from "./route-map";
 
 export default async function Home({ params }: PageProps<"/[lang]">) {
   const { lang } = await params;
@@ -47,13 +48,13 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
             <Reveal delay={0.15}>
               <div className="mt-10 flex flex-col sm:flex-row gap-4">
                 <Link
-                  href={`/${lang}/pobierz-app`}
+                  href={localizedHref(lang, "download")}
                   className="inline-flex items-center justify-center h-14 px-8 rounded-full bg-black text-white text-base font-semibold hover:bg-black/85 transition-colors"
                 >
                   {c.downloadCta}
                 </Link>
                 <Link
-                  href={`/${lang}/o-aplikacji`}
+                  href={localizedHref(lang, "aboutApp")}
                   className="inline-flex items-center justify-center h-14 px-8 rounded-full border border-black/15 text-base font-semibold hover:bg-[#f3f3f3] transition-colors"
                 >
                   {c.learnMore}

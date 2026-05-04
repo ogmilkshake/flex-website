@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import Reveal from "@/components/Reveal";
 import { getDictionary, hasLocale } from "../dictionaries";
+import { localizedDocHref, polishDocSlugToDocKey } from "../route-map";
 
 export async function generateMetadata({
   params,
@@ -44,7 +45,7 @@ export default async function Dokumenty({
           {t.items.map((doc, i) => (
             <Reveal key={doc.slug} delay={i * 0.08} className="h-full">
               <Link
-                href={`/${lang}/dokumenty/${doc.slug}`}
+                href={localizedDocHref(lang, polishDocSlugToDocKey[doc.slug]!)}
                 className="group h-full bg-white border border-black/10 rounded-3xl p-8 flex flex-col hover:border-black/30 transition-colors"
               >
                 <h2 className="text-2xl md:text-3xl font-bold leading-tight">
