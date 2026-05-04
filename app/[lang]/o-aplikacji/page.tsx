@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 import Reveal from "@/components/Reveal";
 import BlueprintCard from "@/components/BlueprintCard";
 import { getDictionary, hasLocale } from "../dictionaries";
-import { localizedHref } from "../route-map";
+import { localizedHref, buildAlternates } from "../route-map";
 import { screenSrc } from "@/lib/screens-locale";
 
 export async function generateMetadata({
@@ -14,7 +14,10 @@ export async function generateMetadata({
   const { lang } = await params;
   if (!hasLocale(lang)) return {};
   const dict = await getDictionary(lang);
-  return { title: dict.metadata.aboutTitle };
+  return {
+    title: dict.metadata.aboutTitle,
+    alternates: buildAlternates(lang, { kind: "route", key: "aboutApp" }),
+  };
 }
 
 const portfolioImages = [

@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import FaqAccordion from "@/components/FaqAccordion";
 import Reveal from "@/components/Reveal";
 import { getDictionary, hasLocale } from "../dictionaries";
+import { buildAlternates } from "../route-map";
 import type { FaqGroup } from "@/components/FaqAccordion";
 
 export async function generateMetadata({
@@ -11,7 +12,10 @@ export async function generateMetadata({
   const { lang } = await params;
   if (!hasLocale(lang)) return {};
   const dict = await getDictionary(lang);
-  return { title: dict.metadata.faqTitle };
+  return {
+    title: dict.metadata.faqTitle,
+    alternates: buildAlternates(lang, { kind: "route", key: "faq" }),
+  };
 }
 
 function stripHtml(s: string): string {

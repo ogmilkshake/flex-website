@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import AppStoreButtons from "@/components/AppStoreButtons";
 import Reveal from "@/components/Reveal";
 import { getDictionary, hasLocale } from "../dictionaries";
+import { buildAlternates } from "../route-map";
 import { screenSrc, screensGroup } from "@/lib/screens-locale";
 
 export async function generateMetadata({
@@ -12,7 +13,10 @@ export async function generateMetadata({
   const { lang } = await params;
   if (!hasLocale(lang)) return {};
   const dict = await getDictionary(lang);
-  return { title: dict.metadata.downloadTitle };
+  return {
+    title: dict.metadata.downloadTitle,
+    alternates: buildAlternates(lang, { kind: "route", key: "download" }),
+  };
 }
 
 export default async function PobierzApp({

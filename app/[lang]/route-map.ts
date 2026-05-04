@@ -1,4 +1,4 @@
-import type { Locale } from "./i18n-config";
+import { locales, defaultLocale, type Locale } from "./i18n-config";
 
 export type RouteKey =
   | "aboutApp"
@@ -340,6 +340,31 @@ export function localizedHref(
 
 export function localizedDocHref(lang: Locale, doc: DocKey): string {
   return `/${lang}/${routes[lang].documents}/${docs[lang][doc]}`;
+}
+
+export type AlternatesInput =
+  | { kind: "home" }
+  | { kind: "route"; key: RouteKey }
+  | { kind: "doc"; key: DocKey };
+
+function urlForLang(lang: Locale, target: AlternatesInput): string {
+  if (target.kind === "home") return `/${lang}`;
+  if (target.kind === "route") return localizedHref(lang, target.key);
+  return localizedDocHref(lang, target.key);
+}
+
+export function buildAlternates(
+  lang: Locale,
+  target: AlternatesInput,
+): { canonical: string; languages: Record<string, string> } {
+  const languages = Object.fromEntries(
+    locales.map((l) => [l, urlForLang(l, target)]),
+  ) as Record<string, string>;
+  languages["x-default"] = urlForLang(defaultLocale, target);
+  return {
+    canonical: urlForLang(lang, target),
+    languages,
+  };
 }
 
 type ResolveResult =
