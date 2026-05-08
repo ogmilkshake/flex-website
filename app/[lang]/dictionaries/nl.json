@@ -15,7 +15,7 @@
   "metadata": {
     "siteTitle": "FlexWelder Passport — Digitaal lasserspaspoort",
     "siteTitleTemplate": "%s | FlexWelder Passport",
-    "siteDescription": "Het eerste digitale lasserspaspoort ter wereld. Beheer je certificaten, bouw je portfolio op en deel je kwalificaties met één klik.",
+    "siteDescription": "Het digitale lasserspaspoort. Beheer je certificaten, bouw je portfolio op en deel je kwalificaties met één klik.",
     "aboutTitle": "Over de app",
     "downloadTitle": "Download de app",
     "faqTitle": "Veelgestelde vragen (FAQ)",
@@ -37,7 +37,7 @@
     "languageAria": "Taal kiezen"
   },
   "footer": {
-    "tagline": "Het eerste digitale lasserspaspoort ter wereld. Al je kwalificaties in één app.",
+    "tagline": "Het digitale lasserspaspoort. Al je kwalificaties in één app.",
     "navTitle": "Navigatie",
     "downloadTitle": "Download de app",
     "home": "Home",
@@ -53,8 +53,7 @@
   },
   "home": {
     "kicker": "Digitaal lasserspaspoort",
-    "h1Line1": "Het eerste",
-    "h1Line2": "digitale",
+    "h1Line2": "Digitale",
     "h1Line3": "lasserspaspoort ter wereld",
     "intro": "Beheer je certificaten, bouw een professioneel portfolio op en deel je kwalificaties met één klik. Alles in één gratis mobiele app.",
     "featuresHeading": "Modern beheer van je kwalificaties als lasser",
@@ -76,8 +75,8 @@
         "body": "Met een geverifieerd profiel in FlexWelder Passport zien recruiters je kwalificaties meteen — geen papierwerk, geen wachten."
       }
     ],
-    "valueHeading1": "Jouw carrière.",
-    "valueHeading2": "Eén tool.",
+    "valueHeading1": "Jouw carrière",
+    "valueHeading2": "Eén tool",
     "valueP1": "De FlexWelder-app fungeert als digitaal beroepspaspoort waarin je laserscertificaten, je lasser-CV en een fotoportfolio van uitgevoerd werk kunt opslaan en beheren — alles op één geordende plek.",
     "valueP2": "FlexWelder gebruikt AI om foto's van lassen automatisch te analyseren en om door gebruikers geüploade documenten te verwerken en te categoriseren. Het systeem ondersteunt een eerste beoordeling van de laskwaliteit en versnelt de documentcontrole.",
     "testimonialsKicker": "Ervaringen",
@@ -105,8 +104,7 @@
   },
   "about": {
     "kicker": "Een digitale revolutie in de lasbranche",
-    "h1Line1": "Het eerste",
-    "h1Line2": "digitale",
+    "h1Line2": "Digitale",
     "h1Line3": "lasserspaspoort ter wereld",
     "intro": "Beheer je certificaten, bouw een professioneel portfolio op en laat de kwaliteit van je werk op één plek zien.",
     "techHeading": "Technologie die orde brengt in de lasbranche",

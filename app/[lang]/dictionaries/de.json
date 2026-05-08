@@ -15,7 +15,7 @@
   "metadata": {
     "siteTitle": "FlexWelder Passport — Digitaler Schweißerpass",
     "siteTitleTemplate": "%s | FlexWelder Passport",
-    "siteDescription": "Weltweit erster digitaler Schweißerpass. Verwalte deine Zertifikate, baue dein Portfolio auf und teile deine Qualifikationen mit einem Klick.",
+    "siteDescription": "Digitaler Schweißerpass. Verwalte deine Zertifikate, baue dein Portfolio auf und teile deine Qualifikationen mit einem Klick.",
     "aboutTitle": "Über die App",
     "downloadTitle": "App herunterladen",
     "faqTitle": "Häufig gestellte Fragen (FAQ)",
@@ -37,7 +37,7 @@
     "languageAria": "Sprache wählen"
   },
   "footer": {
-    "tagline": "Weltweit erster digitaler Schweißerpass. Alle Qualifikationen in einer App.",
+    "tagline": "Digitaler Schweißerpass. Alle Qualifikationen in einer App.",
     "navTitle": "Navigation",
     "downloadTitle": "App herunterladen",
     "home": "Startseite",
@@ -53,8 +53,7 @@
   },
   "home": {
     "kicker": "Digitaler Schweißerpass",
-    "h1Line1": "Weltweit erster",
-    "h1Line2": "digitaler",
+    "h1Line2": "Digitaler",
     "h1Line3": "Schweißerpass",
     "intro": "Verwalte deine Zertifikate, baue ein professionelles Portfolio auf und teile deine Qualifikationen mit einem Klick. Alles in einer kostenlosen mobilen App.",
     "featuresHeading": "Modernes Qualifikationsmanagement für Schweißer",
@@ -76,8 +75,8 @@
         "body": "Mit deinem verifizierten Profil im FlexWelder Passport sehen Recruiter deine Qualifikationen sofort — ohne Papierkram, ohne Wartezeit."
       }
     ],
-    "valueHeading1": "Deine Karriere.",
-    "valueHeading2": "Ein Werkzeug.",
+    "valueHeading1": "Deine Karriere",
+    "valueHeading2": "Ein Werkzeug",
     "valueP1": "Die FlexWelder-App fungiert als digitaler Berufspass und ermöglicht dir, Schweißzertifikate, deinen Schweißer-Lebenslauf sowie ein Portfolio mit Fotos deiner Arbeiten zu speichern und zu verwalten — alles an einem geordneten Ort.",
     "valueP2": "FlexWelder nutzt KI, um Schweißnaht-Fotos automatisch zu analysieren und von Nutzern hochgeladene Dokumente zu verarbeiten und zu kategorisieren. Das System unterstützt eine erste Bewertung der Schweißnahtqualität und beschleunigt die Dokumentenprüfung.",
     "testimonialsKicker": "Stimmen",
@@ -105,8 +104,7 @@
   },
   "about": {
     "kicker": "Eine digitale Revolution in der Schweißbranche",
-    "h1Line1": "Weltweit erster",
-    "h1Line2": "digitaler",
+    "h1Line2": "Digitaler",
     "h1Line3": "Schweißerpass",
     "intro": "Verwalte deine Zertifikate, baue ein professionelles Portfolio auf und zeige die Qualität deiner Arbeit an einem Ort.",
     "techHeading": "Technologie, die Ordnung in die Schweißbranche bringt",

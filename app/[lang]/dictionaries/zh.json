@@ -15,7 +15,7 @@
   "metadata": {
     "siteTitle": "FlexWelder Passport — 数字焊工护照",
     "siteTitleTemplate": "%s | FlexWelder Passport",
-    "siteDescription": "全球首个数字焊工护照。一键管理证书、构建作品集并分享你的资格。",
+    "siteDescription": "数字焊工护照。一键管理证书、构建作品集并分享你的资格。",
     "aboutTitle": "关于应用",
     "downloadTitle": "下载应用",
     "faqTitle": "常见问题（FAQ）",
@@ -37,7 +37,7 @@
     "languageAria": "选择语言"
   },
   "footer": {
-    "tagline": "全球首个数字焊工护照。把所有资格集中到一个应用中。",
+    "tagline": "数字焊工护照。把所有资格集中到一个应用中。",
     "navTitle": "导航",
     "downloadTitle": "下载应用",
     "home": "首页",
@@ -53,7 +53,6 @@
   },
   "home": {
     "kicker": "数字焊工护照",
-    "h1Line1": "全球首个",
     "h1Line2": "数字焊工",
     "h1Line3": "护照",
     "intro": "管理证书、打造专业作品集，并一键分享资格。一切都在一款免费的移动应用中。",
@@ -76,8 +75,8 @@
         "body": "通过 FlexWelder Passport 中已验证的档案，招聘者可以立即看到你的资格——无需纸质材料，也无需等待。"
       }
     ],
-    "valueHeading1": "你的职业生涯。",
-    "valueHeading2": "一个工具。",
+    "valueHeading1": "你的职业生涯",
+    "valueHeading2": "一个工具",
     "valueP1": "FlexWelder 应用如同一本数字职业护照，可让你存储和管理焊接证书、焊工简历以及以图片形式呈现的作品集——一切都集中在井然有序的一个空间。",
     "valueP2": "FlexWelder 利用 AI 自动分析焊缝照片，并对用户上传的文档进行处理与分类。系统支持对焊缝质量进行初步评估，并加快文档审核流程。",
     "testimonialsKicker": "用户反馈",
@@ -105,7 +104,6 @@
   },
   "about": {
     "kicker": "焊接行业的数字革命",
-    "h1Line1": "全球首个",
     "h1Line2": "数字焊工",
     "h1Line3": "护照",
     "intro": "管理证书、打造专业作品集，并在同一个地方展示你的工作质量。",

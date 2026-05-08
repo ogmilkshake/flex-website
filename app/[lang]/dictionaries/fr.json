@@ -15,7 +15,7 @@
   "metadata": {
     "siteTitle": "FlexWelder Passport — Passeport numérique du soudeur",
     "siteTitleTemplate": "%s | FlexWelder Passport",
-    "siteDescription": "Le premier passeport numérique du soudeur au monde. Gère tes certificats, construis ton portfolio et partage tes qualifications en un clic.",
+    "siteDescription": "Le passeport numérique du soudeur. Gère tes certificats, construis ton portfolio et partage tes qualifications en un clic.",
     "aboutTitle": "À propos de l'application",
     "downloadTitle": "Télécharger l'application",
     "faqTitle": "Questions fréquentes (FAQ)",
@@ -37,7 +37,7 @@
     "languageAria": "Choisir la langue"
   },
   "footer": {
-    "tagline": "Le premier passeport numérique du soudeur au monde. Toutes tes qualifications dans une seule application.",
+    "tagline": "Le passeport numérique du soudeur. Toutes tes qualifications dans une seule application.",
     "navTitle": "Navigation",
     "downloadTitle": "Télécharger l'application",
     "home": "Accueil",
@@ -53,8 +53,7 @@
   },
   "home": {
     "kicker": "Passeport numérique du soudeur",
-    "h1Line1": "Le premier",
-    "h1Line2": "passeport numérique",
+    "h1Line2": "Passeport numérique",
     "h1Line3": "du soudeur au monde",
     "intro": "Gère tes certificats, construis un portfolio professionnel et partage tes qualifications en un clic. Tout dans une application mobile gratuite.",
     "featuresHeading": "Une gestion moderne des qualifications du soudeur",
@@ -76,8 +75,8 @@
         "body": "Avec un profil vérifié dans FlexWelder Passport, les recruteurs voient tes qualifications immédiatement — sans paperasse, sans attente."
       }
     ],
-    "valueHeading1": "Ta carrière.",
-    "valueHeading2": "Un seul outil.",
+    "valueHeading1": "Ta carrière",
+    "valueHeading2": "Un seul outil",
     "valueP1": "L'application FlexWelder fait office de passeport professionnel numérique : elle te permet de stocker et gérer tes certificats de soudage, ton CV de soudeur et un portfolio photo de tes réalisations — le tout dans un endroit organisé.",
     "valueP2": "FlexWelder utilise l'IA pour analyser automatiquement les photos de soudures et pour traiter et catégoriser les documents envoyés par les utilisateurs. Le système soutient une première évaluation de la qualité des soudures et accélère la vérification des documents.",
     "testimonialsKicker": "Témoignages",
@@ -105,8 +104,7 @@
   },
   "about": {
     "kicker": "Une révolution numérique dans la soudure",
-    "h1Line1": "Le premier",
-    "h1Line2": "passeport numérique",
+    "h1Line2": "Passeport numérique",
     "h1Line3": "du soudeur au monde",
     "intro": "Gère tes certificats, construis un portfolio professionnel et montre la qualité de ton travail en un seul endroit.",
     "techHeading": "La technologie qui structure le secteur de la soudure",

@@ -15,7 +15,7 @@
   "metadata": {
     "siteTitle": "FlexWelder Passport — Digitalni varilski potni list",
     "siteTitleTemplate": "%s | FlexWelder Passport",
-    "siteDescription": "Prvi digitalni varilski potni list na svetu. Upravljaj svoje certifikate, gradi portfelj in deli kvalifikacije z enim klikom.",
+    "siteDescription": "Digitalni varilski potni list. Upravljaj svoje certifikate, gradi portfelj in deli kvalifikacije z enim klikom.",
     "aboutTitle": "O aplikaciji",
     "downloadTitle": "Prenesi aplikacijo",
     "faqTitle": "Pogosta vprašanja (FAQ)",
@@ -37,7 +37,7 @@
     "languageAria": "Izberi jezik"
   },
   "footer": {
-    "tagline": "Prvi digitalni varilski potni list na svetu. Vse kvalifikacije v eni aplikaciji.",
+    "tagline": "Digitalni varilski potni list. Vse kvalifikacije v eni aplikaciji.",
     "navTitle": "Navigacija",
     "downloadTitle": "Prenesi aplikacijo",
     "home": "Domov",
@@ -53,8 +53,7 @@
   },
   "home": {
     "kicker": "Digitalni varilski potni list",
-    "h1Line1": "Prvi",
-    "h1Line2": "digitalni varilski",
+    "h1Line2": "Digitalni varilski",
     "h1Line3": "potni list na svetu",
     "intro": "Upravljaj svoje certifikate, zgradi profesionalen portfelj in deli kvalifikacije z enim klikom. Vse v eni brezplačni mobilni aplikaciji.",
     "featuresHeading": "Sodobno upravljanje varilčevih kvalifikacij",
@@ -76,8 +75,8 @@
         "body": "S preverjenim profilom v FlexWelder Passportu vidijo kadrovniki tvoje kvalifikacije takoj — brez papirjev, brez čakanja."
       }
     ],
-    "valueHeading1": "Tvoja kariera.",
-    "valueHeading2": "Eno orodje.",
+    "valueHeading1": "Tvoja kariera",
+    "valueHeading2": "Eno orodje",
     "valueP1": "Aplikacija FlexWelder deluje kot digitalni poklicni potni list: omogoča shranjevanje in upravljanje varilskih certifikatov, varilčevega življenjepisa ter foto portfelja opravljenih del — vse na enem urejenem mestu.",
     "valueP2": "FlexWelder uporablja UI za samodejno analizo fotografij zvarov ter za obdelavo in razvrščanje dokumentov, ki jih naložijo uporabniki. Sistem podpira začetno oceno kakovosti zvarov in pospeši preverjanje dokumentacije.",
     "testimonialsKicker": "Mnenja",
@@ -105,8 +104,7 @@
   },
   "about": {
     "kicker": "Digitalna revolucija v varilski stroki",
-    "h1Line1": "Prvi",
-    "h1Line2": "digitalni varilski",
+    "h1Line2": "Digitalni varilski",
     "h1Line3": "potni list na svetu",
     "intro": "Upravljaj certifikate, zgradi profesionalen portfelj in pokaži kakovost svojega dela na enem mestu.",
     "techHeading": "Tehnologija, ki vnaša red v varilsko stroko",

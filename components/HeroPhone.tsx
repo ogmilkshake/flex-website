@@ -6,7 +6,7 @@ import { useEffect, useMemo, useState } from "react";
 import type { Locale } from "@/app/[lang]/i18n-config";
 import { screenSrc } from "@/lib/screens-locale";
 
-const HERO_FILES = ["portfolio-1.png", "cert-1.png", "step-1.png"];
+const HERO_FILES = ["hero-portfolio-1.jpeg", "hero-cert-1.jpeg", "hero-step-1.jpeg"];
 
 export default function HeroPhone({ alt, lang }: { alt: string; lang: Locale }) {
   const SCREENS = useMemo(

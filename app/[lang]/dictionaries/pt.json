@@ -15,7 +15,7 @@
   "metadata": {
     "siteTitle": "FlexWelder Passport — Passaporte digital do soldador",
     "siteTitleTemplate": "%s | FlexWelder Passport",
-    "siteDescription": "O primeiro passaporte digital do soldador no mundo. Gere os teus certificados, constrói o teu portfólio e partilha as tuas qualificações com um clique.",
+    "siteDescription": "O passaporte digital do soldador. Gere os teus certificados, constrói o teu portfólio e partilha as tuas qualificações com um clique.",
     "aboutTitle": "Sobre a aplicação",
     "downloadTitle": "Descarregar a aplicação",
     "faqTitle": "Perguntas frequentes (FAQ)",
@@ -37,7 +37,7 @@
     "languageAria": "Escolher idioma"
   },
   "footer": {
-    "tagline": "O primeiro passaporte digital do soldador no mundo. Todas as qualificações numa só aplicação.",
+    "tagline": "O passaporte digital do soldador. Todas as qualificações numa só aplicação.",
     "navTitle": "Navegação",
     "downloadTitle": "Descarregar a aplicação",
     "home": "Início",
@@ -53,8 +53,7 @@
   },
   "home": {
     "kicker": "Passaporte digital do soldador",
-    "h1Line1": "O primeiro",
-    "h1Line2": "passaporte digital",
+    "h1Line2": "Passaporte digital",
     "h1Line3": "do soldador no mundo",
     "intro": "Gere os teus certificados, constrói um portfólio profissional e partilha as tuas qualificações com um clique. Tudo numa aplicação móvel gratuita.",
     "featuresHeading": "Gestão moderna das qualificações do soldador",
@@ -76,8 +75,8 @@
         "body": "Com um perfil verificado no FlexWelder Passport, os recrutadores veem as tuas qualificações de imediato — sem papéis, sem esperas."
       }
     ],
-    "valueHeading1": "A tua carreira.",
-    "valueHeading2": "Uma só ferramenta.",
+    "valueHeading1": "A tua carreira",
+    "valueHeading2": "Uma só ferramenta",
     "valueP1": "A aplicação FlexWelder funciona como passaporte profissional digital, permitindo guardar e gerir certificados de soldadura, o teu CV de soldador e um portfólio fotográfico dos trabalhos realizados — tudo num único local organizado.",
     "valueP2": "O FlexWelder utiliza IA para analisar automaticamente fotografias de soldaduras e para processar e categorizar documentos enviados pelos utilizadores. O sistema apoia uma avaliação inicial da qualidade das soldaduras e acelera a verificação documental.",
     "testimonialsKicker": "Testemunhos",
@@ -105,8 +104,7 @@
   },
   "about": {
     "kicker": "Uma revolução digital no setor da soldadura",
-    "h1Line1": "O primeiro",
-    "h1Line2": "passaporte digital",
+    "h1Line2": "Passaporte digital",
     "h1Line3": "do soldador no mundo",
     "intro": "Gere os teus certificados, constrói um portfólio profissional e mostra a qualidade do teu trabalho num único lugar.",
     "techHeading": "Tecnologia que organiza o setor da soldadura",

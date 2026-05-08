@@ -15,7 +15,7 @@
   "metadata": {
     "siteTitle": "FlexWelder Passport — Digitalt svetsarpass",
     "siteTitleTemplate": "%s | FlexWelder Passport",
-    "siteDescription": "Världens första digitala svetsarpass. Hantera dina certifikat, bygg en portfölj och dela dina kvalifikationer med ett klick.",
+    "siteDescription": "Digitalt svetsarpass. Hantera dina certifikat, bygg en portfölj och dela dina kvalifikationer med ett klick.",
     "aboutTitle": "Om appen",
     "downloadTitle": "Ladda ner appen",
     "faqTitle": "Vanliga frågor (FAQ)",
@@ -37,7 +37,7 @@
     "languageAria": "Välj språk"
   },
   "footer": {
-    "tagline": "Världens första digitala svetsarpass. Alla kvalifikationer i en app.",
+    "tagline": "Digitalt svetsarpass. Alla kvalifikationer i en app.",
     "navTitle": "Navigering",
     "downloadTitle": "Ladda ner appen",
     "home": "Hem",
@@ -53,8 +53,7 @@
   },
   "home": {
     "kicker": "Digitalt svetsarpass",
-    "h1Line1": "Världens första",
-    "h1Line2": "digitala",
+    "h1Line2": "Digitala",
     "h1Line3": "svetsarpass",
     "intro": "Hantera dina certifikat, bygg en professionell portfölj och dela dina kvalifikationer med ett klick. Allt i en gratis mobilapp.",
     "featuresHeading": "Modern hantering av svetsarens kvalifikationer",
@@ -76,8 +75,8 @@
         "body": "Med en verifierad profil i FlexWelder Passport ser rekryterare dina kvalifikationer direkt — utan papper, utan väntan."
       }
     ],
-    "valueHeading1": "Din karriär.",
-    "valueHeading2": "Ett verktyg.",
+    "valueHeading1": "Din karriär",
+    "valueHeading2": "Ett verktyg",
     "valueP1": "FlexWelder-appen fungerar som ett digitalt yrkespass där du kan spara och hantera svetscertifikat, ditt svetsar-CV och en bildportfölj av utfört arbete — allt på en organiserad plats.",
     "valueP2": "FlexWelder använder AI för att automatiskt analysera bilder på svetsar och för att bearbeta och kategorisera dokument som användare laddar upp. Systemet stödjer en första bedömning av svetskvaliteten och snabbar upp dokumentkontrollen.",
     "testimonialsKicker": "Omdömen",
@@ -105,8 +104,7 @@
   },
   "about": {
     "kicker": "En digital revolution inom svetsbranschen",
-    "h1Line1": "Världens första",
-    "h1Line2": "digitala",
+    "h1Line2": "Digitala",
     "h1Line3": "svetsarpass",
     "intro": "Hantera dina certifikat, bygg en professionell portfölj och visa kvaliteten på ditt arbete på ett ställe.",
     "techHeading": "Teknik som skapar ordning i svetsbranschen",

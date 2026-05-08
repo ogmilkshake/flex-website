@@ -15,7 +15,7 @@
   "metadata": {
     "siteTitle": "FlexWelder Passport — Digitální pas svářeče",
     "siteTitleTemplate": "%s | FlexWelder Passport",
-    "siteDescription": "První digitální pas svářeče na světě. Spravuj své certifikáty, vytvoř portfolio a sdílej kvalifikace jedním kliknutím.",
+    "siteDescription": "Digitální pas svářeče. Spravuj své certifikáty, vytvoř portfolio a sdílej kvalifikace jedním kliknutím.",
     "aboutTitle": "O aplikaci",
     "downloadTitle": "Stáhnout aplikaci",
     "faqTitle": "Časté dotazy (FAQ)",
@@ -37,7 +37,7 @@
     "languageAria": "Vybrat jazyk"
   },
   "footer": {
-    "tagline": "První digitální pas svářeče na světě. Všechny kvalifikace v jedné aplikaci.",
+    "tagline": "Digitální pas svářeče. Všechny kvalifikace v jedné aplikaci.",
     "navTitle": "Navigace",
     "downloadTitle": "Stáhnout aplikaci",
     "home": "Úvod",
@@ -53,8 +53,7 @@
   },
   "home": {
     "kicker": "Digitální pas svářeče",
-    "h1Line1": "První",
-    "h1Line2": "digitální pas",
+    "h1Line2": "Digitální pas",
     "h1Line3": "svářeče na světě",
     "intro": "Spravuj své certifikáty, vytvoř profesionální portfolio a sdílej své kvalifikace jedním kliknutím. Vše v jedné bezplatné mobilní aplikaci.",
     "featuresHeading": "Moderní správa kvalifikací svářeče",
@@ -76,8 +75,8 @@
         "body": "S ověřeným profilem ve FlexWelder Passport vidí náboráři tvé kvalifikace okamžitě — bez papírování, bez čekání."
       }
     ],
-    "valueHeading1": "Tvoje kariéra.",
-    "valueHeading2": "Jeden nástroj.",
+    "valueHeading1": "Tvoje kariéra",
+    "valueHeading2": "Jeden nástroj",
     "valueP1": "Aplikace FlexWelder funguje jako digitální profesní pas: umožňuje ukládat a spravovat svářečské certifikáty, životopis svářeče i fotoportfolio realizovaných prací — vše na jednom uspořádaném místě.",
     "valueP2": "FlexWelder využívá AI k automatické analýze fotografií svárů a ke zpracování a kategorizaci dokumentů, které uživatelé nahrají. Systém podporuje předběžné posouzení kvality svárů a urychluje ověřování dokumentace.",
     "testimonialsKicker": "Reference",
@@ -105,8 +104,7 @@
   },
   "about": {
     "kicker": "Digitální revoluce ve svářečské branži",
-    "h1Line1": "První",
-    "h1Line2": "digitální pas",
+    "h1Line2": "Digitální pas",
     "h1Line3": "svářeče na světě",
     "intro": "Spravuj certifikáty, vytvoř profesionální portfolio a ukaž kvalitu své práce na jednom místě.",
     "techHeading": "Technologie, která dává řád svářečské branži",

@@ -35,7 +35,6 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
             </Reveal>
             <Reveal delay={0.05}>
               <h1 className="text-[40px] md:text-[64px] lg:text-[72px] leading-[0.95] font-bold tracking-tight">
-                {t.h1Line1}<br />
                 {t.h1Line2}<br />
                 {t.h1Line3}
               </h1>

@@ -15,7 +15,7 @@
   "metadata": {
     "siteTitle": "FlexWelder Passport — Digital Welder Passport",
     "siteTitleTemplate": "%s | FlexWelder Passport",
-    "siteDescription": "World's first digital welder passport. Manage your certificates, build your portfolio and share your qualifications with a single click.",
+    "siteDescription": "Digital welder passport. Manage your certificates, build your portfolio and share your qualifications with a single click.",
     "aboutTitle": "About the app",
     "downloadTitle": "Download the app",
     "faqTitle": "Frequently asked questions (FAQ)",
@@ -37,7 +37,7 @@
     "languageAria": "Choose language"
   },
   "footer": {
-    "tagline": "World's first digital welder passport. All your qualifications in a single app.",
+    "tagline": "Digital welder passport. All your qualifications in a single app.",
     "navTitle": "Navigation",
     "downloadTitle": "Download the app",
     "home": "Home",
@@ -53,7 +53,6 @@
   },
   "home": {
     "kicker": "Digital welder passport",
-    "h1Line1": "World's First",
     "h1Line2": "Digital Welder",
     "h1Line3": "Passport",
     "intro": "Manage your certificates, build a professional portfolio and share your qualifications with a single click. All in one free mobile app.",
@@ -76,8 +75,8 @@
         "body": "With a verified profile in FlexWelder Passport, recruiters see your qualifications instantly — no paperwork, no waiting."
       }
     ],
-    "valueHeading1": "Your career.",
-    "valueHeading2": "One tool.",
+    "valueHeading1": "Your career",
+    "valueHeading2": "One tool",
     "valueP1": "The FlexWelder app works as a digital professional passport, letting you store and manage your welding certificates, welder CV and a portfolio of completed work in photos — all in one organised place.",
     "valueP2": "FlexWelder uses AI to automatically analyse weld photos and to process and categorise documents uploaded by users. The system supports an initial assessment of weld quality and speeds up document verification.",
     "testimonialsKicker": "Testimonials",
@@ -105,7 +104,6 @@
   },
   "about": {
     "kicker": "A digital revolution in the welding industry",
-    "h1Line1": "World's First",
     "h1Line2": "Digital Welder",
     "h1Line3": "Passport",
     "intro": "Manage your certificates, build a professional portfolio and showcase the quality of your work in one place.",

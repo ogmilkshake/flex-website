@@ -15,7 +15,7 @@
   "metadata": {
     "siteTitle": "FlexWelder Passport — Dijital Kaynakçı Pasaportu",
     "siteTitleTemplate": "%s | FlexWelder Passport",
-    "siteDescription": "Dünyanın ilk dijital kaynakçı pasaportu. Sertifikalarını yönet, portföyünü oluştur ve niteliklerini tek tıkla paylaş.",
+    "siteDescription": "Dijital kaynakçı pasaportu. Sertifikalarını yönet, portföyünü oluştur ve niteliklerini tek tıkla paylaş.",
     "aboutTitle": "Uygulama hakkında",
     "downloadTitle": "Uygulamayı indir",
     "faqTitle": "Sıkça sorulan sorular (SSS)",
@@ -37,7 +37,7 @@
     "languageAria": "Dil seç"
   },
   "footer": {
-    "tagline": "Dünyanın ilk dijital kaynakçı pasaportu. Tüm niteliklerin tek bir uygulamada.",
+    "tagline": "Dijital kaynakçı pasaportu. Tüm niteliklerin tek bir uygulamada.",
     "navTitle": "Gezinme",
     "downloadTitle": "Uygulamayı indir",
     "home": "Ana sayfa",
@@ -53,8 +53,7 @@
   },
   "home": {
     "kicker": "Dijital kaynakçı pasaportu",
-    "h1Line1": "Dünyanın ilk",
-    "h1Line2": "dijital",
+    "h1Line2": "Dijital",
     "h1Line3": "kaynakçı pasaportu",
     "intro": "Sertifikalarını yönet, profesyonel bir portföy oluştur ve niteliklerini tek tıkla paylaş. Her şey tek bir ücretsiz mobil uygulamada.",
     "featuresHeading": "Kaynakçı niteliklerinin modern yönetimi",
@@ -76,8 +75,8 @@
         "body": "FlexWelder Passport'ta doğrulanmış bir profille işe alım uzmanları niteliklerini anında görür — kâğıt işi yok, bekleme yok."
       }
     ],
-    "valueHeading1": "Senin kariyerin.",
-    "valueHeading2": "Tek bir araç.",
+    "valueHeading1": "Senin kariyerin",
+    "valueHeading2": "Tek bir araç",
     "valueP1": "FlexWelder uygulaması dijital bir mesleki pasaport gibi çalışır: kaynak sertifikalarını, kaynakçı CV'ni ve yapılan işlerin fotoğraflı portföyünü saklamana ve yönetmene olanak tanır — hepsi tek ve düzenli bir yerde.",
     "valueP2": "FlexWelder, kaynak fotoğraflarını otomatik olarak analiz etmek ve kullanıcıların yüklediği belgeleri işleyip kategorilere ayırmak için yapay zeka kullanır. Sistem, kaynak kalitesinin ön değerlendirmesini destekler ve belge doğrulamasını hızlandırır.",
     "testimonialsKicker": "Yorumlar",
@@ -105,8 +104,7 @@
   },
   "about": {
     "kicker": "Kaynak sektöründe dijital devrim",
-    "h1Line1": "Dünyanın ilk",
-    "h1Line2": "dijital",
+    "h1Line2": "Dijital",
     "h1Line3": "kaynakçı pasaportu",
     "intro": "Sertifikalarını yönet, profesyonel bir portföy oluştur ve işinin kalitesini tek bir yerde göster.",
     "techHeading": "Kaynak sektörüne düzen getiren teknoloji",

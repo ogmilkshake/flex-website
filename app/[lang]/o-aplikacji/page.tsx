@@ -27,7 +27,7 @@ const portfolioImages = [
   "portfolio-4.png",
 ];
 const certImages = ["cert-1.png", "cert-2.png", "cert-3.png", "cert-4.png"];
-const stepImages = ["cert-2.png", "step-2.png", "step-3.jpeg"];
+const stepImages = ["step-1.jpg", "step-2.jpg", "step-3.jpg"];
 
 export default async function OAplikacji({
   params,
@@ -50,7 +50,6 @@ export default async function OAplikacji({
           </Reveal>
           <Reveal delay={0.05}>
             <h1 className="text-[40px] md:text-[64px] leading-[0.95] font-bold tracking-tight max-w-5xl">
-              {t.h1Line1}<br />
               {t.h1Line2}<br />
               {t.h1Line3}
             </h1>

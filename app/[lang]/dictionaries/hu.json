@@ -15,7 +15,7 @@
   "metadata": {
     "siteTitle": "FlexWelder Passport — Digitális hegesztői útlevél",
     "siteTitleTemplate": "%s | FlexWelder Passport",
-    "siteDescription": "A világ első digitális hegesztői útlevele. Kezeld a tanúsítványaidat, építs portfóliót és oszd meg képesítéseidet egyetlen kattintással.",
+    "siteDescription": "Digitális hegesztői útlevél. Kezeld a tanúsítványaidat, építs portfóliót és oszd meg képesítéseidet egyetlen kattintással.",
     "aboutTitle": "Az alkalmazásról",
     "downloadTitle": "Alkalmazás letöltése",
     "faqTitle": "Gyakori kérdések (GYIK)",
@@ -37,7 +37,7 @@
     "languageAria": "Nyelv kiválasztása"
   },
   "footer": {
-    "tagline": "A világ első digitális hegesztői útlevele. Minden képesítés egy alkalmazásban.",
+    "tagline": "Digitális hegesztői útlevél. Minden képesítés egy alkalmazásban.",
     "navTitle": "Navigáció",
     "downloadTitle": "Alkalmazás letöltése",
     "home": "Főoldal",
@@ -53,8 +53,7 @@
   },
   "home": {
     "kicker": "Digitális hegesztői útlevél",
-    "h1Line1": "A világ első",
-    "h1Line2": "digitális",
+    "h1Line2": "Digitális",
     "h1Line3": "hegesztői útlevele",
     "intro": "Kezeld a tanúsítványaidat, építs profi portfóliót és oszd meg képesítéseidet egyetlen kattintással. Minden egyetlen ingyenes mobilalkalmazásban.",
     "featuresHeading": "Modern hegesztői képesítéskezelés",
@@ -76,8 +75,8 @@
         "body": "Hitelesített FlexWelder Passport profillal a toborzók azonnal látják a képesítéseidet — papírmunka és várakozás nélkül."
       }
     ],
-    "valueHeading1": "A te karriered.",
-    "valueHeading2": "Egyetlen eszköz.",
+    "valueHeading1": "A te karriered",
+    "valueHeading2": "Egyetlen eszköz",
     "valueP1": "A FlexWelder alkalmazás digitális szakmai útlevélként működik: tárolhatod és kezelheted hegesztési tanúsítványaidat, hegesztői önéletrajzodat és az elvégzett munkák fotós portfólióját — mindezt egy átlátható helyen.",
     "valueP2": "A FlexWelder mesterséges intelligenciát használ a varratfotók automatikus elemzéséhez, valamint a felhasználók által feltöltött dokumentumok feldolgozásához és kategorizálásához. A rendszer támogatja a varratminőség előzetes értékelését és felgyorsítja a dokumentumellenőrzést.",
     "testimonialsKicker": "Vélemények",
@@ -105,8 +104,7 @@
   },
   "about": {
     "kicker": "Digitális forradalom a hegesztőiparban",
-    "h1Line1": "A világ első",
-    "h1Line2": "digitális",
+    "h1Line2": "Digitális",
     "h1Line3": "hegesztői útlevele",
     "intro": "Kezeld a tanúsítványaidat, építs profi portfóliót és mutasd meg munkád minőségét egyetlen helyen.",
     "techHeading": "Technológia, ami rendet tesz a hegesztőiparban",

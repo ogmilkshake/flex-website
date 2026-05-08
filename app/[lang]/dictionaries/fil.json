@@ -15,7 +15,7 @@
   "metadata": {
     "siteTitle": "FlexWelder Passport — Digital na pasaporte ng welder",
     "siteTitleTemplate": "%s | FlexWelder Passport",
-    "siteDescription": "Ang unang digital na pasaporte ng welder sa mundo. Pamahalaan ang iyong mga sertipiko, gumawa ng portfolio at ibahagi ang iyong mga kwalipikasyon sa isang click.",
+    "siteDescription": "Ang digital na pasaporte ng welder. Pamahalaan ang iyong mga sertipiko, gumawa ng portfolio at ibahagi ang iyong mga kwalipikasyon sa isang click.",
     "aboutTitle": "Tungkol sa app",
     "downloadTitle": "I-download ang app",
     "faqTitle": "Mga madalas itanong (FAQ)",
@@ -37,7 +37,7 @@
     "languageAria": "Pumili ng wika"
   },
   "footer": {
-    "tagline": "Ang unang digital na pasaporte ng welder sa mundo. Lahat ng kwalipikasyon sa isang app.",
+    "tagline": "Ang digital na pasaporte ng welder. Lahat ng kwalipikasyon sa isang app.",
     "navTitle": "Nabigasyon",
     "downloadTitle": "I-download ang app",
     "home": "Home",
@@ -53,8 +53,7 @@
   },
   "home": {
     "kicker": "Digital na pasaporte ng welder",
-    "h1Line1": "Ang unang",
-    "h1Line2": "digital na pasaporte",
+    "h1Line2": "Digital na pasaporte",
     "h1Line3": "ng welder sa mundo",
     "intro": "Pamahalaan ang iyong mga sertipiko, gumawa ng propesyonal na portfolio at ibahagi ang iyong mga kwalipikasyon sa isang click. Lahat sa isang libreng mobile app.",
     "featuresHeading": "Modernong pamamahala ng mga kwalipikasyon ng welder",
@@ -76,8 +75,8 @@
         "body": "Sa isang verified profile sa FlexWelder Passport, agad makikita ng mga recruiter ang iyong mga kwalipikasyon — walang papeles, walang paghihintay."
       }
     ],
-    "valueHeading1": "Ang iyong karera.",
-    "valueHeading2": "Isang tool.",
+    "valueHeading1": "Ang iyong karera",
+    "valueHeading2": "Isang tool",
     "valueP1": "Ang FlexWelder app ay gumagana bilang digital na propesyonal na pasaporte: maaari mong itago at pamahalaan ang welding certificates, welder CV at photo portfolio ng mga ginawang trabaho — lahat sa isang maayos na lugar.",
     "valueP2": "Gumagamit ang FlexWelder ng AI upang awtomatikong suriin ang mga larawan ng mga weld at upang iproseso at i-categorize ang mga dokumentong ina-upload ng mga gumagamit. Sinusuportahan ng system ang paunang pagsusuri ng kalidad ng weld at pinabibilis ang pag-verify ng mga dokumento.",
     "testimonialsKicker": "Mga testimonya",
@@ -105,8 +104,7 @@
   },
   "about": {
     "kicker": "Digital na rebolusyon sa industriya ng welding",
-    "h1Line1": "Ang unang",
-    "h1Line2": "digital na pasaporte",
+    "h1Line2": "Digital na pasaporte",
     "h1Line3": "ng welder sa mundo",
     "intro": "Pamahalaan ang iyong mga sertipiko, gumawa ng propesyonal na portfolio at ipakita ang kalidad ng iyong trabaho sa isang lugar.",
     "techHeading": "Teknolohiyang nag-aayos sa industriya ng welding",
