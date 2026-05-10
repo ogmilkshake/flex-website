@@ -29,18 +29,19 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
         <div className="mx-auto max-w-7xl px-6 pt-8 pb-20 md:pt-14 md:pb-32 grid gap-12 lg:grid-cols-[1.8fr_1fr] items-center">
           <div>
             <Reveal>
-              <p className="text-xs uppercase tracking-[0.2em] text-[#4b4b4b] mb-6">
+              <p className="editorial-eyebrow text-base md:text-lg text-[#4b4b4b] mb-8">
+                <span className="editorial-section-num text-black mr-3">— 01</span>
                 {t.kicker}
               </p>
             </Reveal>
             <Reveal delay={0.05}>
-              <h1 className="text-[40px] md:text-[64px] lg:text-[72px] leading-[0.95] font-bold tracking-tight">
+              <h1 className="font-display text-[44px] md:text-[76px] lg:text-[92px] leading-[0.92] font-medium tracking-[-0.025em]">
                 {t.h1Line2}<br />
-                {t.h1Line3}
+                <span className="font-display-italic font-light">{t.h1Line3}</span>
               </h1>
             </Reveal>
             <Reveal delay={0.1}>
-              <p className="mt-8 max-w-2xl text-lg md:text-xl text-[#4b4b4b] leading-relaxed">
+              <p className="editorial-dropcap mt-10 max-w-2xl text-lg md:text-xl text-[#2a2a2a] leading-[1.65]">
                 {t.intro}
               </p>
             </Reveal>
@@ -68,15 +69,18 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
       </section>
 
       {/* FEATURES */}
-      <section className="bg-[#f7f7f7]">
+      <section className="bg-[#f7f7f7] border-t border-black/10">
         <div className="mx-auto max-w-7xl px-6 py-24 md:py-32">
           <Reveal>
-            <h2 className="text-3xl md:text-5xl font-bold tracking-tight max-w-3xl">
+            <p className="editorial-section-num text-2xl text-black/60 mb-6">— 02</p>
+          </Reveal>
+          <Reveal>
+            <h2 className="font-display text-4xl md:text-6xl font-medium tracking-[-0.02em] max-w-3xl leading-[0.95]">
               {t.featuresHeading}
             </h2>
           </Reveal>
           <Reveal delay={0.05}>
-            <p className="mt-6 text-lg text-[#4b4b4b] max-w-3xl leading-relaxed">
+            <p className="mt-8 text-lg text-[#2a2a2a] max-w-2xl leading-[1.7]">
               {t.featuresIntro}
             </p>
           </Reveal>
@@ -96,16 +100,21 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
       </section>
 
       {/* AI / VALUE */}
-      <section>
-        <div className="mx-auto max-w-7xl px-6 py-24 md:py-32 grid gap-12 md:grid-cols-2 items-start">
-          <Reveal>
-            <h2 className="text-3xl md:text-5xl font-bold tracking-tight">
-              {t.valueHeading1}<br />
-              {t.valueHeading2}
-            </h2>
-          </Reveal>
+      <section className="border-t border-black/10">
+        <div className="mx-auto max-w-7xl px-6 py-24 md:py-32 grid gap-16 md:grid-cols-2 items-start">
+          <div>
+            <Reveal>
+              <p className="editorial-section-num text-2xl text-black/60 mb-6">— 03</p>
+            </Reveal>
+            <Reveal>
+              <h2 className="font-display text-4xl md:text-6xl font-medium tracking-[-0.02em] leading-[0.95]">
+                {t.valueHeading1}<br />
+                <span className="font-display-italic font-light">{t.valueHeading2}</span>
+              </h2>
+            </Reveal>
+          </div>
           <Reveal delay={0.1}>
-            <div className="space-y-6 text-lg text-[#4b4b4b] leading-relaxed">
+            <div className="space-y-6 text-lg text-[#2a2a2a] leading-[1.7]">
               <p>{t.valueP1}</p>
               <p>{t.valueP2}</p>
             </div>
@@ -117,17 +126,18 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
       <section className="bg-black text-white">
         <div className="mx-auto max-w-7xl px-6 py-24 md:py-32">
           <Reveal>
-            <p className="text-xs uppercase tracking-[0.2em] text-white/60 mb-4">
+            <p className="editorial-eyebrow text-base md:text-lg text-white/70 mb-6">
+              <span className="editorial-section-num text-white mr-3">— 04</span>
               {t.testimonialsKicker}
             </p>
           </Reveal>
           <Reveal delay={0.05}>
-            <h2 className="text-3xl md:text-5xl font-bold tracking-tight max-w-3xl">
+            <h2 className="font-display text-4xl md:text-6xl font-medium tracking-[-0.02em] max-w-3xl leading-[0.95]">
               {t.testimonialsHeading}
             </h2>
           </Reveal>
           <Reveal delay={0.1}>
-            <p className="mt-6 text-lg text-white/70 max-w-3xl">
+            <p className="mt-8 text-lg text-white/70 max-w-2xl leading-[1.7]">
               {t.testimonialsIntro}
             </p>
           </Reveal>
@@ -154,15 +164,15 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
       </section>
 
       {/* CTA / DOWNLOAD */}
-      <section>
+      <section className="border-t border-black/10">
         <div className="mx-auto max-w-7xl px-6 py-24 md:py-32 text-center">
           <Reveal>
-            <h2 className="text-4xl md:text-6xl font-bold tracking-tight max-w-4xl mx-auto">
+            <h2 className="font-display text-5xl md:text-7xl lg:text-8xl font-medium tracking-[-0.025em] max-w-4xl mx-auto leading-[0.92]">
               {t.ctaHeading}
             </h2>
           </Reveal>
           <Reveal delay={0.05}>
-            <p className="mt-6 text-lg text-[#4b4b4b] max-w-2xl mx-auto">
+            <p className="mt-8 text-lg md:text-xl text-[#2a2a2a] max-w-2xl mx-auto leading-[1.65]">
               {t.ctaSub}
             </p>
           </Reveal>
